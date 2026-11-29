@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-11-26T08:14:04Z",
+  "fetched_at": "2026-11-29T04:17:00Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 186,
+  "model_count": 189,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -404,6 +404,25 @@
       "aa_slug": "glm-5-3"
     },
     {
+      "model_name": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 31.0,
+      "coding_index": 34.72,
+      "math_index": 38.44,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 10.98,
+      "input_price_per_1m": 0.342,
+      "output_price_per_1m": 1.71,
+      "blended_price_per_1m": 0.684,
+      "aa_slug": "ernie-5-5-flash",
+      "first_seen": "2026-11-29",
+      "release_date": "2026-11-10",
+      "metadata_verified": true,
+      "license": "Apache-2.0"
+    },
+    {
       "model_name": "Inkling 2 Small",
       "provider": "Thinking Machines",
       "release_date": "2026-11-05",
@@ -679,6 +698,25 @@
       "release_date": "2026-11-23",
       "metadata_verified": true,
       "license": "MIT"
+    },
+    {
+      "model_name": "Quasar 1.2 358B Max, Based on GLM-5.3",
+      "provider": "Multiverse Computing",
+      "context_window": 1000000,
+      "open_weights": false,
+      "intelligence_index": 23.0,
+      "coding_index": 25.76,
+      "math_index": 28.52,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 58.74,
+      "input_price_per_1m": 0.039,
+      "output_price_per_1m": 0.195,
+      "blended_price_per_1m": 0.078,
+      "aa_slug": "quasar-1-2-358b",
+      "first_seen": "2026-11-29",
+      "release_date": "2026-10-07",
+      "metadata_verified": true,
+      "license": "Proprietary"
     },
     {
       "model_name": "DeepSeek V4 Pro 0813 (Max)",
@@ -1223,6 +1261,25 @@
       "license": "Apache-2.0",
       "metadata_verified": true,
       "aa_slug": "mistral-small-4"
+    },
+    {
+      "model_name": "Gemma 4 26B A4B Reasoning",
+      "provider": "Google",
+      "context_window": 256000,
+      "open_weights": true,
+      "intelligence_index": 4.0,
+      "coding_index": 4.48,
+      "math_index": 4.96,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 22.46,
+      "input_price_per_1m": 0.057,
+      "output_price_per_1m": 0.285,
+      "blended_price_per_1m": 0.114,
+      "aa_slug": "gemma-4-26b-a4b",
+      "first_seen": "2026-11-29",
+      "release_date": "2026-04-02",
+      "metadata_verified": true,
+      "license": "Apache-2.0"
     },
     {
       "model_name": "gpt-oss-120b (high)",

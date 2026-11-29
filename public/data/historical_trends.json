@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-11-26T08:14:14Z",
+  "updated_at": "2026-11-29T04:17:11Z",
   "timeline": [
     {
       "date": "2026-07-15",
@@ -627,7 +627,7 @@
       ]
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-29",
       "label": "Nov 2026 (Current)",
       "models": [
         {

@@ -1,28 +1,28 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-11-26T08:14:14Z",
+  "generated_at": "2026-11-29T04:17:11Z",
   "sources_metadata": {
     "artificial_analysis": {
-      "last_updated": "2026-11-26T08:14:04Z",
+      "last_updated": "2026-11-29T04:17:00Z",
       "status": "live",
       "url": "https://artificialanalysis.ai/",
       "methodology_url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
     },
     "livebench": {
-      "last_updated": "2026-11-26T08:14:05Z",
+      "last_updated": "2026-11-29T04:17:00Z",
       "release": "2026-11-06",
       "status": "live",
       "url": "https://livebench.ai/",
       "repo_url": "https://github.com/LiveBench/new-livebench"
     },
     "arena": {
-      "last_updated": "2026-11-26T08:14:08Z",
+      "last_updated": "2026-11-29T04:17:03Z",
       "status": "live",
       "url": "https://arena.ai/leaderboard",
       "hf_url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
     },
     "vals": {
-      "last_updated": "2026-11-26T08:14:05Z",
+      "last_updated": "2026-11-29T04:17:01Z",
       "status": "live",
       "url": "https://www.vals.ai/benchmarks",
       "methodology_url": "https://www.vals.ai/methodology"
@@ -780,7 +780,7 @@
         "aa": 85.54,
         "lb": 85.16,
         "ar": 83.51,
-        "va": 96.44
+        "va": 96.43
       },
       "capabilities": {
         "coding": 87.6,
@@ -793,7 +793,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 87.85,
+        "unified_quality_score": 87.84,
         "coding_composite_score": 87.6,
         "enterprise_agent_score": 83.9,
         "value_efficiency_score": 43.04,
@@ -1153,10 +1153,10 @@
           "votes": 5268
         },
         "vals": {
-          "vals_index": 66.27,
+          "vals_index": 66.36,
           "finance_agent": 60.7,
           "legal_bench": 42.8,
-          "tax_agent": 21.8,
+          "tax_agent": 24.3,
           "vibe_code": 78.6,
           "cost_per_test_usd": 10.68
         }
@@ -1165,23 +1165,23 @@
         "aa": 95.13,
         "lb": 93.86,
         "ar": 46.55,
-        "va": 89.59
+        "va": 89.74
       },
       "capabilities": {
         "coding": 83.8,
         "reasoning": 93.5,
         "agentic": 85.4,
-        "enterprise": 74.1,
+        "enterprise": 74.9,
         "chat": 62.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 86.08,
+        "unified_quality_score": 86.11,
         "coding_composite_score": 83.8,
-        "enterprise_agent_score": 74.1,
-        "value_efficiency_score": 49.0,
+        "enterprise_agent_score": 74.9,
+        "value_efficiency_score": 49.02,
         "is_pareto_optimal": true
       }
     },
@@ -2986,7 +2986,7 @@
         "aa": 70.47,
         "lb": 77.35,
         "ar": 67.76,
-        "va": 70.45
+        "va": 70.44
       },
       "capabilities": {
         "coding": 75.0,
@@ -10201,7 +10201,7 @@
         "coding": 37.1,
         "reasoning": 41.0,
         "agentic": 26.2,
-        "enterprise": 31.5,
+        "enterprise": 31.4,
         "chat": 42.4
       },
       "composite": {
@@ -10210,7 +10210,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 30.73,
         "coding_composite_score": 37.1,
-        "enterprise_agent_score": 31.5,
+        "enterprise_agent_score": 31.4,
         "value_efficiency_score": 26.5,
         "is_pareto_optimal": false
       }

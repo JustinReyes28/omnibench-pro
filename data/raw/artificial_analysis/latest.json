@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-11-29T04:17:00Z",
+  "fetched_at": "2026-12-01T00:12:56Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 189,
+  "model_count": 190,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -284,6 +284,26 @@
       "license": "Proprietary"
     },
     {
+      "model_name": "Step 5 Preview",
+      "provider": "StepFun",
+      "release_date": "2026-10-08",
+      "license": "Apache-2.0",
+      "open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "high",
+      "intelligence_index": 40.0,
+      "coding_index": 41.5,
+      "math_index": 48.0,
+      "output_tokens_per_second": 181.0,
+      "ttft_seconds": 0.58,
+      "input_price_per_1m": 0.65,
+      "output_price_per_1m": 2.7,
+      "blended_price_per_1m": 1.16,
+      "first_seen": "2026-11-10",
+      "aa_slug": "step-5"
+    },
+    {
       "model_name": "Claude Haiku 5.5 (Max)",
       "provider": "Anthropic",
       "release_date": "2026-10-12",
@@ -501,26 +521,6 @@
       "blended_price_per_1m": 0.26,
       "first_seen": "2026-11-10",
       "aa_slug": "minimax-m3-1-flash"
-    },
-    {
-      "model_name": "Step 5 Preview",
-      "provider": "StepFun",
-      "release_date": "2026-10-08",
-      "license": "Apache-2.0",
-      "open_weights": true,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "high",
-      "intelligence_index": 29.0,
-      "coding_index": 41.5,
-      "math_index": 48.0,
-      "output_tokens_per_second": 181.0,
-      "ttft_seconds": 0.58,
-      "input_price_per_1m": 0.65,
-      "output_price_per_1m": 2.7,
-      "blended_price_per_1m": 1.16,
-      "first_seen": "2026-11-10",
-      "aa_slug": "step-5-preview"
     },
     {
       "model_name": "Qwen3.8-Flash-Next",
@@ -1030,6 +1030,25 @@
       "blended_price_per_1m": 0.26,
       "first_seen": "2026-11-10",
       "aa_slug": "gemini-3-5-flash-lite"
+    },
+    {
+      "model_name": "Mi:dm K 3.0 Pro",
+      "provider": "Korea Telecom",
+      "context_window": 262000,
+      "open_weights": false,
+      "intelligence_index": 11.0,
+      "coding_index": 12.32,
+      "math_index": 13.64,
+      "output_tokens_per_second": null,
+      "ttft_seconds": null,
+      "input_price_per_1m": null,
+      "output_price_per_1m": null,
+      "blended_price_per_1m": null,
+      "aa_slug": "midm-k-3-0-pro",
+      "first_seen": "2026-12-01",
+      "release_date": "2026-11-05",
+      "metadata_verified": true,
+      "license": "Proprietary"
     },
     {
       "model_name": "K2 Horizon 7B",

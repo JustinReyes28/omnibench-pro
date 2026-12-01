@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-11-29T04:17:11Z",
+  "updated_at": "2026-12-01T00:13:05Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -5871,6 +5871,27 @@
       "aliases": {
         "artificial_analysis": [
           "Gemma 4 26B A4B Reasoning"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "korea-telecom-mi-dm-k-3-0-pro",
+      "display_name": "Mi:dm K 3.0 Pro",
+      "provider": "Korea Telecom",
+      "release_date": "2026-11-05",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 262000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Mi:dm K 3.0 Pro"
         ],
         "livebench": [],
         "arena": [],

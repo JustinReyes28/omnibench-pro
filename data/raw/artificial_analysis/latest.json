@@ -292,7 +292,7 @@
       "context_window": 1000000,
       "reasoning_mode": "reasoning",
       "thinking_effort": "high",
-      "intelligence_index": 40.0,
+      "intelligence_index": 29.0,
       "coding_index": 41.5,
       "math_index": 48.0,
       "output_tokens_per_second": 181.0,
@@ -301,7 +301,7 @@
       "output_price_per_1m": 2.7,
       "blended_price_per_1m": 1.16,
       "first_seen": "2026-11-10",
-      "aa_slug": "step-5"
+      "aa_slug": "step-5-preview"
     },
     {
       "model_name": "Claude Haiku 5.5 (Max)",

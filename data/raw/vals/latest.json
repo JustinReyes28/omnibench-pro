@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-01T00:12:57Z",
+  "fetched_at": "2026-12-03T14:00:51Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 146,
+  "model_count": 147,
   "models": [
     {
       "vals_model_name": "Claude Fable 5.2 (Max)",
@@ -269,6 +269,17 @@
       "vibe_code": 72.36,
       "cost_per_test_usd": 11.63,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Ergo 1.0",
+      "provider": "Amazon",
+      "vals_index": 56.24,
+      "finance_agent": 53.99,
+      "legal_bench": 43.87,
+      "tax_agent": 32.62,
+      "vibe_code": 71.99,
+      "cost_per_test_usd": 2.18,
+      "first_seen": "2026-12-03"
     },
     {
       "vals_model_name": "MiMo-V2.6-Pro",

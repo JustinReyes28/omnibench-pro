@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-03T09:57:41Z",
+  "updated_at": "2026-12-03T14:01:00Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -5345,15 +5345,17 @@
       "display_name": "Hy4 Flash",
       "provider": "Tencent",
       "release_date": "2026-11-16",
-      "license": "Proprietary",
-      "is_open_weights": false,
+      "license": "Tencent Hy",
+      "is_open_weights": true,
       "context_window": 1048576,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
       "metadata_verified": true,
       "aliases": {
-        "artificial_analysis": [],
+        "artificial_analysis": [
+          "Tencent Hy4 Flash"
+        ],
         "livebench": [],
         "arena": [],
         "vals": [
@@ -5958,6 +5960,48 @@
         "vals": [
           "Step 5"
         ]
+      }
+    },
+    {
+      "canonical_id": "openbmb-minicpm5-15b-a2-5b",
+      "display_name": "MiniCPM5-15B-A2.5B",
+      "provider": "OpenBMB",
+      "release_date": "2026-12-03",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 524000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "MiniCPM5-15B-A2.5B"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "zai-glm-5-4",
+      "display_name": "GLM-5.4",
+      "provider": "Z.AI",
+      "release_date": "2026-12-02",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "livebench": [
+          "glm-5.4"
+        ],
+        "arena": [],
+        "vals": []
       }
     }
   ]

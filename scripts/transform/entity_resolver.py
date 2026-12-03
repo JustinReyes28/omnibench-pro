@@ -19,9 +19,18 @@ _EFFORT_NOISE_RE = re.compile(
     r"-(?:thinking-auto|thinking-\d+k|effort|preview)(?=-|$)",
     re.IGNORECASE,
 )
+_PREVIEW_TOKEN_RE = re.compile(r"(?:^|[^a-z0-9])preview(?:$|[^a-z0-9])", re.IGNORECASE)
+_MODEL_FAMILY_NOISE_RE = re.compile(
+    r"-(?:thinking-auto|thinking-\d+k|effort)(?=-|$)",
+    re.IGNORECASE,
+)
 _WITH_FALLBACK_RE = re.compile(r"(?:\s*,\s*default\s+fallback|\s+with\s+fallback)\b", re.IGNORECASE)
 _REASONING_TAG_RE = re.compile(
     r"\s*\((?:reasoning|thinking|preview|with fallback)\)\s*",
+    re.IGNORECASE,
+)
+_MODEL_FAMILY_TAG_RE = re.compile(
+    r"\s*\((?:reasoning|thinking|with fallback)\)\s*",
     re.IGNORECASE,
 )
 _VENDOR_PREFIX_RE = re.compile(
@@ -60,7 +69,7 @@ _PROVIDER_HINTS: tuple[tuple[tuple[str | re.Pattern[str], ...], str], ...] = (
     (("nemotron", "nvidia"), "NVIDIA"),
     (("mercury", "inception"), "Inception"),
     (("step-", "step "), "StepFun"),
-    (("nova", "amazon"), "Amazon"),
+    (("nova", re.compile(r"\bergo\b", re.IGNORECASE), "amazon"), "Amazon"),
     (("command", "aya", "north ", "north-", "cohere"), "Cohere"),
     (("phi-", "microsoft"), "Microsoft"),
     (("solar", "upstage"), "Upstage"),
@@ -225,14 +234,41 @@ def normalize_slug(raw_name: str) -> str:
     return slug
 
 
+def _is_preview_text(text: str) -> bool:
+    """Returns True if the model identifier explicitly marks a preview release."""
+    return bool(_PREVIEW_TOKEN_RE.search(text or ""))
+
+
+def _v1_base_slug(raw_name: str, provider: str = "") -> str:
+    """Normalizes slug with provider prefix and optional standalone v1.0 suffix stripped."""
+    slug = normalize_slug(raw_name)
+    if provider and provider != "Unknown":
+        prefixes: list[str] = [canonical_provider_prefix(provider)]
+        raw_p = re.sub(r"[^a-z0-9]+", "-", provider.lower()).strip("-")
+        if raw_p not in prefixes:
+            prefixes.append(raw_p)
+        for pfx in prefixes:
+            if pfx and slug.startswith(pfx + "-") and len(slug) > len(pfx) + 1:
+                slug = slug[len(pfx) + 1 :]
+                break
+    m_eff = _EFFORT_SUFFIX_RE.search(slug)
+    eff = m_eff.group(0) if m_eff else ""
+    core = slug[: m_eff.start()] if m_eff else slug
+    if core.endswith("-1-0"):
+        prefix = core[:-4]
+        if prefix and not re.search(r"\d", prefix):
+            core = prefix
+    return core + eff
+
+
 def model_family_key(name_or_slug: str, provider: str = "") -> str:
     """Returns a compact alphanumeric base-family key stripping provider prefixes, dates, and trailing effort tiers."""
     cleaned = _VENDOR_PREFIX_RE.sub("", (name_or_slug or "").strip())
     cleaned = _WITH_FALLBACK_RE.sub("", cleaned)
-    cleaned = _REASONING_TAG_RE.sub("", cleaned)
+    cleaned = _MODEL_FAMILY_TAG_RE.sub("", cleaned)
     slug = re.sub(r"[^a-z0-9]+", "-", cleaned.lower()).strip("-")
     slug = _INLINE_DATE_RE.sub("", slug)
-    slug = _EFFORT_NOISE_RE.sub("", slug)
+    slug = _MODEL_FAMILY_NOISE_RE.sub("", slug)
     slug = _YYYYMMDD_SUFFIX_RE.sub("", slug)
     slug = re.sub(r"-+", "-", slug).strip("-")
     slug = _EFFORT_SUFFIX_RE.sub("", slug)
@@ -556,6 +592,9 @@ class EntityResolver:
             "vals": {},
         }
         self.normalized_lookup: dict[str, str] = {}
+        self.preview_normalized_lookup: dict[str, str] = {}
+        self.v1_base_lookup: dict[tuple[str, str], str] = {}
+        self.preview_v1_base_lookup: dict[tuple[str, str], str] = {}
         self.auto_promoted_ids: set[str] = set()
         self.registry_dirty: bool = False
 
@@ -564,9 +603,11 @@ class EntityResolver:
             if cid in self.canonical_models:
                 raise ValueError(f"Duplicate canonical_id in registry: {cid}")
             self.canonical_models[cid] = entry
-            self.normalized_lookup.setdefault(cid, cid)
-            self.normalized_lookup.setdefault(normalize_slug(cid), cid)
-            self.normalized_lookup.setdefault(normalize_slug(entry["display_name"]), cid)
+            prov = str(entry.get("provider") or "Unknown")
+            norm_map = self.preview_normalized_lookup if _is_preview_text(cid) else self.normalized_lookup
+            norm_map.setdefault(cid, cid)
+            self._index_canonical_keys(cid, cid, prov)
+            self._index_canonical_keys(cid, entry["display_name"], prov)
 
             for src_key, alias_list in entry.get("aliases", {}).items():
                 for alias in alias_list:
@@ -574,9 +615,21 @@ class EntityResolver:
                     if lowered in self.exact_lookup.get(src_key, {}) and self.exact_lookup[src_key][lowered] != cid:
                         raise ValueError(f"Duplicate alias '{alias}' in source '{src_key}'")
                     self.exact_lookup.setdefault(src_key, {})[lowered] = cid
-                    self.normalized_lookup.setdefault(normalize_slug(alias), cid)
+                    self._index_canonical_keys(cid, alias, prov)
 
         self.unmatched_queue: list[dict[str, Any]] = []
+
+    def _index_canonical_keys(self, cid: str, raw_name: str, provider: str) -> None:
+        is_preview_canon = _is_preview_text(cid)
+        norm_map = self.preview_normalized_lookup if is_preview_canon else self.normalized_lookup
+        v1_map = self.preview_v1_base_lookup if is_preview_canon else self.v1_base_lookup
+        norm = normalize_slug(raw_name)
+        if norm:
+            norm_map.setdefault(norm, cid)
+        if provider and provider != "Unknown":
+            v1_slug = _v1_base_slug(raw_name, provider)
+            if v1_slug:
+                v1_map.setdefault((provider, v1_slug), cid)
 
     def _record_alias(self, cid: str, source_key: str, raw_name: str) -> None:
         entry = self.canonical_models.get(cid)
@@ -594,7 +647,7 @@ class EntityResolver:
         src_exact = self.exact_lookup.setdefault(source_key, {})
         if lowered not in src_exact:
             src_exact[lowered] = cid
-        self.normalized_lookup.setdefault(normalize_slug(raw_name), cid)
+        self._index_canonical_keys(cid, raw_name, str(entry.get("provider") or "Unknown"))
 
     def merge_and_retire_canonical(self, source_cid: str, target_cid: str) -> None:
         """Transfers aliases and lookup bindings from an untagged temporary entry to its flagship sibling."""
@@ -615,9 +668,15 @@ class EntityResolver:
                 if v == source_cid:
                     src_dict[k] = target_cid
 
-        for k, v in list(self.normalized_lookup.items()):
-            if v == source_cid:
-                self.normalized_lookup[k] = target_cid
+        for lookup in (
+            self.normalized_lookup,
+            self.preview_normalized_lookup,
+            self.v1_base_lookup,
+            self.preview_v1_base_lookup,
+        ):
+            for k, v in list(lookup.items()):
+                if v == source_cid:
+                    lookup[k] = target_cid
 
         if src_entry.get("is_open_weights") and not tgt_entry.get("is_open_weights"):
             tgt_entry["is_open_weights"] = True
@@ -662,31 +721,64 @@ class EntityResolver:
             return cid, "tier1_exact", self.canonical_models[cid]
 
         # Tier 2: Deterministic Slug & Regex Token Normalization
+        raw_is_preview = _is_preview_text(raw_name)
         norm_slug = normalize_slug(raw_name)
-        if norm_slug in self.normalized_lookup:
-            cid = self.normalized_lookup[norm_slug]
-            if auto_promote or cid in self.auto_promoted_ids:
-                self._record_alias(cid, source_key, raw_name)
-            return cid, "tier2_normalized", self.canonical_models[cid]
+        matched_cid: str | None = None
+        if raw_is_preview and norm_slug in self.preview_normalized_lookup:
+            matched_cid = self.preview_normalized_lookup[norm_slug]
+        elif norm_slug in self.normalized_lookup:
+            matched_cid = self.normalized_lookup[norm_slug]
 
-        # Tier 3: Fuzzy Similarity Candidate Search (guarded by numeric version & effort signature)
+        if matched_cid is not None:
+            if auto_promote or matched_cid in self.auto_promoted_ids:
+                self._record_alias(matched_cid, source_key, raw_name)
+            return matched_cid, "tier2_normalized", self.canonical_models[matched_cid]
+
+        inferred_provider = _infer_provider(raw_name, provider)
+
+        # Tier 2b: Provider-stripped + optional standalone v1.0 equivalence (e.g. "Amazon Ergo" <-> "Ergo 1.0")
+        if inferred_provider != "Unknown":
+            v1_key = (inferred_provider, _v1_base_slug(raw_name, inferred_provider))
+            v1_cid: str | None = None
+            if raw_is_preview and v1_key in self.preview_v1_base_lookup:
+                v1_cid = self.preview_v1_base_lookup[v1_key]
+            elif v1_key in self.v1_base_lookup:
+                v1_cid = self.v1_base_lookup[v1_key]
+            if v1_cid is not None:
+                if auto_promote or v1_cid in self.auto_promoted_ids:
+                    self._record_alias(v1_cid, source_key, raw_name)
+                return v1_cid, "tier2_normalized", self.canonical_models[v1_cid]
+
+        # Tier 3: Fuzzy Similarity Candidate Search (guarded by numeric version, effort, & preview scope)
         norm_sig = _slug_signature(norm_slug)
         best_cid = None
         best_ratio = 0.0
-        for cand_slug, cid in self.normalized_lookup.items():
-            if _slug_signature(cand_slug) != norm_sig:
-                continue
-            ratio = difflib.SequenceMatcher(None, norm_slug, cand_slug).ratio()
-            if ratio > best_ratio:
-                best_ratio = ratio
-                best_cid = cid
+        fuzzy_pools = (
+            (self.preview_normalized_lookup, self.normalized_lookup)
+            if raw_is_preview
+            else (self.normalized_lookup,)
+        )
+        for pool in fuzzy_pools:
+            pool_best_cid = None
+            pool_best_ratio = 0.0
+            for cand_slug, cid in pool.items():
+                if _slug_signature(cand_slug) != norm_sig:
+                    continue
+                ratio = difflib.SequenceMatcher(None, norm_slug, cand_slug).ratio()
+                if ratio > pool_best_ratio:
+                    pool_best_ratio = ratio
+                    pool_best_cid = cid
+            if pool_best_ratio > best_ratio:
+                best_ratio = pool_best_ratio
+                best_cid = pool_best_cid
+            if pool_best_cid and pool_best_ratio >= 0.92:
+                break
 
         if best_cid and best_ratio >= 0.92:
             if auto_promote or best_cid in self.auto_promoted_ids:
                 self._record_alias(best_cid, source_key, raw_name)
             return best_cid, "tier2_fuzzy_high_confidence", self.canonical_models[best_cid]
 
-        inferred_provider = _infer_provider(raw_name, provider)
         effort, reasoning_mode = _infer_effort_and_mode(raw_name)
         clean_display = format_display_name(raw_name, inferred_provider)
 
@@ -727,8 +819,8 @@ class EntityResolver:
             self.canonical_models[auto_cid] = auto_meta
             self.auto_promoted_ids.add(auto_cid)
             self.registry_dirty = True
-            self.normalized_lookup.setdefault(norm_slug, auto_cid)
-            self.normalized_lookup.setdefault(normalize_slug(auto_cid), auto_cid)
+            self._index_canonical_keys(auto_cid, raw_name, effective_provider)
+            self._index_canonical_keys(auto_cid, auto_cid, effective_provider)
             self.exact_lookup.setdefault(source_key, {})[lowered] = auto_cid
             return auto_cid, "tier2_auto_promoted", auto_meta
 

@@ -716,6 +716,124 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertEqual(meta_joy2["provider"], "Joy Future Academy")
             self.assertEqual(len(res.unmatched_queue), 0)
 
+    def test_amazon_ergo_and_v1_provider_prefix_cross_source_resolution(self) -> None:
+        self.assertEqual(_infer_provider("Ergo 1.0", "Unknown"), "Amazon")
+        self.assertEqual(_infer_provider("ergo-1.0", "Unknown"), "Amazon")
+        self.assertEqual(_infer_provider("Amazon Ergo", "Unknown"), "Amazon")
+        # Word-boundary guard prevents false positives on unrelated words containing "ergo"
+        self.assertEqual(_infer_provider("Ergonomic-7B", "Unknown"), "Unknown")
+
+        # Curated amazon-ergo matches AA, LiveBench, and Vals (even with Unknown provider)
+        cid_aa, _, _ = self.resolver.resolve("artificial_analysis", "Amazon Ergo", "Amazon", auto_promote=False)
+        cid_lb, _, _ = self.resolver.resolve("livebench", "ergo-1.0", "Amazon", auto_promote=False)
+        cid_va, _, _ = self.resolver.resolve("vals", "Ergo 1.0", "Unknown", auto_promote=False)
+        self.assertEqual(cid_aa, "amazon-ergo")
+        self.assertEqual(cid_lb, "amazon-ergo")
+        self.assertEqual(cid_va, "amazon-ergo")
+
+        # General v1.0 + provider-prefix equivalence works for uncurated future releases too
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            raw_dir = tmp / "raw"
+            pub_dir = tmp / "public_data"
+            aliases_copy = tmp / "model_aliases.json"
+            unmatched_copy = tmp / "unmatched_models.json"
+            shutil.copy2(ALIASES_PATH, aliases_copy)
+
+            res = EntityResolver(aliases_path=aliases_copy)
+            c1, t1, _ = res.resolve("artificial_analysis", "Amazon Stratus", "Amazon", auto_promote=True)
+            c2, t2, _ = res.resolve("livebench", "stratus-1.0", "Amazon", auto_promote=True)
+            c3, t3, _ = res.resolve("vals", "Stratus 2.0", "Amazon", auto_promote=True)
+            self.assertEqual(c1, "amazon-stratus")
+            self.assertEqual(t1, "tier2_auto_promoted")
+            self.assertEqual(c2, "amazon-stratus")
+            self.assertEqual(t2, "tier2_normalized")
+            self.assertEqual(c3, "amazon-stratus-2-0")
+            self.assertEqual(t3, "tier2_auto_promoted")
+
+            # End-to-end build_unified_dataset graduates Amazon Ergo across AA + LiveBench + Vals (Unknown provider)
+            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+                (raw_dir / src).mkdir(parents=True, exist_ok=True)
+                (raw_dir / src / "latest.json").write_text(
+                    json.dumps({"fetched_at": "2026-12-03T00:00:00Z", "release": "2026-11-06", "models": []}),
+                    encoding="utf-8",
+                )
+            (raw_dir / "artificial_analysis" / "latest.json").write_text(json.dumps({
+                "fetched_at": "2026-12-03T00:00:00Z",
+                "models": [
+                    {"model_name": "Amazon Ergo", "provider": "Amazon", "context_window": 1000000, "open_weights": True, "intelligence_index": 38.0, "coding_index": 42.0, "math_index": 45.0, "output_tokens_per_second": 400.0, "ttft_seconds": 0.5, "input_price_per_1m": 1.0, "output_price_per_1m": 3.0, "blended_price_per_1m": 1.5},
+                ],
+            }), encoding="utf-8")
+            (raw_dir / "livebench" / "latest.json").write_text(json.dumps({
+                "fetched_at": "2026-12-03T00:00:00Z",
+                "release": "2026-11-06",
+                "models": [
+                    {"model_key": "ergo-1.0", "display_name": "Ergo 1.0", "provider": "Amazon", "global_average": 63.1, "coding": 84.4, "mathematics": 63.1, "reasoning": 87.7, "data_analysis": 79.1, "language": 81.7, "instruction_following": 70.2, "agentic_coding": 43.9},
+                ],
+            }), encoding="utf-8")
+            (raw_dir / "vals" / "latest.json").write_text(json.dumps({
+                "fetched_at": "2026-12-03T00:00:00Z",
+                "models": [
+                    {"vals_model_name": "Ergo 1.0", "provider": "Unknown", "vals_index": 56.24, "finance_agent": 54.0, "legal_bench": 44.0, "tax_agent": 32.0, "vibe_code": 71.0, "cost_per_test_usd": 2.18},
+                ],
+            }), encoding="utf-8")
+
+            built = build_unified_dataset(
+                aliases_path=aliases_copy,
+                raw_dir=raw_dir,
+                public_data_dir=pub_dir,
+                unmatched_path=unmatched_copy,
+            )
+            by_id = {m["id"]: m for m in built["models"]}
+            self.assertIn("amazon-ergo", by_id)
+            ergo = by_id["amazon-ergo"]
+            self.assertEqual(ergo["provider"], "Amazon")
+            self.assertEqual(ergo["composite"]["sources_present"], 3)
+            self.assertIsNotNone(ergo["benchmarks"]["artificial_analysis"])
+            self.assertIsNotNone(ergo["benchmarks"]["livebench"])
+            self.assertIsNotNone(ergo["benchmarks"]["vals"])
+
+    def test_preview_canonical_never_swallows_ga_release(self) -> None:
+        # Step 5 GA resolves separately from Step 5 Preview, while preview variants stay on Step 5 Preview
+        cid_ga, _, _ = self.resolver.resolve("artificial_analysis", "Step 5", "StepFun", auto_promote=False)
+        cid_prev_1, _, _ = self.resolver.resolve("artificial_analysis", "Step 5 Preview", "StepFun", auto_promote=False)
+        cid_prev_2, _, _ = self.resolver.resolve("livebench", "Step 5 (Preview)", "StepFun", auto_promote=False)
+        self.assertEqual(cid_ga, "stepfun-step-5")
+        self.assertEqual(cid_prev_1, "stepfun-step-5-preview")
+        self.assertEqual(cid_prev_2, "stepfun-step-5-preview")
+        self.assertNotEqual(
+            model_family_key("stepfun-step-5", "StepFun"),
+            model_family_key("stepfun-step-5-preview", "StepFun"),
+        )
+        self.assertNotEqual(
+            model_family_key("tencent-hy4", "Tencent"),
+            model_family_key("tencent-hy4-preview", "Tencent"),
+        )
+
+        # Even if a GA model is NOT pre-registered in model_aliases.json, it must not match a *-preview canonical ID
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            aliases_copy = tmp / "model_aliases.json"
+            raw_aliases = json.loads(ALIASES_PATH.read_text(encoding="utf-8"))
+            raw_aliases["models"] = [m for m in raw_aliases["models"] if m["canonical_id"] != "stepfun-step-5"]
+            aliases_copy.write_text(json.dumps(raw_aliases, indent=2) + "\n", encoding="utf-8")
+
+            res = EntityResolver(aliases_path=aliases_copy)
+            cid_unreg_ga, tier_ga, _ = res.resolve("artificial_analysis", "Step 5", "StepFun", auto_promote=False)
+            self.assertEqual(tier_ga, "tier3_quarantine")
+            self.assertEqual(cid_unreg_ga, "unmatched-step-5")
+
+            cid_auto_ga, tier_auto, _ = res.resolve("artificial_analysis", "Step 5", "StepFun", auto_promote=True)
+            self.assertEqual(cid_auto_ga, "stepfun-step-5")
+            self.assertEqual(tier_auto, "tier2_auto_promoted")
+
+            cid_prev_still, _, _ = res.resolve("livebench", "Step 5 (Preview)", "StepFun", auto_promote=True)
+            self.assertEqual(cid_prev_still, "stepfun-step-5-preview")
+
+            # LiveBench preview alias for a non-preview canonical (Gemini 3.1 Pro High) still resolves cleanly
+            cid_gem, _, _ = res.resolve("livebench", "gemini-3.1-pro-preview-high", "Google", auto_promote=False)
+            self.assertEqual(cid_gem, "google-gemini-3-1-pro-high")
+
 
 if __name__ == "__main__":
     unittest.main()

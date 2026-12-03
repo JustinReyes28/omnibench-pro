@@ -1208,6 +1208,52 @@ class TestIngestionAdapters(unittest.TestCase):
             self.assertEqual(by_name_again["Grok 4.7 (High)"]["vals_index"], expected_high)
             self.assertEqual(by_name_again["Unrelated LKG Model"]["vals_index"], round(60.00 * 0.97, 2))
 
+    def test_aa_merge_keeps_ga_step_5_separate_from_step_5_preview(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            raw_dir = Path(tmpdir)
+            aa_dir = raw_dir / "artificial_analysis"
+            aa_dir.mkdir(parents=True, exist_ok=True)
+            (aa_dir / "latest.json").write_text(json.dumps({
+                "fetched_at": "2026-11-29T04:17:00Z",
+                "models": [
+                    {
+                        "model_name": "Step 5 Preview",
+                        "provider": "StepFun",
+                        "release_date": "2026-10-08",
+                        "license": "Apache-2.0",
+                        "open_weights": True,
+                        "context_window": 1000000,
+                        "intelligence_index": 29.0,
+                        "coding_index": 41.5,
+                        "math_index": 48.0,
+                        "aa_slug": "step-5-preview",
+                    }
+                ],
+            }), encoding="utf-8")
+
+            fetcher = ArtificialAnalysisFetcher(raw_dir=raw_dir, offline_mode=True)
+            live_models = [
+                {
+                    "model_name": "Step 5",
+                    "provider": "StepFun",
+                    "context_window": 1000000,
+                    "open_weights": False,
+                    "intelligence_index": 40.0,
+                    "coding_index": 44.8,
+                    "math_index": 49.6,
+                    "aa_slug": "step-5",
+                    "_scraped_summary": True,
+                }
+            ]
+            merged = fetcher.merge_with_lkg(live_models)
+            by_name = {m["model_name"]: m for m in merged}
+            self.assertIn("Step 5", by_name)
+            self.assertIn("Step 5 Preview", by_name)
+            self.assertEqual(by_name["Step 5"]["intelligence_index"], 40.0)
+            self.assertEqual(by_name["Step 5"]["aa_slug"], "step-5")
+            self.assertEqual(by_name["Step 5 Preview"]["intelligence_index"], 29.0)
+            self.assertEqual(by_name["Step 5 Preview"]["aa_slug"], "step-5-preview")
+
 
 if __name__ == "__main__":
     unittest.main()

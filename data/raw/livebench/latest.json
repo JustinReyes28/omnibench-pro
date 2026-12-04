@@ -2,7 +2,7 @@
   "source_key": "livebench",
   "source_name": "LiveBench",
   "source_url": "https://livebench.ai/",
-  "fetched_at": "2026-12-04T11:52:09Z",
+  "fetched_at": "2026-12-04T19:59:50Z",
   "status": "live",
   "fetch_status": "live",
   "release": "2026-11-06",
@@ -677,7 +677,11 @@
       "agentic_coding": 24.7,
       "cost_per_question_usd": 0.0318,
       "open_weights": true,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-03",
+      "metadata_verified": true,
+      "license": "Apache-2.0",
+      "context_window": 1048576
     },
     {
       "model_key": "qwen4-max",

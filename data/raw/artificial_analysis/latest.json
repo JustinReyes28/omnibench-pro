@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-04T11:52:08Z",
+  "fetched_at": "2026-12-04T19:59:49Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 196,
+  "model_count": 197,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -225,6 +225,24 @@
       "aa_slug": "muse-wonder-full"
     },
     {
+      "model_name": "MiniMax-M4",
+      "provider": "MiniMax",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 47.0,
+      "coding_index": 52.64,
+      "math_index": 58.28,
+      "output_tokens_per_second": null,
+      "ttft_seconds": null,
+      "input_price_per_1m": 0.522,
+      "output_price_per_1m": 2.61,
+      "blended_price_per_1m": 1.044,
+      "aa_slug": "minimax-m4",
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-03",
+      "metadata_verified": true
+    },
+    {
       "model_name": "Kimi K3.1 Pro (Max)",
       "provider": "Moonshot AI",
       "release_date": "2026-10-23",
@@ -432,26 +450,6 @@
       "blended_price_per_1m": 0.2,
       "first_seen": "2026-11-10",
       "aa_slug": "deepseek-v4-1-flash-1017"
-    },
-    {
-      "model_name": "GLM-5.3 (Max)",
-      "provider": "Z.AI",
-      "release_date": "2026-10-04",
-      "license": "MIT",
-      "open_weights": true,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "intelligence_index": 32.0,
-      "coding_index": 44.8,
-      "math_index": 51.6,
-      "output_tokens_per_second": 80.0,
-      "ttft_seconds": 1.12,
-      "input_price_per_1m": 0.35,
-      "output_price_per_1m": 1.4,
-      "blended_price_per_1m": 0.61,
-      "first_seen": "2026-11-10",
-      "aa_slug": "glm-5-3"
     },
     {
       "model_name": "ERNIE 5.5 Flash Preview",
@@ -1461,6 +1459,26 @@
       "release_date": "2026-10-19",
       "metadata_verified": true,
       "license": "lfm 1.0"
+    },
+    {
+      "model_name": "GLM-5.3 (Max)",
+      "provider": "Z.AI",
+      "release_date": "2026-10-04",
+      "license": "MIT",
+      "open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "intelligence_index": 32.0,
+      "coding_index": 44.8,
+      "math_index": 51.6,
+      "output_tokens_per_second": 80.0,
+      "ttft_seconds": 1.12,
+      "input_price_per_1m": 0.35,
+      "output_price_per_1m": 1.4,
+      "blended_price_per_1m": 0.61,
+      "first_seen": "2026-11-10",
+      "aa_slug": "glm-5-3"
     },
     {
       "model_name": "Qwen3.8 27B (xHigh)",

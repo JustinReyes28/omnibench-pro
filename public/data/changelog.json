@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-04T11:52:57Z",
+  "updated_at": "2026-12-04T20:00:05Z",
   "entries": [
     {
       "date": "2026-12-04",
       "type": "release_sync",
       "summary": "Verified multi-source fleet (159 models requiring >=2 independent benchmarks: 144 full 4/4 coverage, 15 dual-source 2/4 models) with 5-dimension capability profiles.",
       "highlights": [
-        "Newly indexed verified releases include: MiniMax M4, Qwen4 35B A3B Xhigh, GLM-5.4 Max, Amazon Ergo, Gemini 4 Neon, GPT-6.2 Astra (Max)."
+        "Newly indexed verified releases include: MiniMax M4, Qwen4-35B-A3B, GLM-5.4, Amazon Ergo, Gemini 4 Neon, GPT-6.2 Astra (Max)."
       ]
     },
     {

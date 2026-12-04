@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-04T11:52:57Z",
+  "updated_at": "2026-12-04T20:00:05Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -5985,7 +5985,7 @@
     },
     {
       "canonical_id": "zai-glm-5-4-max",
-      "display_name": "GLM-5.4 Max",
+      "display_name": "GLM-5.4",
       "provider": "Z.AI",
       "release_date": "2026-12-02",
       "license": "Proprietary",
@@ -6008,12 +6008,12 @@
     },
     {
       "canonical_id": "alibaba-qwen4-35b-a3b-xhigh",
-      "display_name": "Qwen4 35B A3B Xhigh",
+      "display_name": "Qwen4-35B-A3B",
       "provider": "Alibaba",
       "release_date": "2026-12-03",
       "license": "Apache-2.0",
       "is_open_weights": true,
-      "context_window": 984000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "xhigh",
       "auto_promoted": true,
@@ -6042,7 +6042,9 @@
       "auto_promoted": true,
       "metadata_verified": true,
       "aliases": {
-        "artificial_analysis": [],
+        "artificial_analysis": [
+          "MiniMax-M4"
+        ],
         "livebench": [
           "minimax-m4"
         ],

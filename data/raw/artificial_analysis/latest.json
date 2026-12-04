@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-03T14:00:50Z",
+  "fetched_at": "2026-12-04T11:52:08Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 194,
+  "model_count": 196,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -282,6 +282,24 @@
       "release_date": "2026-11-16",
       "metadata_verified": true,
       "license": "Proprietary"
+    },
+    {
+      "model_name": "GLM-5.4 Max",
+      "provider": "Z AI",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 42.0,
+      "coding_index": 47.04,
+      "math_index": 52.08,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 31.36,
+      "input_price_per_1m": 1.524,
+      "output_price_per_1m": 7.62,
+      "blended_price_per_1m": 3.048,
+      "aa_slug": "glm-5-4",
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-02",
+      "metadata_verified": true
     },
     {
       "model_name": "Step 5",
@@ -674,6 +692,25 @@
       "aa_slug": "muse-spark-open"
     },
     {
+      "model_name": "Qwen4 35B A3B Xhigh",
+      "provider": "Alibaba",
+      "context_window": 984000,
+      "open_weights": true,
+      "intelligence_index": 25.0,
+      "coding_index": 28.0,
+      "math_index": 31.0,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 14.65,
+      "input_price_per_1m": 0.165,
+      "output_price_per_1m": 0.825,
+      "blended_price_per_1m": 0.33,
+      "aa_slug": "qwen4-35b-a3b",
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-03",
+      "metadata_verified": true,
+      "license": "Apache-2.0"
+    },
+    {
       "model_name": "Tencent Hy4 Flash",
       "provider": "Tencent",
       "context_window": 1000000,
@@ -806,26 +843,6 @@
       "release_date": "2026-11-17",
       "metadata_verified": true,
       "license": "Apache-2.0"
-    },
-    {
-      "model_name": "Qwen3.8 27B (xHigh)",
-      "provider": "Alibaba",
-      "release_date": "2026-09-02",
-      "license": "Apache-2.0",
-      "open_weights": true,
-      "context_window": 256000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "xhigh",
-      "intelligence_index": 20.0,
-      "coding_index": 34.2,
-      "math_index": 39.8,
-      "output_tokens_per_second": 38.0,
-      "ttft_seconds": 1.35,
-      "input_price_per_1m": 0.35,
-      "output_price_per_1m": 1.35,
-      "blended_price_per_1m": 0.6,
-      "first_seen": "2026-11-10",
-      "aa_slug": "qwen3-8-27b"
     },
     {
       "model_name": "MiniMax-M3",
@@ -1444,6 +1461,26 @@
       "release_date": "2026-10-19",
       "metadata_verified": true,
       "license": "lfm 1.0"
+    },
+    {
+      "model_name": "Qwen3.8 27B (xHigh)",
+      "provider": "Alibaba",
+      "release_date": "2026-09-02",
+      "license": "Apache-2.0",
+      "open_weights": true,
+      "context_window": 256000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "intelligence_index": 20.0,
+      "coding_index": 34.2,
+      "math_index": 39.8,
+      "output_tokens_per_second": 38.0,
+      "ttft_seconds": 1.35,
+      "input_price_per_1m": 0.35,
+      "output_price_per_1m": 1.35,
+      "blended_price_per_1m": 0.6,
+      "first_seen": "2026-11-10",
+      "aa_slug": "qwen3-8-27b"
     },
     {
       "model_name": "Step 5 Preview",

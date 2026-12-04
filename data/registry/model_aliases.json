@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-03T14:01:00Z",
+  "updated_at": "2026-12-04T11:52:57Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -5984,13 +5984,59 @@
       }
     },
     {
-      "canonical_id": "zai-glm-5-4",
-      "display_name": "GLM-5.4",
+      "canonical_id": "zai-glm-5-4-max",
+      "display_name": "GLM-5.4 Max",
       "provider": "Z.AI",
       "release_date": "2026-12-02",
       "license": "Proprietary",
       "is_open_weights": true,
       "context_window": 1048576,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "GLM-5.4 Max"
+        ],
+        "livebench": [
+          "glm-5.4"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen4-35b-a3b-xhigh",
+      "display_name": "Qwen4 35B A3B Xhigh",
+      "provider": "Alibaba",
+      "release_date": "2026-12-03",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 984000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Qwen4 35B A3B Xhigh"
+        ],
+        "livebench": [
+          "qwen4-35b-a3b"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "minimax-m4",
+      "display_name": "MiniMax M4",
+      "provider": "MiniMax",
+      "release_date": "2026-12-03",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -5998,10 +6044,12 @@
       "aliases": {
         "artificial_analysis": [],
         "livebench": [
-          "glm-5.4"
+          "minimax-m4"
         ],
         "arena": [],
-        "vals": []
+        "vals": [
+          "MiniMax-M4"
+        ]
       }
     }
   ]

@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-03T14:00:51Z",
+  "fetched_at": "2026-12-04T11:52:09Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 147,
+  "model_count": 148,
   "models": [
     {
       "vals_model_name": "Claude Fable 5.2 (Max)",
@@ -172,13 +172,27 @@
       "first_seen": "2026-11-16"
     },
     {
+      "vals_model_name": "MiniMax-M4",
+      "provider": "MiniMax",
+      "vals_index": 61.65,
+      "finance_agent": 66.7,
+      "legal_bench": 42.8,
+      "tax_agent": 44.5,
+      "vibe_code": 76.4,
+      "cost_per_test_usd": 2.35,
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-03",
+      "metadata_verified": true,
+      "context_window": 1000000
+    },
+    {
       "vals_model_name": "Kimi K3.1 Pro (Max)",
       "provider": "Moonshot AI",
       "vals_index": 60.88,
-      "finance_agent": 61.5,
-      "legal_bench": 37.5,
-      "tax_agent": 24.9,
-      "vibe_code": 71.5,
+      "finance_agent": 58.44,
+      "legal_bench": 47.49,
+      "tax_agent": 35.31,
+      "vibe_code": 77.93,
       "cost_per_test_usd": 6.44,
       "first_seen": "2026-11-12"
     },

@@ -2,11 +2,11 @@
   "source_key": "livebench",
   "source_name": "LiveBench",
   "source_url": "https://livebench.ai/",
-  "fetched_at": "2026-12-03T14:00:51Z",
+  "fetched_at": "2026-12-04T11:52:09Z",
   "status": "live",
   "fetch_status": "live",
   "release": "2026-11-06",
-  "model_count": 157,
+  "model_count": 159,
   "models": [
     {
       "model_key": "anthropic-claude-fable-5-1-max",
@@ -501,6 +501,25 @@
       "open_weights": true
     },
     {
+      "model_key": "minimax-m4",
+      "display_name": "MiniMax M4",
+      "provider": "MiniMax",
+      "global_average": 73.0,
+      "coding": 79.3,
+      "mathematics": 68.5,
+      "reasoning": 85.8,
+      "data_analysis": 78.8,
+      "language": 86.8,
+      "instruction_following": 77.3,
+      "agentic_coding": 50.9,
+      "cost_per_question_usd": 0.3931,
+      "open_weights": true,
+      "first_seen": "2026-12-04",
+      "release_date": "2026-12-03",
+      "metadata_verified": true,
+      "context_window": 1000000
+    },
+    {
       "model_key": "mistral-large-4-0",
       "display_name": "Mistral Large 4 1029",
       "provider": "Mistral AI",
@@ -643,6 +662,22 @@
       "cost_per_question_usd": 0.0186,
       "first_seen": "2026-11-10",
       "open_weights": true
+    },
+    {
+      "model_key": "qwen4-35b-a3b",
+      "display_name": "Qwen4-35B-A3B",
+      "provider": "Alibaba",
+      "global_average": 61.1,
+      "coding": 77.8,
+      "mathematics": 49.9,
+      "reasoning": 75.8,
+      "data_analysis": 74.2,
+      "language": 77.5,
+      "instruction_following": 71.1,
+      "agentic_coding": 24.7,
+      "cost_per_question_usd": 0.0318,
+      "open_weights": true,
+      "first_seen": "2026-12-04"
     },
     {
       "model_key": "qwen4-max",

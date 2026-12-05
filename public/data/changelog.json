@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-04T20:00:05Z",
+  "updated_at": "2026-12-05T04:57:11Z",
   "entries": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "type": "release_sync",
       "summary": "Verified multi-source fleet (159 models requiring >=2 independent benchmarks: 144 full 4/4 coverage, 15 dual-source 2/4 models) with 5-dimension capability profiles.",
       "highlights": [

@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-05T04:57:11Z",
+  "updated_at": "2026-12-08T22:43:36Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6052,6 +6052,71 @@
         "vals": [
           "MiniMax-M4"
         ]
+      }
+    },
+    {
+      "canonical_id": "minimax-m4-max",
+      "display_name": "MiniMax-M4 Max",
+      "provider": "MiniMax",
+      "release_date": "2026-12-03",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "MiniMax-M4 Max"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "meta-muse-ember-1-1-max",
+      "display_name": "Muse Ember 1.1 Max",
+      "provider": "Meta",
+      "release_date": "2026-12-08",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Muse Ember 1.1 Max"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": [
+          "Muse Ember 1.1"
+        ]
+      }
+    },
+    {
+      "canonical_id": "inclusionai-ling-3-2-flash",
+      "display_name": "Ling 3.2 Flash",
+      "provider": "InclusionAI",
+      "release_date": "2026-12-05",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Ling 3.2 Flash"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
       }
     }
   ]

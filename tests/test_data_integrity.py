@@ -77,14 +77,25 @@ class TestDataIntegrity(unittest.TestCase):
         ):
             self.assertNotIn(single_outlier, by_id)
 
-        by_lab_top: dict[str, str] = {}
+        # Ensure each lab's #1 model is an established flagship or a newer corroborated release
+        # (blocks older/single-source inversions without failing when newer flagships launch)
+        by_lab_top: dict[str, dict] = {}
         for m in models:
-            by_lab_top.setdefault(m["provider"], m["id"])
-        self.assertEqual(by_lab_top["Z.AI"], "zai-glm-5-3-max")
-        self.assertIn(by_lab_top["xAI"], ("xai-grok-4-7-xhigh", "xai-grok-4-7-high"))
-        self.assertEqual(by_lab_top["DeepSeek"], "deepseek-v4-1-flash-1017")
-        self.assertEqual(by_lab_top["Meta"], "meta-muse-wonder-full-max")
-        self.assertIn(by_lab_top["Google"], ("google-gemini-4-neon-xhigh", "google-gemini-4-carbon-high"))
+            by_lab_top.setdefault(m["provider"], m)
+        lab_flagship_baselines: dict[str, tuple[tuple[str, ...], str]] = {
+            "Z.AI": (("zai-glm-5-4-max", "zai-glm-5-3-max"), "2026-12-02"),
+            "xAI": (("xai-grok-4-7-xhigh", "xai-grok-4-7-high"), "2026-10-12"),
+            "DeepSeek": (("deepseek-v4-1-flash-1017",), "2026-10-17"),
+            "Meta": (("meta-muse-wonder-full-max",), "2026-10-16"),
+            "Google": (("google-gemini-4-neon-xhigh", "google-gemini-4-carbon-high"), "2026-11-18"),
+        }
+        for lab, (allowed_ids, min_successor_date) in lab_flagship_baselines.items():
+            top = by_lab_top[lab]
+            self.assertGreaterEqual(top["composite"]["sources_present"], 2)
+            self.assertTrue(
+                top["id"] in allowed_ids or (top.get("release_date") or "") > min_successor_date,
+                f"Unexpected {lab} flagship inversion: {top['id']} (release_date={top.get('release_date')})",
+            )
 
         # Ensure shrinkage directionality avoids lifting older/low partial models above newer flagships
         self.assertGreater(by_id["openai-gpt-6-sol-max"], by_id["openai-gpt-5-5-high"])

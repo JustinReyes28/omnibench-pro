@@ -2,11 +2,11 @@
   "source_key": "livebench",
   "source_name": "LiveBench",
   "source_url": "https://livebench.ai/",
-  "fetched_at": "2026-12-08T22:43:22Z",
+  "fetched_at": "2026-12-12T03:19:51Z",
   "status": "live",
   "fetch_status": "live",
   "release": "2026-11-06",
-  "model_count": 159,
+  "model_count": 161,
   "models": [
     {
       "model_key": "anthropic-claude-fable-5-1-max",
@@ -356,6 +356,24 @@
       "context_window": 1050000
     },
     {
+      "model_key": "gpt-6.3-astra",
+      "display_name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "global_average": 85.0,
+      "coding": 89.1,
+      "mathematics": 96.6,
+      "reasoning": 90.1,
+      "data_analysis": 82.9,
+      "language": 86.8,
+      "instruction_following": 84.3,
+      "agentic_coding": 74.4,
+      "cost_per_question_usd": 2.3446,
+      "first_seen": "2026-12-12",
+      "release_date": "2026-12-11",
+      "metadata_verified": true,
+      "context_window": 1050000
+    },
+    {
       "model_key": "xai-grok-4-6-high",
       "display_name": "Grok 4.6 (High)",
       "provider": "xAI",
@@ -552,6 +570,24 @@
       "agentic_coding": 9.2,
       "cost_per_question_usd": 0.4252,
       "first_seen": "2026-11-10"
+    },
+    {
+      "model_key": "muse-ember-1.1",
+      "display_name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "global_average": 69.9,
+      "coding": 78.2,
+      "mathematics": 63.7,
+      "reasoning": 90.6,
+      "data_analysis": 80.0,
+      "language": 90.9,
+      "instruction_following": 70.8,
+      "agentic_coding": 40.1,
+      "cost_per_question_usd": 0.0254,
+      "first_seen": "2026-12-12",
+      "release_date": "2026-12-08",
+      "metadata_verified": true,
+      "context_window": 1048576
     },
     {
       "model_key": "meta-muse-spark-1-3",

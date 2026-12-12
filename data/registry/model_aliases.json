@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-08T22:43:36Z",
+  "updated_at": "2026-12-12T03:20:01Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6003,7 +6003,9 @@
           "glm-5.4"
         ],
         "arena": [],
-        "vals": []
+        "vals": [
+          "GLM 5.4"
+        ]
       }
     },
     {
@@ -6077,12 +6079,12 @@
     },
     {
       "canonical_id": "meta-muse-ember-1-1-max",
-      "display_name": "Muse Ember 1.1 Max",
+      "display_name": "Muse Ember 1.1",
       "provider": "Meta",
       "release_date": "2026-12-08",
       "license": "Proprietary",
       "is_open_weights": true,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "max",
       "auto_promoted": true,
@@ -6091,7 +6093,9 @@
         "artificial_analysis": [
           "Muse Ember 1.1 Max"
         ],
-        "livebench": [],
+        "livebench": [
+          "muse-ember-1.1"
+        ],
         "arena": [],
         "vals": [
           "Muse Ember 1.1"
@@ -6113,6 +6117,94 @@
       "aliases": {
         "artificial_analysis": [
           "Ling 3.2 Flash"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-6-3-astra-max",
+      "display_name": "GPT-6.3 Astra Max",
+      "provider": "OpenAI",
+      "release_date": "2026-12-11",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "GPT-6.3 Astra Max"
+        ],
+        "livebench": [
+          "gpt-6.3-astra"
+        ],
+        "arena": [],
+        "vals": [
+          "GPT-6.3 Astra"
+        ]
+      }
+    },
+    {
+      "canonical_id": "reflection-beam-2-0-pre-rl-checkpoint",
+      "display_name": "Beam 2.0 (Pre-RL Checkpoint)",
+      "provider": "Reflection AI",
+      "release_date": "2026-12-11",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Beam 2.0 (Pre-RL Checkpoint)"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "upstage-solar-mini-4-5",
+      "display_name": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "release_date": "2026-12-08",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 524000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Solar Mini 4.5"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "nanbeige4-3-3b",
+      "display_name": "Nanbeige4.3-3B",
+      "provider": "Nanbeige",
+      "release_date": "2026-12-08",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 524000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Nanbeige4.3-3B"
         ],
         "livebench": [],
         "arena": [],

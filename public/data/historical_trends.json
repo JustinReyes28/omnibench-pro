@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-12T03:20:01Z",
+  "updated_at": "2026-12-12T04:41:29Z",
   "timeline": [
     {
       "date": "2026-07-15",
@@ -22,7 +22,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 88.39,
           "blended_per_1m_usd": 4.56
@@ -126,7 +126,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 89.34,
           "blended_per_1m_usd": 4.41
@@ -230,7 +230,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 90.29,
           "blended_per_1m_usd": 4.27
@@ -334,7 +334,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 91.24,
           "blended_per_1m_usd": 4.12
@@ -438,7 +438,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 92.19,
           "blended_per_1m_usd": 3.97
@@ -542,7 +542,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 93.14,
           "blended_per_1m_usd": 3.83
@@ -646,7 +646,7 @@
         },
         {
           "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra Max",
+          "display_name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "unified_quality_score": 94.09,
           "blended_per_1m_usd": 3.68

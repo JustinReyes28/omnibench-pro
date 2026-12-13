@@ -1,28 +1,28 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-12T04:41:29Z",
+  "generated_at": "2026-12-13T03:26:53Z",
   "sources_metadata": {
     "artificial_analysis": {
-      "last_updated": "2026-12-12T03:19:51Z",
+      "last_updated": "2026-12-13T03:26:45Z",
       "status": "live",
       "url": "https://artificialanalysis.ai/",
       "methodology_url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
     },
     "livebench": {
-      "last_updated": "2026-12-12T03:19:51Z",
+      "last_updated": "2026-12-13T03:26:46Z",
       "release": "2026-11-06",
       "status": "live",
       "url": "https://livebench.ai/",
       "repo_url": "https://github.com/LiveBench/new-livebench"
     },
     "arena": {
-      "last_updated": "2026-12-12T03:19:53Z",
+      "last_updated": "2026-12-13T03:26:48Z",
       "status": "live",
       "url": "https://arena.ai/leaderboard",
       "hf_url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
     },
     "vals": {
-      "last_updated": "2026-12-12T03:19:51Z",
+      "last_updated": "2026-12-13T03:26:46Z",
       "status": "live",
       "url": "https://www.vals.ai/benchmarks",
       "methodology_url": "https://www.vals.ai/methodology"
@@ -278,7 +278,7 @@
       },
       "performance": {
         "output_tokens_per_sec": null,
-        "ttft_seconds": null
+        "ttft_seconds": 93.76
       },
       "benchmarks": {
         "artificial_analysis": {

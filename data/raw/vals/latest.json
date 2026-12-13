@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-12T03:19:51Z",
+  "fetched_at": "2026-12-13T03:26:46Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 151,
+  "model_count": 152,
   "models": [
     {
       "vals_model_name": "GPT-6.3 Astra",
@@ -198,6 +198,20 @@
       "vibe_code": 74.76,
       "cost_per_test_usd": 0.15,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Ergo 1.0 (12/11/26)",
+      "provider": "Amazon",
+      "vals_index": 57.48,
+      "finance_agent": 55.18,
+      "legal_bench": 44.83,
+      "tax_agent": 33.34,
+      "vibe_code": 73.57,
+      "cost_per_test_usd": 2.43,
+      "first_seen": "2026-12-13",
+      "release_date": "2026-12-01",
+      "metadata_verified": true,
+      "context_window": 1048576
     },
     {
       "vals_model_name": "Claude Haiku 5.5 (Max)",

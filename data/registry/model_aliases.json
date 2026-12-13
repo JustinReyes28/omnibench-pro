@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-12T04:41:29Z",
+  "updated_at": "2026-12-13T03:26:53Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6209,6 +6209,48 @@
         "livebench": [],
         "arena": [],
         "vals": []
+      }
+    },
+    {
+      "canonical_id": "moss-ai-nex-n3-flash-max",
+      "display_name": "Nex N3-Flash-Preview max",
+      "provider": "MOSS AI",
+      "release_date": "2026-12-11",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Nex N3-Flash-Preview max"
+        ],
+        "livebench": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "amazon-ergo-1-0-12-11-26",
+      "display_name": "Ergo 1.0 (12/11/26)",
+      "provider": "Amazon",
+      "release_date": "2026-12-01",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1048576,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "livebench": [],
+        "arena": [],
+        "vals": [
+          "Ergo 1.0 (12/11/26)"
+        ]
       }
     }
   ]

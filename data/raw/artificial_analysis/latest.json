@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-12T03:19:51Z",
+  "fetched_at": "2026-12-13T03:26:45Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 204,
+  "model_count": 205,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -37,7 +37,7 @@
       "coding_index": 71.68,
       "math_index": 79.36,
       "output_tokens_per_second": null,
-      "ttft_seconds": null,
+      "ttft_seconds": 93.76,
       "input_price_per_1m": 1.839,
       "output_price_per_1m": 9.195,
       "blended_price_per_1m": 3.678,
@@ -523,6 +523,24 @@
       "blended_price_per_1m": 0.475,
       "first_seen": "2026-11-10",
       "aa_slug": "inkling-2-small"
+    },
+    {
+      "model_name": "Nex N3-Flash-Preview max",
+      "provider": "MOSS AI",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 30.0,
+      "coding_index": 33.6,
+      "math_index": 37.2,
+      "output_tokens_per_second": null,
+      "ttft_seconds": null,
+      "input_price_per_1m": null,
+      "output_price_per_1m": null,
+      "blended_price_per_1m": null,
+      "aa_slug": "nex-n3-flash-preview",
+      "first_seen": "2026-12-13",
+      "release_date": "2026-12-11",
+      "metadata_verified": true
     },
     {
       "model_name": "MiMo-V2.6-Pro",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-13T03:26:53Z",
+  "updated_at": "2026-12-16T05:20:06Z",
   "entries": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "type": "release_sync",
-      "summary": "Verified multi-source fleet (161 models requiring >=2 independent benchmarks: 144 full 4/4 coverage, 17 dual-source 2/4 models) with 5-dimension capability profiles.",
+      "summary": "Verified multi-source fleet (161 models requiring >=2 independent benchmarks: 146 full 4/4 coverage, 15 dual-source 2/4 models) with 5-dimension capability profiles.",
       "highlights": [
-        "Newly indexed verified releases include: GPT-6.3 Astra, Muse Ember 1.1, MiniMax M4, Qwen4-35B-A3B, GLM-5.4, Amazon Ergo."
+        "Newly indexed verified releases include: GPT-6.3 Astra (Max), Muse Ember 1.1, MiniMax M4, Qwen4-35B-A3B, GLM-5.4, Amazon Ergo."
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-13T03:26:53Z",
+  "updated_at": "2026-12-16T05:20:06Z",
   "timeline": [
     {
       "date": "2026-07-15",
@@ -10,42 +10,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 91.73,
+          "unified_quality_score": 91.35,
           "blended_per_1m_usd": 19.84
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 90.18,
-          "blended_per_1m_usd": 4.79
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 91.24,
+          "blended_per_1m_usd": 4.56
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 88.39,
-          "blended_per_1m_usd": 4.56
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 89.63,
+          "blended_per_1m_usd": 4.79
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 76.15,
+          "unified_quality_score": 75.83,
           "blended_per_1m_usd": 13.02
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 68.21,
+          "unified_quality_score": 67.85,
           "blended_per_1m_usd": 3.91
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 67.0,
+          "unified_quality_score": 66.53,
           "blended_per_1m_usd": 1.29
         },
         {
@@ -59,7 +59,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 60.11,
+          "unified_quality_score": 60.79,
           "blended_per_1m_usd": 0.25
         },
         {
@@ -80,22 +80,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 56.31,
+          "unified_quality_score": 56.0,
           "blended_per_1m_usd": 0.76
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 54.94,
+          "unified_quality_score": 54.63,
           "blended_per_1m_usd": 0.47
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 52.77,
-          "blended_per_1m_usd": 1.55
         },
         {
           "model_id": "amazon-ergo",
@@ -103,6 +96,13 @@
           "provider": "Amazon",
           "unified_quality_score": 52.59,
           "blended_per_1m_usd": 1.24
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 52.55,
+          "blended_per_1m_usd": 1.55
         }
       ]
     },
@@ -114,42 +114,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 92.68,
+          "unified_quality_score": 92.3,
           "blended_per_1m_usd": 19.2
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 91.13,
-          "blended_per_1m_usd": 4.64
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 92.19,
+          "blended_per_1m_usd": 4.41
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 89.34,
-          "blended_per_1m_usd": 4.41
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 90.58,
+          "blended_per_1m_usd": 4.64
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 77.1,
+          "unified_quality_score": 76.78,
           "blended_per_1m_usd": 12.6
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 69.16,
+          "unified_quality_score": 68.8,
           "blended_per_1m_usd": 3.78
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 67.95,
+          "unified_quality_score": 67.48,
           "blended_per_1m_usd": 1.25
         },
         {
@@ -163,7 +163,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 61.06,
+          "unified_quality_score": 61.74,
           "blended_per_1m_usd": 0.24
         },
         {
@@ -184,22 +184,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 57.26,
+          "unified_quality_score": 56.95,
           "blended_per_1m_usd": 0.73
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 55.89,
+          "unified_quality_score": 55.58,
           "blended_per_1m_usd": 0.46
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 53.72,
-          "blended_per_1m_usd": 1.5
         },
         {
           "model_id": "amazon-ergo",
@@ -207,6 +200,13 @@
           "provider": "Amazon",
           "unified_quality_score": 53.54,
           "blended_per_1m_usd": 1.2
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 53.5,
+          "blended_per_1m_usd": 1.5
         }
       ]
     },
@@ -218,42 +218,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 93.63,
+          "unified_quality_score": 93.25,
           "blended_per_1m_usd": 18.56
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 92.08,
-          "blended_per_1m_usd": 4.48
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 93.14,
+          "blended_per_1m_usd": 4.27
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 90.29,
-          "blended_per_1m_usd": 4.27
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 91.53,
+          "blended_per_1m_usd": 4.48
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 78.05,
+          "unified_quality_score": 77.73,
           "blended_per_1m_usd": 12.18
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 70.11,
+          "unified_quality_score": 69.75,
           "blended_per_1m_usd": 3.65
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 68.9,
+          "unified_quality_score": 68.43,
           "blended_per_1m_usd": 1.21
         },
         {
@@ -267,7 +267,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 62.01,
+          "unified_quality_score": 62.69,
           "blended_per_1m_usd": 0.23
         },
         {
@@ -288,22 +288,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 58.21,
+          "unified_quality_score": 57.9,
           "blended_per_1m_usd": 0.71
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 56.84,
+          "unified_quality_score": 56.53,
           "blended_per_1m_usd": 0.44
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 54.67,
-          "blended_per_1m_usd": 1.45
         },
         {
           "model_id": "amazon-ergo",
@@ -311,6 +304,13 @@
           "provider": "Amazon",
           "unified_quality_score": 54.49,
           "blended_per_1m_usd": 1.16
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 54.45,
+          "blended_per_1m_usd": 1.45
         }
       ]
     },
@@ -322,42 +322,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 94.58,
+          "unified_quality_score": 94.2,
           "blended_per_1m_usd": 17.92
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 93.03,
-          "blended_per_1m_usd": 4.33
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 94.09,
+          "blended_per_1m_usd": 4.12
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 91.24,
-          "blended_per_1m_usd": 4.12
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 92.48,
+          "blended_per_1m_usd": 4.33
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 79.0,
+          "unified_quality_score": 78.68,
           "blended_per_1m_usd": 11.76
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 71.06,
+          "unified_quality_score": 70.7,
           "blended_per_1m_usd": 3.53
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 69.85,
+          "unified_quality_score": 69.38,
           "blended_per_1m_usd": 1.17
         },
         {
@@ -371,7 +371,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 62.96,
+          "unified_quality_score": 63.64,
           "blended_per_1m_usd": 0.22
         },
         {
@@ -392,22 +392,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 59.16,
+          "unified_quality_score": 58.85,
           "blended_per_1m_usd": 0.68
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 57.79,
+          "unified_quality_score": 57.48,
           "blended_per_1m_usd": 0.43
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 55.62,
-          "blended_per_1m_usd": 1.4
         },
         {
           "model_id": "amazon-ergo",
@@ -415,6 +408,13 @@
           "provider": "Amazon",
           "unified_quality_score": 55.44,
           "blended_per_1m_usd": 1.12
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 55.4,
+          "blended_per_1m_usd": 1.4
         }
       ]
     },
@@ -426,42 +426,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 95.53,
+          "unified_quality_score": 95.15,
           "blended_per_1m_usd": 17.28
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 93.98,
-          "blended_per_1m_usd": 4.17
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 95.04,
+          "blended_per_1m_usd": 3.97
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 92.19,
-          "blended_per_1m_usd": 3.97
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 93.43,
+          "blended_per_1m_usd": 4.17
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 79.95,
+          "unified_quality_score": 79.63,
           "blended_per_1m_usd": 11.34
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 72.01,
+          "unified_quality_score": 71.65,
           "blended_per_1m_usd": 3.4
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 70.8,
+          "unified_quality_score": 70.33,
           "blended_per_1m_usd": 1.13
         },
         {
@@ -475,7 +475,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 63.91,
+          "unified_quality_score": 64.59,
           "blended_per_1m_usd": 0.22
         },
         {
@@ -496,22 +496,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 60.11,
+          "unified_quality_score": 59.8,
           "blended_per_1m_usd": 0.66
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 58.74,
+          "unified_quality_score": 58.43,
           "blended_per_1m_usd": 0.41
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 56.57,
-          "blended_per_1m_usd": 1.35
         },
         {
           "model_id": "amazon-ergo",
@@ -519,6 +512,13 @@
           "provider": "Amazon",
           "unified_quality_score": 56.39,
           "blended_per_1m_usd": 1.08
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 56.35,
+          "blended_per_1m_usd": 1.35
         }
       ]
     },
@@ -530,42 +530,42 @@
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 96.48,
+          "unified_quality_score": 96.1,
           "blended_per_1m_usd": 16.64
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 94.93,
-          "blended_per_1m_usd": 4.02
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 95.99,
+          "blended_per_1m_usd": 3.83
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 93.14,
-          "blended_per_1m_usd": 3.83
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 94.38,
+          "blended_per_1m_usd": 4.02
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 80.9,
+          "unified_quality_score": 80.58,
           "blended_per_1m_usd": 10.92
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 72.96,
+          "unified_quality_score": 72.6,
           "blended_per_1m_usd": 3.28
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 71.75,
+          "unified_quality_score": 71.28,
           "blended_per_1m_usd": 1.09
         },
         {
@@ -579,7 +579,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 64.86,
+          "unified_quality_score": 65.54,
           "blended_per_1m_usd": 0.21
         },
         {
@@ -600,22 +600,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 61.06,
+          "unified_quality_score": 60.75,
           "blended_per_1m_usd": 0.63
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 59.69,
+          "unified_quality_score": 59.38,
           "blended_per_1m_usd": 0.4
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 57.52,
-          "blended_per_1m_usd": 1.3
         },
         {
           "model_id": "amazon-ergo",
@@ -623,53 +616,60 @@
           "provider": "Amazon",
           "unified_quality_score": 57.34,
           "blended_per_1m_usd": 1.04
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 57.3,
+          "blended_per_1m_usd": 1.3
         }
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-16",
       "label": "Nov 2026 (Current)",
       "models": [
         {
           "model_id": "anthropic-claude-fable-5-2-max",
           "display_name": "Claude Fable 5.2 (Max)",
           "provider": "Anthropic",
-          "unified_quality_score": 97.43,
+          "unified_quality_score": 97.05,
           "blended_per_1m_usd": 16.0
         },
         {
-          "model_id": "google-gemini-4-neon-xhigh",
-          "display_name": "Gemini 4 Neon",
-          "provider": "Google",
-          "unified_quality_score": 95.88,
-          "blended_per_1m_usd": 3.86
+          "model_id": "openai-gpt-6-3-astra-max",
+          "display_name": "GPT-6.3 Astra (Max)",
+          "provider": "OpenAI",
+          "unified_quality_score": 96.94,
+          "blended_per_1m_usd": 3.68
         },
         {
-          "model_id": "openai-gpt-6-3-astra-max",
-          "display_name": "GPT-6.3 Astra",
-          "provider": "OpenAI",
-          "unified_quality_score": 94.09,
-          "blended_per_1m_usd": 3.68
+          "model_id": "google-gemini-4-neon-xhigh",
+          "display_name": "Gemini 4 Neon (xHigh)",
+          "provider": "Google",
+          "unified_quality_score": 95.33,
+          "blended_per_1m_usd": 3.86
         },
         {
           "model_id": "meta-muse-wonder-full-max",
           "display_name": "Muse Wonder Full (Max)",
           "provider": "Meta",
-          "unified_quality_score": 81.85,
+          "unified_quality_score": 81.53,
           "blended_per_1m_usd": 10.5
         },
         {
           "model_id": "moonshot-kimi-k3-1-pro",
           "display_name": "Kimi K3.1 Pro (Max)",
           "provider": "Moonshot AI",
-          "unified_quality_score": 73.91,
+          "unified_quality_score": 73.55,
           "blended_per_1m_usd": 3.15
         },
         {
           "model_id": "minimax-m4",
           "display_name": "MiniMax M4",
           "provider": "MiniMax",
-          "unified_quality_score": 72.7,
+          "unified_quality_score": 72.23,
           "blended_per_1m_usd": 1.04
         },
         {
@@ -683,7 +683,7 @@
           "model_id": "deepseek-v4-1-flash-1017",
           "display_name": "DeepSeek V4.1 Flash 1017 (Max)",
           "provider": "DeepSeek",
-          "unified_quality_score": 65.81,
+          "unified_quality_score": 66.49,
           "blended_per_1m_usd": 0.2
         },
         {
@@ -704,22 +704,15 @@
           "model_id": "zai-glm-5-3-max",
           "display_name": "GLM-5.3 (Max)",
           "provider": "Z.AI",
-          "unified_quality_score": 62.01,
+          "unified_quality_score": 61.7,
           "blended_per_1m_usd": 0.61
         },
         {
           "model_id": "xiaomi-mimo-v2-6-pro",
           "display_name": "MiMo-V2.6-Pro",
           "provider": "Xiaomi",
-          "unified_quality_score": 60.64,
+          "unified_quality_score": 60.33,
           "blended_per_1m_usd": 0.38
-        },
-        {
-          "model_id": "tencent-hy4",
-          "display_name": "Tencent Hy4",
-          "provider": "Tencent",
-          "unified_quality_score": 58.47,
-          "blended_per_1m_usd": 1.25
         },
         {
           "model_id": "amazon-ergo",
@@ -727,6 +720,13 @@
           "provider": "Amazon",
           "unified_quality_score": 58.29,
           "blended_per_1m_usd": 1.0
+        },
+        {
+          "model_id": "tencent-hy4",
+          "display_name": "Tencent Hy4",
+          "provider": "Tencent",
+          "unified_quality_score": 58.25,
+          "blended_per_1m_usd": 1.25
         }
       ]
     }

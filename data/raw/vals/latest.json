@@ -2,7 +2,7 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-13T03:26:46Z",
+  "fetched_at": "2026-12-16T05:19:57Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
@@ -156,6 +156,31 @@
       "context_window": 1000000
     },
     {
+      "vals_model_name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "vals_index": 61.72,
+      "finance_agent": 64.2,
+      "legal_bench": 50.0,
+      "tax_agent": 34.1,
+      "vibe_code": 70.9,
+      "cost_per_test_usd": 0.14,
+      "first_seen": "2026-12-08",
+      "release_date": "2026-12-08",
+      "metadata_verified": true,
+      "context_window": 1048576
+    },
+    {
+      "vals_model_name": "DeepSeek V4.1 Flash 1017 (Max)",
+      "provider": "DeepSeek",
+      "vals_index": 61.46,
+      "finance_agent": 65.2,
+      "legal_bench": 44.2,
+      "tax_agent": 41.8,
+      "vibe_code": 72.9,
+      "cost_per_test_usd": 0.87,
+      "first_seen": "2026-11-12"
+    },
+    {
       "vals_model_name": "Kimi K3.1 Pro (Max)",
       "provider": "Moonshot AI",
       "vals_index": 61.15,
@@ -170,22 +195,11 @@
       "vals_model_name": "GPT-6.1 Terra (Max)",
       "provider": "OpenAI",
       "vals_index": 59.84,
-      "finance_agent": 56.0,
-      "legal_bench": 29.8,
-      "tax_agent": 17.1,
-      "vibe_code": 75.5,
+      "finance_agent": 57.45,
+      "legal_bench": 46.68,
+      "tax_agent": 34.71,
+      "vibe_code": 76.6,
       "cost_per_test_usd": 2.93,
-      "first_seen": "2026-11-12"
-    },
-    {
-      "vals_model_name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "provider": "DeepSeek",
-      "vals_index": 59.7,
-      "finance_agent": 62.9,
-      "legal_bench": 51.0,
-      "tax_agent": 44.4,
-      "vibe_code": 74.6,
-      "cost_per_test_usd": 0.66,
       "first_seen": "2026-11-12"
     },
     {
@@ -316,6 +330,17 @@
       "first_seen": "2026-11-12"
     },
     {
+      "vals_model_name": "Muse Spark Open (xHigh)",
+      "provider": "Meta",
+      "vals_index": 45.58,
+      "finance_agent": 43.76,
+      "legal_bench": 35.55,
+      "tax_agent": 26.44,
+      "vibe_code": 58.34,
+      "cost_per_test_usd": 4.75,
+      "first_seen": "2026-11-12"
+    },
+    {
       "vals_model_name": "Inkling 2 Mini",
       "provider": "Thinking Machines",
       "vals_index": 44.1,
@@ -418,20 +443,6 @@
       "vibe_code": 77.5,
       "cost_per_test_usd": 21.28,
       "first_seen": "2026-11-12"
-    },
-    {
-      "vals_model_name": "Muse Ember 1.1",
-      "provider": "Meta",
-      "vals_index": 61.73,
-      "finance_agent": 64.2,
-      "legal_bench": 47.1,
-      "tax_agent": 34.1,
-      "vibe_code": 70.9,
-      "cost_per_test_usd": 0.14,
-      "first_seen": "2026-12-08",
-      "release_date": "2026-12-08",
-      "metadata_verified": true,
-      "context_window": 1048576
     },
     {
       "vals_model_name": "Qwen 4 Max",
@@ -567,17 +578,6 @@
       "release_date": "2026-11-16",
       "metadata_verified": true,
       "context_window": 1048576
-    },
-    {
-      "vals_model_name": "Muse Spark Open (xHigh)",
-      "provider": "Meta",
-      "vals_index": 45.43,
-      "finance_agent": 43.61,
-      "legal_bench": 35.44,
-      "tax_agent": 26.35,
-      "vibe_code": 58.15,
-      "cost_per_test_usd": 4.72,
-      "first_seen": "2026-11-12"
     },
     {
       "vals_model_name": "Claude Fable 5.2 (xHigh)",

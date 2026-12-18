@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-16T20:30:32Z",
+  "fetched_at": "2026-12-18T02:57:46Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 207,
+  "model_count": 209,
   "models": [
     {
       "model_name": "Claude Fable 5.2 (Max)",
@@ -372,6 +372,25 @@
       "first_seen": "2026-12-03"
     },
     {
+      "model_name": "Mistral 5 Flash Max",
+      "provider": "Mistral",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 40.0,
+      "coding_index": 44.8,
+      "math_index": 49.6,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 31.37,
+      "input_price_per_1m": 0.249,
+      "output_price_per_1m": 1.245,
+      "blended_price_per_1m": 0.498,
+      "aa_slug": "mistral-5-0-flash",
+      "first_seen": "2026-12-18",
+      "release_date": "2026-12-17",
+      "metadata_verified": true,
+      "license": "Mistral 5 Ecosystem Open Weight"
+    },
+    {
       "model_name": "Amazon Ergo",
       "provider": "Amazon",
       "context_window": 1000000,
@@ -406,6 +425,25 @@
       "blended_price_per_1m": 1.6,
       "first_seen": "2026-11-10",
       "aa_slug": "claude-haiku-5-5"
+    },
+    {
+      "model_name": "Mistral 5 Nano Max",
+      "provider": "Mistral",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 36.0,
+      "coding_index": 40.32,
+      "math_index": 44.64,
+      "output_tokens_per_second": null,
+      "ttft_seconds": 21.1,
+      "input_price_per_1m": 0.144,
+      "output_price_per_1m": 0.72,
+      "blended_price_per_1m": 0.288,
+      "aa_slug": "mistral-5-0-nano",
+      "first_seen": "2026-12-18",
+      "release_date": "2026-12-17",
+      "metadata_verified": true,
+      "license": "Mistral 5 Ecosystem Open Weight"
     },
     {
       "model_name": "Grok 4.7 (xHigh)",

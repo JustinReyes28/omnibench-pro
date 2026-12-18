@@ -834,6 +834,38 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             cid_gem, _, _ = res.resolve("livebench", "gemini-3.1-pro-preview-high", "Google", auto_promote=False)
             self.assertEqual(cid_gem, "google-gemini-3-1-pro-high")
 
+    def test_mmdd_checkpoint_versions_never_collide(self) -> None:
+        self.assertEqual(normalize_slug("DeepSeek V4.1 Flash 1214"), "deepseek-v4-1-flash-1214")
+        self.assertEqual(normalize_slug("DeepSeek V4.1 Flash 1017"), "deepseek-v4-1-flash-1017")
+        self.assertNotEqual(
+            normalize_slug("DeepSeek V4.1 Flash 1214"),
+            normalize_slug("DeepSeek V4.1 Flash 1017"),
+        )
+
+        # Parenthesized Arena MMDD tags and full YYYYMMDD suffixes still normalize cleanly
+        self.assertEqual(normalize_slug("Grok 4.20 Beta (Reasoning, 0309)"), "grok-4-20-beta-reasoning")
+        self.assertEqual(normalize_slug("Grok 4.20 Multi-Agent Beta (0309)"), "grok-4-20-multi-agent-beta")
+        self.assertEqual(normalize_slug("ERNIE-5.0-Preview (1203)"), "ernie-5-0")
+        self.assertEqual(normalize_slug("openai/GPT-5.6-Sol (Thinking)-20261015"), "gpt-5-6-sol")
+
+        # 1214 and 1017 resolve to their distinct canonicals across Vals and LiveBench
+        for src, name_1214, name_1017 in (
+            ("vals", "DeepSeek V4.1 Flash 1214", "DeepSeek V4.1 Flash 1017"),
+            ("livebench", "deepseek-v4.1-flash-1214", "deepseek-v4.1-flash-1017"),
+        ):
+            cid_1214, _, _ = self.resolver.resolve(src, name_1214, "DeepSeek", auto_promote=False)
+            cid_1017, _, _ = self.resolver.resolve(src, name_1017, "DeepSeek", auto_promote=False)
+            self.assertEqual(cid_1214, "deepseek-v4-1-flash-1214-max")
+            self.assertEqual(cid_1017, "deepseek-v4-1-flash-1017")
+
+        # Hypothetical future uncurated checkpoints (bare or parenthesized) never collide with 1017 or 1214
+        for future_name in ("DeepSeek V4.1 Flash 1230", "DeepSeek V4.1 Flash (1230)"):
+            cid_future, tier_future, _ = self.resolver.resolve(
+                "vals", future_name, "DeepSeek", auto_promote=False
+            )
+            self.assertEqual(tier_future, "tier3_quarantine")
+            self.assertNotIn(cid_future, ("deepseek-v4-1-flash-1017", "deepseek-v4-1-flash-1214-max"))
+
 
 if __name__ == "__main__":
     unittest.main()

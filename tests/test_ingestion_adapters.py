@@ -1254,6 +1254,70 @@ class TestIngestionAdapters(unittest.TestCase):
             self.assertEqual(by_name["Step 5 Preview"]["intelligence_index"], 29.0)
             self.assertEqual(by_name["Step 5 Preview"]["aa_slug"], "step-5-preview")
 
+    def test_vals_merge_keeps_deepseek_1214_and_1017_separate(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            raw_dir = Path(tmpdir)
+            vals_dir = raw_dir / "vals"
+            vals_dir.mkdir(parents=True, exist_ok=True)
+            (vals_dir / "latest.json").write_text(json.dumps({
+                "fetched_at": "2026-12-15T00:00:00Z",
+                "models": [
+                    {
+                        "vals_model_name": "DeepSeek V4.1 Flash 1017 (Max)",
+                        "provider": "DeepSeek",
+                        "vals_index": 59.7,
+                        "finance_agent": 57.31,
+                        "legal_bench": 46.57,
+                        "tax_agent": 34.63,
+                        "vibe_code": 76.42,
+                        "cost_per_test_usd": 0.66,
+                    }
+                ],
+            }), encoding="utf-8")
+
+            fetcher = ValsFetcher(raw_dir=raw_dir, offline_mode=True)
+            live_models = [
+                {
+                    "vals_model_name": "DeepSeek V4.1 Flash 1214",
+                    "provider": "DeepSeek",
+                    "vals_index": 61.46,
+                    "finance_agent": 65.2,
+                    "legal_bench": 44.2,
+                    "tax_agent": 41.8,
+                    "vibe_code": 72.9,
+                    "cost_per_test_usd": 0.87,
+                },
+                {
+                    "vals_model_name": "DeepSeek V4.1 Flash 1017",
+                    "provider": "DeepSeek",
+                    "vals_index": 59.7,
+                    "finance_agent": 57.31,
+                    "legal_bench": 46.57,
+                    "tax_agent": 34.63,
+                    "vibe_code": 76.42,
+                    "cost_per_test_usd": 0.66,
+                },
+            ]
+            merged = fetcher.merge_with_lkg(live_models)
+            by_name = {m["vals_model_name"]: m for m in merged}
+            self.assertIn("DeepSeek V4.1 Flash 1214", by_name)
+            self.assertIn("DeepSeek V4.1 Flash 1017 (Max)", by_name)
+            self.assertEqual(by_name["DeepSeek V4.1 Flash 1214"]["vals_index"], 61.46)
+            self.assertEqual(by_name["DeepSeek V4.1 Flash 1017 (Max)"]["vals_index"], 59.7)
+
+    def test_arena_prefers_hf_dataset_before_archive_api(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            adapter = ArenaFetcher(raw_dir=Path(tmpdir), offline_mode=False)
+            sample = [{"arena_model_id": "test-model", "text_elo": 1500}]
+            with patch.object(adapter, "_fetch_from_hf_dataset", return_value=sample) as hf_mock, \
+                 patch.object(adapter, "_fetch_from_archive_api") as api_mock, \
+                 patch.object(adapter, "_fetch_from_github_archive") as gh_mock:
+                result = adapter.fetch_live_models()
+            self.assertEqual(result, sample)
+            hf_mock.assert_called_once()
+            api_mock.assert_not_called()
+            gh_mock.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,11 +2,11 @@
   "source_key": "livebench",
   "source_name": "LiveBench",
   "source_url": "https://livebench.ai/",
-  "fetched_at": "2026-12-18T17:00:16Z",
+  "fetched_at": "2026-12-18T22:33:12Z",
   "status": "live",
   "fetch_status": "live",
   "release": "2026-12-16",
-  "model_count": 163,
+  "model_count": 165,
   "models": [
     {
       "model_key": "anthropic-claude-fable-5-2-xhigh",
@@ -85,6 +85,22 @@
       "open_weights": true
     },
     {
+      "model_key": "deepseek-v4.1-flash-1214",
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "global_average": 70.2,
+      "coding": 67.3,
+      "mathematics": 70.8,
+      "reasoning": 91.1,
+      "data_analysis": 79.4,
+      "language": 82.4,
+      "instruction_following": 77.3,
+      "agentic_coding": 45.8,
+      "cost_per_question_usd": 0.1134,
+      "open_weights": true,
+      "first_seen": "2026-12-18"
+    },
+    {
       "model_key": "ergo-1.0",
       "display_name": "Ergo 1.0",
       "provider": "Amazon",
@@ -145,6 +161,24 @@
       "cost_per_question_usd": 2.459,
       "first_seen": "2026-11-19",
       "release_date": "2026-11-18",
+      "metadata_verified": true,
+      "context_window": 1048576
+    },
+    {
+      "model_key": "gemini-helium",
+      "display_name": "Gemini Helium",
+      "provider": "Google",
+      "global_average": 80.9,
+      "coding": 73.8,
+      "mathematics": 96.1,
+      "reasoning": 90.2,
+      "data_analysis": 81.9,
+      "language": 91.4,
+      "instruction_following": 76.0,
+      "agentic_coding": 72.0,
+      "cost_per_question_usd": 0.885,
+      "first_seen": "2026-12-18",
+      "release_date": "2026-12-18",
       "metadata_verified": true,
       "context_window": 1048576
     },

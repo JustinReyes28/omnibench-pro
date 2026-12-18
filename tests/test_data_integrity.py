@@ -228,6 +228,18 @@ class TestDataIntegrity(unittest.TestCase):
         self.assertGreater(by_id["openai-gpt-6-astra-max"]["pricing"]["blended_per_1m_usd"], 15.0)
         self.assertGreater(by_id["meta-muse-wonder-full-max"]["pricing"]["blended_per_1m_usd"], 8.0)
 
+        # DeepSeek V4.1 Flash 1214 (Max) stays distinct from 1017 with corroborated >=3 sources
+        ds_1214 = by_id["deepseek-v4-1-flash-1214-max"]
+        ds_1017 = by_id["deepseek-v4-1-flash-1017"]
+        self.assertEqual(ds_1214["display_name"], "DeepSeek V4.1 Flash 1214 (Max)")
+        self.assertEqual(ds_1214["release_date"], "2026-12-14")
+        self.assertGreaterEqual(ds_1214["composite"]["sources_present"], 3)
+        self.assertIsNotNone(ds_1214["benchmarks"]["artificial_analysis"])
+        self.assertIsNotNone(ds_1214["benchmarks"]["livebench"])
+        self.assertIsNotNone(ds_1214["benchmarks"]["vals"])
+        self.assertNotEqual(ds_1214["benchmarks"]["vals"]["vals_index"], ds_1017["benchmarks"]["vals"]["vals_index"])
+        self.assertGreater(ds_1214["benchmarks"]["vals"]["vals_index"], ds_1017["benchmarks"]["vals"]["vals_index"])
+
         # Gemini 4 Hydrogen flagship coalesces LiveBench 2.0 + Vals + AA without orphan duplicate; (high) & (xhigh) pass >=2 gate
         self.assertNotIn("google-gemini-4-hydrogen", by_id)
         h_xhigh = by_id["google-gemini-4-hydrogen-xhigh"]

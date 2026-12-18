@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-18T02:57:52Z",
+  "updated_at": "2026-12-18T17:00:27Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6305,12 +6305,12 @@
     },
     {
       "canonical_id": "mistral-5-flash-max",
-      "display_name": "Mistral 5 Flash Max",
+      "display_name": "Mistral 5 Flash",
       "provider": "Mistral AI",
       "release_date": "2026-12-17",
       "license": "Mistral 5 Ecosystem Open Weight",
       "is_open_weights": true,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "max",
       "auto_promoted": true,
@@ -6328,12 +6328,12 @@
     },
     {
       "canonical_id": "mistral-5-nano-max",
-      "display_name": "Mistral 5 Nano Max",
+      "display_name": "Mistral 5 Nano",
       "provider": "Mistral AI",
       "release_date": "2026-12-17",
       "license": "Mistral 5 Ecosystem Open Weight",
       "is_open_weights": true,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "max",
       "auto_promoted": true,
@@ -6347,6 +6347,27 @@
         ],
         "arena": [],
         "vals": []
+      }
+    },
+    {
+      "canonical_id": "google-gemini-helium",
+      "display_name": "Gemini Helium",
+      "provider": "Google",
+      "release_date": "2026-12-18",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1048576,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "livebench": [],
+        "arena": [],
+        "vals": [
+          "Gemini Helium"
+        ]
       }
     }
   ]

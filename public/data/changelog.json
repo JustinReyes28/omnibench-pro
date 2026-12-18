@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-18T02:57:52Z",
+  "updated_at": "2026-12-18T17:00:27Z",
   "entries": [
     {
       "date": "2026-12-18",
       "type": "release_sync",
       "summary": "Verified multi-source fleet (163 models requiring >=2 independent benchmarks: 146 full 4/4 coverage, 17 dual-source 2/4 models) with 5-dimension capability profiles.",
       "highlights": [
-        "Newly indexed verified releases include: Mistral 5 Flash Max, Mistral 5 Nano Max, GPT-6.3 Astra (Max), Muse Ember 1.1, MiniMax M4, Qwen4-35B-A3B."
+        "Newly indexed verified releases include: Mistral 5 Flash, Mistral 5 Nano, GPT-6.3 Astra (Max), Muse Ember 1.1, MiniMax M4, Qwen4-35B-A3B."
       ]
     },
     {

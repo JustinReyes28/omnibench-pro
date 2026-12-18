@@ -12,8 +12,11 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 ALIASES_PATH = ROOT_DIR / "data" / "registry" / "model_aliases.json"
 UNMATCHED_PATH = ROOT_DIR / "data" / "registry" / "unmatched_models.json"
 
-_DATE_SUFFIX_RE = re.compile(r"-(?:202\d{3,5}|\d{4})$")
+_DATE_SUFFIX_RE = re.compile(r"-202\d{3,5}$")
 _YYYYMMDD_SUFFIX_RE = re.compile(r"-202\d{3,5}$")
+_PAREN_MMDD_RE = re.compile(
+    r"(?:,\s*(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])(?=\s*\))|\(\s*(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])\s*\))"
+)
 _INLINE_DATE_RE = re.compile(r"-(?:202\d-\d{2}-\d{2}|202\d{5})(?=-|$)")
 _EFFORT_NOISE_RE = re.compile(
     r"-(?:thinking-auto|thinking-\d+k|effort|preview)(?=-|$)",
@@ -226,6 +229,7 @@ def normalize_slug(raw_name: str) -> str:
     cleaned = _VENDOR_PREFIX_RE.sub("", cleaned)
     cleaned = _WITH_FALLBACK_RE.sub("", cleaned)
     cleaned = _REASONING_TAG_RE.sub("", cleaned)
+    cleaned = _PAREN_MMDD_RE.sub("", cleaned)
     slug = re.sub(r"[^a-z0-9]+", "-", cleaned.lower()).strip("-")
     slug = _INLINE_DATE_RE.sub("", slug)
     slug = _EFFORT_NOISE_RE.sub("", slug)
@@ -364,6 +368,26 @@ def _slug_signature(slug: str) -> tuple[tuple[str, ...], frozenset[str]]:
     nums = tuple(re.findall(r"\d+", slug))
     efforts = frozenset(p for p in parts if p in _EFFORT_TOKENS)
     return nums, efforts
+
+
+_CHECKPOINT_STAMP_RE = re.compile(
+    r"(?:^|[^a-z0-9])((?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])|2[4-9](?:0[1-9]|1[0-2]))(?=$|[^a-z0-9])"
+)
+
+
+def _extract_checkpoint_stamp(text: str) -> str | None:
+    """Extracts a standalone 4-digit MMDD or YYMM checkpoint token (excluding 202x years)."""
+    for m in _CHECKPOINT_STAMP_RE.finditer((text or "").lower()):
+        tok = m.group(1)
+        if not tok.startswith("20"):
+            return tok
+    return None
+
+
+def _has_conflicting_checkpoint(raw_name: str, candidate_id: str) -> bool:
+    raw_cp = _extract_checkpoint_stamp(raw_name)
+    cand_cp = _extract_checkpoint_stamp(candidate_id)
+    return bool(raw_cp and cand_cp and raw_cp != cand_cp)
 
 
 def _infer_provider(raw_name: str, provider: str) -> str:
@@ -728,6 +752,8 @@ class EntityResolver:
             matched_cid = self.preview_normalized_lookup[norm_slug]
         elif norm_slug in self.normalized_lookup:
             matched_cid = self.normalized_lookup[norm_slug]
+        if matched_cid is not None and _has_conflicting_checkpoint(raw_name, matched_cid):
+            matched_cid = None
 
         if matched_cid is not None:
             if auto_promote or matched_cid in self.auto_promoted_ids:
@@ -744,6 +770,8 @@ class EntityResolver:
                 v1_cid = self.preview_v1_base_lookup[v1_key]
             elif v1_key in self.v1_base_lookup:
                 v1_cid = self.v1_base_lookup[v1_key]
+            if v1_cid is not None and _has_conflicting_checkpoint(raw_name, v1_cid):
+                v1_cid = None
             if v1_cid is not None:
                 if auto_promote or v1_cid in self.auto_promoted_ids:
                     self._record_alias(v1_cid, source_key, raw_name)
@@ -762,6 +790,8 @@ class EntityResolver:
             pool_best_cid = None
             pool_best_ratio = 0.0
             for cand_slug, cid in pool.items():
+                if _has_conflicting_checkpoint(raw_name, cid):
+                    continue
                 if _slug_signature(cand_slug) != norm_sig:
                     continue
                 ratio = difflib.SequenceMatcher(None, norm_slug, cand_slug).ratio()

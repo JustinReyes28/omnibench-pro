@@ -510,9 +510,9 @@ class ArenaFetcher(BaseFetcher):
         if self.offline_mode:
             raise ConnectionError("Offline mode active; skipping Arena live fetch")
         for fetcher in (
+            self._fetch_from_hf_dataset,
             self._fetch_from_archive_api,
             self._fetch_from_github_archive,
-            self._fetch_from_hf_dataset,
         ):
             try:
                 models = fetcher()

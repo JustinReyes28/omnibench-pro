@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-19T02:53:55Z",
+  "updated_at": "2026-12-19T16:10:35Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6339,7 +6339,7 @@
     },
     {
       "canonical_id": "google-gemini-helium-xhigh",
-      "display_name": "Gemini Helium",
+      "display_name": "Gemini Helium (xHigh)",
       "provider": "Google",
       "release_date": "2026-12-18",
       "license": "Proprietary",
@@ -6356,7 +6356,9 @@
         "livebench": [
           "gemini-helium"
         ],
-        "arena": [],
+        "arena": [
+          "Gemini Helium (xHigh)"
+        ],
         "vals": [
           "Gemini Helium"
         ]

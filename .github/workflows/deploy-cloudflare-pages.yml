@@ -5,6 +5,10 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
 concurrency:
   group: "cloudflare-pages"
   cancel-in-progress: true
@@ -30,17 +34,55 @@ jobs:
           cache: "pnpm"
 
       - name: Install dependencies
-        run: pnpm install --frozen-lockfile
+        id: install
+        run: |
+          set -o pipefail
+          echo "=== Step: Install dependencies ===" >> /tmp/ci-failure.log
+          pnpm install --frozen-lockfile 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Typecheck and build production bundle
+        id: build
         run: |
-          pnpm run typecheck
-          pnpm run build
+          set -o pipefail
+          echo "=== Step: Typecheck and build production bundle ===" >> /tmp/ci-failure.log
+          {
+            pnpm run typecheck
+            pnpm run build
+          } 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Deploy to Cloudflare Pages
+        id: deploy
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy
+
+      - name: Auto-Close Resolved Failure Issues
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/ci/report_ci_issue.py resolve \
+            --workflow-key deploy-cloudflare-pages \
+            --workflow-name "Deploy Benchmark Site to Cloudflare Pages" \
+            --kind failure
+
+      - name: Report Workflow Failure to Issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -f scripts/ci/report_ci_issue.py ]; then
+            python3 scripts/ci/report_ci_issue.py report-failure \
+              --workflow-key deploy-cloudflare-pages \
+              --workflow-name "Deploy Benchmark Site to Cloudflare Pages" \
+              --log-file /tmp/ci-failure.log \
+              --step-outcomes "install=${{ steps.install.outcome }},build=${{ steps.build.outcome }},deploy=${{ steps.deploy.outcome }}" \
+              --redact-env CLOUDFLARE_API_TOKEN \
+              --redact-env CLOUDFLARE_ACCOUNT_ID \
+              --redact-env GH_TOKEN
+          fi

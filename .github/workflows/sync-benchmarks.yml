@@ -28,37 +28,110 @@ jobs:
           cache-dependency-path: "requirements-etl.txt"
 
       - name: Install Python ETL dependencies
-        run: pip install -r requirements-etl.txt
+        id: deps
+        run: |
+          set -o pipefail
+          echo "=== Step: Install Python ETL dependencies ===" >> /tmp/ci-failure.log
+          pip install -r requirements-etl.txt 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Run Phase 1 Ingestion Adapters
+        id: ingest
         env:
           OMNIBENCH_OFFLINE: "0"
           OMNIBENCH_MIN_REFRESH_HOURS: ${{ github.event_name == 'schedule' && '5.5' || '0' }}
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python -m scripts.ingest.run_all
+        run: |
+          set -o pipefail
+          echo "=== Step: Run Phase 1 Ingestion Adapters ===" >> /tmp/ci-failure.log
+          python -m scripts.ingest.run_all 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Run Phase 2 Entity Resolution and Normalization
-        run: python -m scripts.transform.build_dataset
+        id: transform
+        run: |
+          set -o pipefail
+          echo "=== Step: Run Phase 2 Entity Resolution and Normalization ===" >> /tmp/ci-failure.log
+          python -m scripts.transform.build_dataset 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Run Phase 3 Data Integrity Gate
-        run: pytest tests/test_data_integrity.py
+        id: integrity
+        run: |
+          set -o pipefail
+          echo "=== Step: Run Phase 3 Data Integrity Gate ===" >> /tmp/ci-failure.log
+          pytest tests/test_data_integrity.py 2>&1 | tee -a /tmp/ci-failure.log
 
       - name: Check for Semantic Benchmark Changes
         id: diff_check
         run: |
-          if python -m scripts.ci.semantic_diff_check; then
-            echo "changed=true" >> $GITHUB_OUTPUT
+          set -o pipefail
+          echo "=== Step: Semantic Diff Check ===" >> /tmp/ci-failure.log
+          set +e
+          python -m scripts.ci.semantic_diff_check 2>&1 | tee -a /tmp/ci-failure.log
+          rc=${PIPESTATUS[0]}
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$rc" -eq 2 ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            echo "changed=false" >> $GITHUB_OUTPUT
+            exit "$rc"
           fi
 
       - name: Update Historical Trends and Commit Changes
+        id: commit_push
         if: steps.diff_check.outputs.changed == 'true'
         run: |
-          python -m scripts.ci.archive_snapshot
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ public/data/
-          git commit -m "chore(data): sync latest AI benchmark scores [$(date -u +'%Y-%m-%d')]"
-          git push
+          set -o pipefail
+          echo "=== Step: Update Historical Trends and Commit Changes ===" >> /tmp/ci-failure.log
+          {
+            python -m scripts.ci.archive_snapshot
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ public/data/
+            git commit -m "chore(data): sync latest AI benchmark scores [$(date -u +'%Y-%m-%d')]"
+            git push
+          } 2>&1 | tee -a /tmp/ci-failure.log
+
+      - name: Check Upstream Ingestion Freshness
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 scripts/ci/report_ci_issue.py check-ingest-health \
+            --workflow-key sync-benchmarks \
+            --workflow-name "Sync Upstream AI Benchmarks (ETL)" \
+            --log-file /tmp/ci-failure.log \
+            --max-age-hours 30 \
+            --redact-env AA_API_KEY \
+            --redact-env HF_TOKEN \
+            --redact-env GH_TOKEN
+
+      - name: Auto-Close Resolved Failure Issues
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/ci/report_ci_issue.py resolve \
+            --workflow-key sync-benchmarks \
+            --workflow-name "Sync Upstream AI Benchmarks (ETL)" \
+            --kind failure
+
+      - name: Report Workflow Failure to Issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -f scripts/ci/report_ci_issue.py ]; then
+            python3 scripts/ci/report_ci_issue.py report-failure \
+              --workflow-key sync-benchmarks \
+              --workflow-name "Sync Upstream AI Benchmarks (ETL)" \
+              --log-file /tmp/ci-failure.log \
+              --step-outcomes "deps=${{ steps.deps.outcome }},ingest=${{ steps.ingest.outcome }},transform=${{ steps.transform.outcome }},integrity=${{ steps.integrity.outcome }},diff_check=${{ steps.diff_check.outcome }},commit_push=${{ steps.commit_push.outcome }}" \
+              --redact-env AA_API_KEY \
+              --redact-env HF_TOKEN \
+              --redact-env GH_TOKEN
+          fi

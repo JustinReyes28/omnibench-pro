@@ -119,14 +119,14 @@ class TestCIReporting(unittest.TestCase):
             # One corrupt
             (raw_dir / "vals" / "latest.json").write_text("{not-json", encoding="utf-8")
             # One missing
-            (raw_dir / "livebench" / "latest.json").unlink()
+            (raw_dir / "epoch" / "latest.json").unlink()
 
             flagged = {item["source"]: item for item in check_stale_sources(raw_dir, max_age_hours=30.0, now=now)}
-            self.assertEqual(set(flagged.keys()), {"arena", "vals", "livebench"})
+            self.assertEqual(set(flagged.keys()), {"arena", "vals", "epoch"})
             self.assertEqual(flagged["arena"]["reason"], "stale_snapshot")
             self.assertEqual(flagged["arena"]["age_hours"], 40.0)
             self.assertEqual(flagged["vals"]["reason"], "missing_or_invalid_snapshot")
-            self.assertEqual(flagged["livebench"]["reason"], "missing_or_invalid_snapshot")
+            self.assertEqual(flagged["epoch"]["reason"], "missing_or_invalid_snapshot")
 
     def test_extract_ingest_warnings_deduplicates_and_redacts(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

@@ -14,7 +14,7 @@ from typing import Any, Iterable, Mapping
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 RAW_DATA_DIR = ROOT_DIR / "data" / "raw"
-EXPECTED_SOURCES = ("artificial_analysis", "livebench", "arena", "vals")
+EXPECTED_SOURCES = ("artificial_analysis", "epoch", "arena", "vals")
 DEFAULT_LABEL = "ci-failure"
 DEFAULT_MAX_LINES = 150
 DEFAULT_MAX_CHARS = 25_000

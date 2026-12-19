@@ -16,7 +16,7 @@ omnibench-pro/
 ├── data/
 │   ├── raw/                               # Last-Known-Good raw upstream snapshots
 │   │   ├── artificial_analysis/latest.json
-│   │   ├── livebench/latest.json
+│   │   ├── epoch/latest.json
 │   │   ├── arena/latest.json
 │   │   └── vals/latest.json
 │   └── registry/
@@ -33,7 +33,7 @@ omnibench-pro/
 │   ├── ingest/
 │   │   ├── base_fetcher.py
 │   │   ├── fetch_artificial_analysis.py
-│   │   ├── fetch_livebench.py
+│   │   ├── fetch_epoch.py
 │   │   ├── fetch_arena.py
 │   │   ├── fetch_vals.py
 │   │   └── run_all.py
@@ -81,7 +81,7 @@ omnibench-pro/
 
 | Phase | Specification File | Core Scope | Exit Gate Criteria |
 | :--- | :--- | :--- | :--- |
-| **Phase 1** | `PHASE_1_DATA_SOURCES_AND_INGESTION_SPEC.md` | Python adapters for Artificial Analysis API v2, LiveBench CSV/JSON, Arena.ai HF Space, and Vals.ai. | `python -m scripts.ingest.run_all` populates all 4 `data/raw/<source>/latest.json` files with LKG fallback. |
+| **Phase 1** | `PHASE_1_DATA_SOURCES_AND_INGESTION_SPEC.md` | Python adapters for Artificial Analysis API v2, Epoch AI ECI ZIP/CSV, Arena.ai HF Space, and Vals.ai. | `python -m scripts.ingest.run_all` populates all 4 `data/raw/<source>/latest.json` files with LKG fallback. |
 | **Phase 2** | `PHASE_2_SCHEMA_NORMALIZATION_AND_COMPOSITE_INDEX.md` | Alias reconciliation (`model_aliases.json`), Pydantic v2 schemas, calibrated normalization, and Pareto frontier calculation. | `python -m scripts.transform.build_dataset` outputs valid `public/data/models_unified.json` with zero NaN tokens. |
 | **Phase 3** | `PHASE_3_GITHUB_ACTIONS_ETL_AND_STATIC_DATA_STORE.md` | Daily cron workflow (`sync-benchmarks.yml`), semantic diff check, changelog generation, and data regression tests. | pytest passes; unchanged runs create zero noisy commits; 10%+ model drop aborts commit. |
 | **Phase 4** | `PHASE_4_FRONTEND_DASHBOARD_AND_VISUALIZATION_ENGINE.md` | React 18 + TypeScript + Vite SPA with Master Leaderboard, Weight Mixer, Pareto Scatter Plot, and Radar Comparison. | `npm run build` succeeds; `dist/_redirects` and `dist/_headers` are present; weight sliders recalculate in < 16ms. |
@@ -91,17 +91,17 @@ omnibench-pro/
 
 ## 3. Client-Side Dynamic Weighting Formula (`src/lib/scoring.ts`)
 
-When a user drags the weight sliders in the frontend (e.g., setting Artificial Analysis = $w_{aa}$, LiveBench = $w_{lb}$, Arena.ai = $w_{ar}$, Vals.ai = $w_{va}$), compute each model's dynamic composite score over the set of sources $S_m$ present for model $m$:
+When a user drags the weight sliders in the frontend (e.g., setting Artificial Analysis = $w_{aa}$, Epoch AI ECI = $w_{ep}$, Arena.ai = $w_{ar}$, Vals.ai = $w_{va}$), compute each model's dynamic composite score over the set of sources $S_m$ present for model $m$:
 
 ```typescript
 export function computeDynamicCompositeScore(
-  normalizedScores: { aa?: number; lb?: number; ar?: number; va?: number },
-  weights: { aa: number; lb: number; ar: number; va: number }
+  normalizedScores: { aa?: number; ep?: number; ar?: number; va?: number },
+  weights: { aa: number; ep: number; ar: number; va: number }
 ): number | null {
   let weightedSum = 0;
   let activeWeightTotal = 0;
 
-  for (const key of ["aa", "lb", "ar", "va"] as const) {
+  for (const key of ["aa", "ep", "ar", "va"] as const) {
     const score = normalizedScores[key];
     const weight = weights[key];
     if (typeof score === "number" && !Number.isNaN(score) && weight > 0) {

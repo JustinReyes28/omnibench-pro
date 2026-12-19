@@ -53,7 +53,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
 
     def test_version_and_effort_signature_prevents_fuzzy_collision(self) -> None:
         cid_fable, _, _ = self.resolver.resolve("artificial_analysis", "Claude Fable 5.2 (Max)")
-        cid_fable_xh, _, _ = self.resolver.resolve("livebench", "anthropic-claude-fable-5-2-xhigh")
+        cid_fable_xh, _, _ = self.resolver.resolve("epoch", "anthropic-claude-fable-5-2-xhigh")
         cid_inkling2, _, _ = self.resolver.resolve("vals", "Inkling 2 Small")
         self.assertEqual(cid_fable, "anthropic-claude-fable-5-2-max")
         self.assertEqual(cid_fable_xh, "anthropic-claude-fable-5-2-xhigh")
@@ -177,14 +177,14 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             unmatched_copy = tmp / "unmatched_models.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "release": "2026-12-01", "models": []}),
                     encoding="utf-8",
                 )
 
-            # Day 0: Vals releases "Gemini 5 Nova" BEFORE AA splits effort tiers; LB has multi-row gpt-5.5
+            # Day 0: Vals releases "Gemini 5 Nova" BEFORE AA splits effort tiers; Epoch has multi-row gpt-5.5
             (raw_dir / "vals" / "latest.json").write_text(json.dumps({
                 "fetched_at": "2026-12-01T00:00:00Z",
                 "models": [
@@ -200,12 +200,12 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
                     }
                 ],
             }), encoding="utf-8")
-            (raw_dir / "livebench" / "latest.json").write_text(json.dumps({
+            (raw_dir / "epoch" / "latest.json").write_text(json.dumps({
                 "fetched_at": "2026-12-01T00:00:00Z",
                 "release": "2026-12-01",
                 "models": [
-                    {"model_key": "gpt-5.5", "display_name": "gpt-5.5", "provider": "OpenAI", "global_average": 71.0, "coding": 71.0, "mathematics": 71.0, "reasoning": 71.0, "data_analysis": 71.0, "language": 71.0, "instruction_following": 71.0, "agentic_coding": 71.0},
-                    {"model_key": "gpt-5.5-high", "display_name": "gpt-5.5-high", "provider": "OpenAI", "global_average": 73.0, "coding": 73.0, "mathematics": 73.0, "reasoning": 73.0, "data_analysis": 73.0, "language": 73.0, "instruction_following": 73.0, "agentic_coding": 73.0},
+                    {"epoch_model_name": "gpt-5.5", "display_name": "gpt-5.5", "provider": "OpenAI", "eci": 160.0, "eci_ci_low": 157.5, "eci_ci_high": 162.5, "coding_eci": 159.0, "math_eci": 161.0, "reasoning_eci": 160.5, "agentic_eci": 158.0, "knowledge_eci": 159.5, "benchmarks_evaluated": 14},
+                    {"epoch_model_name": "gpt-5.5-high", "display_name": "gpt-5.5-high", "provider": "OpenAI", "eci": 162.0, "eci_ci_low": 159.5, "eci_ci_high": 164.5, "coding_eci": 161.0, "math_eci": 163.0, "reasoning_eci": 162.5, "agentic_eci": 160.0, "knowledge_eci": 161.5, "benchmarks_evaluated": 14},
                 ],
             }), encoding="utf-8")
 
@@ -244,12 +244,12 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertIsNotNone(nova_xh["benchmarks"]["artificial_analysis"])
             self.assertIsNotNone(nova_xh["benchmarks"]["vals"])
             self.assertIn("google-gemini-5-nova-high", by_id)
-            # Multi-row LB family ("gpt-5.5" + "gpt-5.5-high") did NOT wrongly collapse into AA's "GPT-5.5 (xHigh)"
+            # Multi-row Epoch family ("gpt-5.5" + "gpt-5.5-high") did NOT wrongly collapse into AA's "GPT-5.5 (xHigh)"
             self.assertIn("openai-gpt-5-5", by_id)
             self.assertIn("openai-gpt-5-5-high", by_id)
             self.assertIn("openai-gpt-5-5-xhigh", by_id)
 
-    def test_livebench_snapshot_release_ignored_and_auto_metadata_upgraded(self) -> None:
+    def test_epoch_snapshot_release_ignored_and_auto_metadata_upgraded(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp = Path(tmpdir)
             raw_dir = tmp / "raw"
@@ -258,32 +258,33 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             unmatched_copy = tmp / "unmatched_models.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-12-05T00:00:00Z", "release": "2026-12-05", "models": []}),
                     encoding="utf-8",
                 )
 
-            # LiveBench snapshot filename release ("2026-12-05") must NOT override item's first_seen ("2026-12-03")
-            lb_path = raw_dir / "livebench" / "latest.json"
-            lb_path.write_text(json.dumps({
+            # Epoch snapshot release ("2026-12-05") must NOT override item's first_seen ("2026-12-03")
+            ep_path = raw_dir / "epoch" / "latest.json"
+            ep_path.write_text(json.dumps({
                 "fetched_at": "2026-12-05T00:00:00Z",
                 "release": "2026-12-05",
                 "models": [
                     {
-                        "model_key": "grok-build-9.9",
+                        "epoch_model_name": "grok-build-9.9",
                         "display_name": "grok-build-9.9",
                         "provider": "Unknown",
                         "first_seen": "2026-12-03",
-                        "global_average": 75.0,
-                        "coding": 80.0,
-                        "mathematics": 75.0,
-                        "reasoning": 75.0,
-                        "data_analysis": 75.0,
-                        "language": 75.0,
-                        "instruction_following": 75.0,
-                        "agentic_coding": 75.0,
+                        "eci": 165.0,
+                        "eci_ci_low": 162.5,
+                        "eci_ci_high": 167.5,
+                        "coding_eci": 166.0,
+                        "math_eci": 164.0,
+                        "reasoning_eci": 165.0,
+                        "agentic_eci": 165.5,
+                        "knowledge_eci": 164.5,
+                        "benchmarks_evaluated": 12,
                     }
                 ],
             }), encoding="utf-8")
@@ -301,12 +302,12 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertEqual(g["release_date"], "2026-12-03")
 
             # Later, enricher fills in true upstream release_date, context_window, and open_weights
-            lb_data = json.loads(lb_path.read_text(encoding="utf-8"))
-            lb_data["models"][0]["release_date"] = "2026-08-19"
-            lb_data["models"][0]["context_window"] = 256000
-            lb_data["models"][0]["open_weights"] = True
-            lb_data["models"][0]["license"] = "Apache-2.0"
-            lb_path.write_text(json.dumps(lb_data), encoding="utf-8")
+            ep_data = json.loads(ep_path.read_text(encoding="utf-8"))
+            ep_data["models"][0]["release_date"] = "2026-08-19"
+            ep_data["models"][0]["context_window"] = 256000
+            ep_data["models"][0]["open_weights"] = True
+            ep_data["models"][0]["license"] = "Apache-2.0"
+            ep_path.write_text(json.dumps(ep_data), encoding="utf-8")
 
             build2 = build_unified_dataset(
                 aliases_path=aliases_copy,
@@ -336,29 +337,30 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             unmatched_copy = tmp / "unmatched_models.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-11-13T00:00:00Z", "release": "2026-06-25", "models": []}),
                     encoding="utf-8",
                 )
 
-            (raw_dir / "livebench" / "latest.json").write_text(json.dumps({
+            (raw_dir / "epoch" / "latest.json").write_text(json.dumps({
                 "fetched_at": "2026-11-13T00:00:00Z",
                 "release": "2026-06-25",
                 "models": [
                     {
-                        "model_key": "glm-5.2",
+                        "epoch_model_name": "glm-5.2",
                         "display_name": "GLM-5.2",
                         "provider": "Z.AI",
-                        "global_average": 65.0,
-                        "coding": 66.0,
-                        "mathematics": 68.0,
-                        "reasoning": 64.0,
-                        "data_analysis": 63.0,
-                        "language": 65.0,
-                        "instruction_following": 64.0,
-                        "agentic_coding": 65.0,
+                        "eci": 153.1,
+                        "eci_ci_low": 151.0,
+                        "eci_ci_high": 155.2,
+                        "coding_eci": 154.0,
+                        "math_eci": 152.5,
+                        "reasoning_eci": 153.0,
+                        "agentic_eci": 152.0,
+                        "knowledge_eci": 153.2,
+                        "benchmarks_evaluated": 10,
                     }
                 ],
             }), encoding="utf-8")
@@ -403,7 +405,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             )
             by_id = {m["id"]: m for m in built["models"]}
             self.assertIn("zai-glm-5-2", by_id)
-            self.assertIsNotNone(by_id["zai-glm-5-2"]["benchmarks"]["livebench"])
+            self.assertIsNotNone(by_id["zai-glm-5-2"]["benchmarks"]["epoch"])
             self.assertNotIn("cohere-legacy-chat", by_id)
 
             saved_registry = json.loads(aliases_copy.read_text(encoding="utf-8"))
@@ -426,7 +428,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             raw_aliases["models"] = [m for m in raw_aliases["models"] if not m.get("auto_promoted")]
             aliases_copy.write_text(json.dumps(raw_aliases, indent=2) + "\n", encoding="utf-8")
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-11-13T00:00:00Z", "release": "2026-11-13", "models": []}),
@@ -503,7 +505,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             raw_aliases["models"] = [m for m in raw_aliases["models"] if not m.get("auto_promoted")]
             aliases_copy.write_text(json.dumps(raw_aliases, indent=2) + "\n", encoding="utf-8")
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-11-13T00:00:00Z", "release": "2026-11-13", "models": []}),
@@ -572,27 +574,27 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
     def test_min_sources_gate_auto_graduation_and_capability_calibration(self) -> None:
         # 1. Downward-only Bayesian shrinkage prevents inflated 2/4 scores without lifting weak 2/4 models
         high_partial = compute_weighted_composite(
-            {"aa": 92.0, "lb": None, "ar": None, "va": 92.0},
-            {"aa": 0.30, "lb": 0.30, "ar": 0.15, "va": 0.25},
+            {"aa": 92.0, "ep": None, "ar": None, "va": 92.0},
+            {"aa": 0.30, "ep": 0.30, "ar": 0.15, "va": 0.25},
         )
         self.assertGreater(high_partial, 75.0)
         self.assertLess(high_partial, 92.0)
 
         low_partial = compute_weighted_composite(
-            {"aa": 6.0, "lb": None, "ar": 4.0, "va": None},
-            {"aa": 0.30, "lb": 0.30, "ar": 0.15, "va": 0.25},
+            {"aa": 6.0, "ep": None, "ar": 4.0, "va": None},
+            {"aa": 0.30, "ep": 0.30, "ar": 0.15, "va": 0.25},
         )
         self.assertLessEqual(low_partial, 6.0)
 
         # 2. Sparse capability coverage guard rejects < 35% weighted domain coverage
         sparse_cap = compute_capability_score(
-            {"va_vals_index": None, "va_finance": None, "va_legal": None, "va_tax": None, "lb_data_analysis": 88.0},
-            {"va_vals_index": 0.35, "va_finance": 0.22, "va_legal": 0.22, "va_tax": 0.11, "lb_data_analysis": 0.10},
+            {"va_vals_index": None, "va_finance": None, "va_legal": None, "va_tax": None, "ep_know": 88.0},
+            {"va_vals_index": 0.35, "va_finance": 0.22, "va_legal": 0.22, "va_tax": 0.11, "ep_know": 0.10},
         )
         self.assertIsNone(sparse_cap)
         full_cap = compute_capability_score(
-            {"aa_coding": 90.0, "lb_coding": 84.0, "lb_agentic": 86.0, "ar_coding": 80.0},
-            {"aa_coding": 0.32, "lb_coding": 0.28, "lb_agentic": 0.18, "ar_coding": 0.22},
+            {"aa_code": 90.0, "ep_code": 84.0, "ar_code": 80.0, "va_vibe": 86.0},
+            {"aa_code": 0.40, "ep_code": 0.25, "ar_code": 0.20, "va_vibe": 0.15},
         )
         self.assertIsNotNone(full_cap)
         self.assertGreaterEqual(full_cap, 80.0)
@@ -606,7 +608,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             unmatched_copy = tmp / "unmatched_models.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
 
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "release": "2026-12-01", "models": []}),
@@ -723,12 +725,12 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
         # Word-boundary guard prevents false positives on unrelated words containing "ergo"
         self.assertEqual(_infer_provider("Ergonomic-7B", "Unknown"), "Unknown")
 
-        # Curated amazon-ergo matches AA, LiveBench, and Vals (even with Unknown provider)
+        # Curated amazon-ergo matches AA, Epoch, and Vals (even with Unknown provider)
         cid_aa, _, _ = self.resolver.resolve("artificial_analysis", "Amazon Ergo", "Amazon", auto_promote=False)
-        cid_lb, _, _ = self.resolver.resolve("livebench", "ergo-1.0", "Amazon", auto_promote=False)
+        cid_ep, _, _ = self.resolver.resolve("epoch", "ergo-1.0", "Amazon", auto_promote=False)
         cid_va, _, _ = self.resolver.resolve("vals", "Ergo 1.0", "Unknown", auto_promote=False)
         self.assertEqual(cid_aa, "amazon-ergo")
-        self.assertEqual(cid_lb, "amazon-ergo")
+        self.assertEqual(cid_ep, "amazon-ergo")
         self.assertEqual(cid_va, "amazon-ergo")
 
         # General v1.0 + provider-prefix equivalence works for uncurated future releases too
@@ -742,7 +744,7 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
 
             res = EntityResolver(aliases_path=aliases_copy)
             c1, t1, _ = res.resolve("artificial_analysis", "Amazon Stratus", "Amazon", auto_promote=True)
-            c2, t2, _ = res.resolve("livebench", "stratus-1.0", "Amazon", auto_promote=True)
+            c2, t2, _ = res.resolve("epoch", "stratus-1.0", "Amazon", auto_promote=True)
             c3, t3, _ = res.resolve("vals", "Stratus 2.0", "Amazon", auto_promote=True)
             self.assertEqual(c1, "amazon-stratus")
             self.assertEqual(t1, "tier2_auto_promoted")
@@ -751,8 +753,8 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertEqual(c3, "amazon-stratus-2-0")
             self.assertEqual(t3, "tier2_auto_promoted")
 
-            # End-to-end build_unified_dataset graduates Amazon Ergo across AA + LiveBench + Vals (Unknown provider)
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            # End-to-end build_unified_dataset graduates Amazon Ergo across AA + Epoch + Vals (Unknown provider)
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(
                     json.dumps({"fetched_at": "2026-12-03T00:00:00Z", "release": "2026-11-06", "models": []}),
@@ -764,11 +766,11 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
                     {"model_name": "Amazon Ergo", "provider": "Amazon", "context_window": 1000000, "open_weights": True, "intelligence_index": 38.0, "coding_index": 42.0, "math_index": 45.0, "output_tokens_per_second": 400.0, "ttft_seconds": 0.5, "input_price_per_1m": 1.0, "output_price_per_1m": 3.0, "blended_price_per_1m": 1.5},
                 ],
             }), encoding="utf-8")
-            (raw_dir / "livebench" / "latest.json").write_text(json.dumps({
+            (raw_dir / "epoch" / "latest.json").write_text(json.dumps({
                 "fetched_at": "2026-12-03T00:00:00Z",
                 "release": "2026-11-06",
                 "models": [
-                    {"model_key": "ergo-1.0", "display_name": "Ergo 1.0", "provider": "Amazon", "global_average": 63.1, "coding": 84.4, "mathematics": 63.1, "reasoning": 87.7, "data_analysis": 79.1, "language": 81.7, "instruction_following": 70.2, "agentic_coding": 43.9},
+                    {"epoch_model_name": "ergo-1.0", "display_name": "Ergo 1.0", "provider": "Amazon", "eci": 155.0, "eci_ci_low": 152.0, "eci_ci_high": 158.0, "coding_eci": 156.0, "math_eci": 154.0, "reasoning_eci": 155.0, "agentic_eci": 153.0, "knowledge_eci": 154.5, "benchmarks_evaluated": 8},
                 ],
             }), encoding="utf-8")
             (raw_dir / "vals" / "latest.json").write_text(json.dumps({
@@ -790,14 +792,14 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertEqual(ergo["provider"], "Amazon")
             self.assertEqual(ergo["composite"]["sources_present"], 3)
             self.assertIsNotNone(ergo["benchmarks"]["artificial_analysis"])
-            self.assertIsNotNone(ergo["benchmarks"]["livebench"])
+            self.assertIsNotNone(ergo["benchmarks"]["epoch"])
             self.assertIsNotNone(ergo["benchmarks"]["vals"])
 
     def test_preview_canonical_never_swallows_ga_release(self) -> None:
         # Step 5 GA resolves separately from Step 5 Preview, while preview variants stay on Step 5 Preview
         cid_ga, _, _ = self.resolver.resolve("artificial_analysis", "Step 5", "StepFun", auto_promote=False)
         cid_prev_1, _, _ = self.resolver.resolve("artificial_analysis", "Step 5 Preview", "StepFun", auto_promote=False)
-        cid_prev_2, _, _ = self.resolver.resolve("livebench", "Step 5 (Preview)", "StepFun", auto_promote=False)
+        cid_prev_2, _, _ = self.resolver.resolve("epoch", "Step 5 (Preview)", "StepFun", auto_promote=False)
         self.assertEqual(cid_ga, "stepfun-step-5")
         self.assertEqual(cid_prev_1, "stepfun-step-5-preview")
         self.assertEqual(cid_prev_2, "stepfun-step-5-preview")
@@ -827,11 +829,11 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             self.assertEqual(cid_auto_ga, "stepfun-step-5")
             self.assertEqual(tier_auto, "tier2_auto_promoted")
 
-            cid_prev_still, _, _ = res.resolve("livebench", "Step 5 (Preview)", "StepFun", auto_promote=True)
+            cid_prev_still, _, _ = res.resolve("epoch", "Step 5 (Preview)", "StepFun", auto_promote=True)
             self.assertEqual(cid_prev_still, "stepfun-step-5-preview")
 
-            # LiveBench preview alias for a non-preview canonical (Gemini 3.1 Pro High) still resolves cleanly
-            cid_gem, _, _ = res.resolve("livebench", "gemini-3.1-pro-preview-high", "Google", auto_promote=False)
+            # Epoch preview alias for a non-preview canonical (Gemini 3.1 Pro High) still resolves cleanly
+            cid_gem, _, _ = res.resolve("epoch", "gemini-3.1-pro-preview-high", "Google", auto_promote=False)
             self.assertEqual(cid_gem, "google-gemini-3-1-pro-high")
 
     def test_mmdd_checkpoint_versions_never_collide(self) -> None:
@@ -848,10 +850,10 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
         self.assertEqual(normalize_slug("ERNIE-5.0-Preview (1203)"), "ernie-5-0")
         self.assertEqual(normalize_slug("openai/GPT-5.6-Sol (Thinking)-20261015"), "gpt-5-6-sol")
 
-        # 1214 and 1017 resolve to their distinct canonicals across Vals and LiveBench
+        # 1214 and 1017 resolve to their distinct canonicals across Vals and Epoch
         for src, name_1214, name_1017 in (
             ("vals", "DeepSeek V4.1 Flash 1214", "DeepSeek V4.1 Flash 1017"),
-            ("livebench", "deepseek-v4.1-flash-1214", "deepseek-v4.1-flash-1017"),
+            ("epoch", "deepseek-v4.1-flash-1214", "deepseek-v4.1-flash-1017"),
         ):
             cid_1214, _, _ = self.resolver.resolve(src, name_1214, "DeepSeek", auto_promote=False)
             cid_1017, _, _ = self.resolver.resolve(src, name_1017, "DeepSeek", auto_promote=False)
@@ -865,6 +867,19 @@ class TestEntityResolverAndNormalizer(unittest.TestCase):
             )
             self.assertEqual(tier_future, "tier3_quarantine")
             self.assertNotIn(cid_future, ("deepseek-v4-1-flash-1017", "deepseek-v4-1-flash-1214-max"))
+
+    def test_epoch_organization_aliases_and_comma_splitting(self) -> None:
+        self.assertEqual(_infer_provider("Gemini 4 Neon", "Google DeepMind"), "Google")
+        self.assertEqual(_infer_provider("Muse Wonder", "Meta AI"), "Meta")
+        self.assertEqual(_infer_provider("GLM-5.4", "Z.ai (Zhipu AI)"), "Z.AI")
+        self.assertEqual(_infer_provider("Mistral 5 Flash Preview", "Mistral AI,Nvidia"), "Mistral AI")
+        self.assertEqual(_infer_provider("Falcon 3", "Technology Innovation Institute"), "TII")
+        self.assertEqual(_infer_provider("Phi-4", "Microsoft Research"), "Microsoft")
+
+    def test_codename_tokens_block_fuzzy_collisions(self) -> None:
+        cid, tier, _ = self.resolver.resolve("epoch", "Gemini 4 Argon (Medium)", "Google", auto_promote=False)
+        self.assertNotEqual(cid, "google-gemini-4-carbon-medium")
+        self.assertEqual(tier, "tier3_quarantine")
 
 
 if __name__ == "__main__":

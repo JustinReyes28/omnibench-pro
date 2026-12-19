@@ -19,9 +19,9 @@ export const SourceAttributionBar: React.FC<Props> = ({ metadata, generatedAt })
             <span className="inline-block h-2 w-2 shrink-0 bg-[#255C99]" />
             <span>AA<span className="hidden md:inline"> Intelligence v5.0</span></span>
           </a>
-          <a href={metadata.livebench.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#D8D4C8] hover:text-white">
+          <a href={metadata.epoch.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#D8D4C8] hover:text-white">
             <span className="inline-block h-2 w-2 shrink-0 bg-[#C57B18]" />
-            <span>LiveBench<span className="hidden md:inline"> ({metadata.livebench.release})</span></span>
+            <span>Epoch AI<span className="hidden md:inline"> ECI ({metadata.epoch.release})</span></span>
           </a>
           <a href={metadata.arena.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#D8D4C8] hover:text-white">
             <span className="inline-block h-2 w-2 shrink-0 bg-[#C84B31]" />

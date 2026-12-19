@@ -48,6 +48,14 @@ _EFFORT_SUFFIX_RE = re.compile(
     r"-(?:max|xhigh|high|medium|low|minimal|none|non-reasoning|standard)$"
 )
 _EFFORT_TOKENS = frozenset({"max", "xhigh", "high", "medium", "low", "minimal", "none", "standard"})
+_CODENAME_TOKENS = frozenset({
+    "argon", "carbon", "neon", "helium", "hydrogen",
+    "astra", "sol", "terra", "luna",
+    "opus", "sonnet", "haiku", "fable",
+    "spark", "ember", "glimmer", "wonder",
+    "flash", "pro", "mini", "nano", "lite", "ultra",
+    "coder", "code", "scout", "maverick", "chat",
+})
 _STEALTH_PROVIDERS = frozenset({"stealth lab", "stealth", "anonymous", "unknown", ""})
 
 _PROVIDER_HINTS: tuple[tuple[tuple[str | re.Pattern[str], ...], str], ...] = (
@@ -109,7 +117,9 @@ _PROVIDER_ALIASES: dict[str, str] = {
     "openai": "OpenAI",
     "anthropic": "Anthropic",
     "google": "Google",
+    "google deepmind": "Google",
     "meta": "Meta",
+    "meta ai": "Meta",
     "meta-llama": "Meta",
     "deepseek": "DeepSeek",
     "deepseek-ai": "DeepSeek",
@@ -143,6 +153,8 @@ _PROVIDER_ALIASES: dict[str, str] = {
     "moonshotai": "Moonshot AI",
     "kimi": "Moonshot AI",
     "z.ai": "Z.AI",
+    "z.ai (zhipu ai)": "Z.AI",
+    "zhipu ai": "Z.AI",
     "zai": "Z.AI",
     "zai-org": "Z.AI",
     "thudm": "Z.AI",
@@ -163,6 +175,7 @@ _PROVIDER_ALIASES: dict[str, str] = {
     "01.ai": "01.AI",
     "01-ai": "01.AI",
     "tii": "TII",
+    "technology innovation institute": "TII",
     "allenai": "AllenAI",
     "allen institute for ai": "AllenAI",
     "ai21": "AI21 Labs",
@@ -170,6 +183,7 @@ _PROVIDER_ALIASES: dict[str, str] = {
     "liquid": "Liquid AI",
     "liquid ai": "Liquid AI",
     "microsoft": "Microsoft",
+    "microsoft research": "Microsoft",
     "amazon": "Amazon",
     "perplexity": "Perplexity",
     "sk telecom": "SK Telecom",
@@ -362,12 +376,13 @@ def _extract_explicit_date(raw_name: str, default_date: str | None = None) -> tu
     return None, False
 
 
-def _slug_signature(slug: str) -> tuple[tuple[str, ...], frozenset[str]]:
-    """Extracts numeric version tokens and explicit effort tokens so distinct versions/efforts never fuzzy-collide."""
+def _slug_signature(slug: str) -> tuple[tuple[str, ...], frozenset[str], frozenset[str]]:
+    """Extracts numeric version, effort, and codename tokens so distinct variants never fuzzy-collide."""
     parts = slug.split("-")
     nums = tuple(re.findall(r"\d+", slug))
     efforts = frozenset(p for p in parts if p in _EFFORT_TOKENS)
-    return nums, efforts
+    codenames = frozenset(p for p in parts if p in _CODENAME_TOKENS)
+    return nums, efforts, codenames
 
 
 _CHECKPOINT_STAMP_RE = re.compile(
@@ -393,7 +408,14 @@ def _has_conflicting_checkpoint(raw_name: str, candidate_id: str) -> bool:
 def _infer_provider(raw_name: str, provider: str) -> str:
     prov_clean = (provider or "").strip()
     if prov_clean and prov_clean.lower() != "unknown" and not prov_clean.startswith("$") and re.search(r"[a-zA-Z]", prov_clean):
-        return _PROVIDER_ALIASES.get(prov_clean.lower(), prov_clean)
+        direct = _PROVIDER_ALIASES.get(prov_clean.lower())
+        if direct:
+            return direct
+        if "," in prov_clean:
+            first_part = prov_clean.split(",", 1)[0].strip()
+            if first_part:
+                return _PROVIDER_ALIASES.get(first_part.lower(), first_part)
+        return prov_clean
     # Strip trailing ", Based on <base model>" clauses so derivative models are not attributed to base-model vendors
     base_name = re.sub(r",?\s+based\s+on\s+.*$", "", raw_name or "", flags=re.IGNORECASE).strip()
     lowered = base_name.lower()
@@ -611,7 +633,7 @@ class EntityResolver:
         self.canonical_models: dict[str, dict[str, Any]] = {}
         self.exact_lookup: dict[str, dict[str, str]] = {
             "artificial_analysis": {},
-            "livebench": {},
+            "epoch": {},
             "arena": {},
             "vals": {},
         }
@@ -661,7 +683,7 @@ class EntityResolver:
             return
         aliases = entry.setdefault(
             "aliases",
-            {"artificial_analysis": [], "livebench": [], "arena": [], "vals": []},
+            {"artificial_analysis": [], "epoch": [], "arena": [], "vals": []},
         )
         src_list = aliases.setdefault(source_key, [])
         if raw_name not in src_list:
@@ -840,7 +862,7 @@ class EntityResolver:
                 "metadata_verified": inferred_meta["metadata_verified"],
                 "aliases": {
                     "artificial_analysis": [],
-                    "livebench": [],
+                    "epoch": [],
                     "arena": [],
                     "vals": [],
                 },

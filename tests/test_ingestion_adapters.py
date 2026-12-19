@@ -12,7 +12,7 @@ import urllib.error
 from scripts.ingest.base_fetcher import BaseFetcher
 from scripts.ingest.fetch_artificial_analysis import ArtificialAnalysisFetcher
 from scripts.ingest.fetch_arena import ArenaFetcher
-from scripts.ingest.fetch_livebench import LiveBenchFetcher
+from scripts.ingest.fetch_epoch import EpochFetcher
 from scripts.ingest.fetch_vals import ValsFetcher
 from scripts.ingest.metadata_enricher import (
     enrich_snapshots,
@@ -28,7 +28,7 @@ class TestIngestionAdapters(unittest.TestCase):
     def test_offline_lkg_fallback_for_all_sources(self) -> None:
         adapters = [
             ArtificialAnalysisFetcher(offline_mode=True),
-            LiveBenchFetcher(offline_mode=True),
+            EpochFetcher(offline_mode=True),
             ArenaFetcher(offline_mode=True),
             ValsFetcher(offline_mode=True),
         ]
@@ -39,13 +39,18 @@ class TestIngestionAdapters(unittest.TestCase):
             self.assertIn("source_url", snap)
             self.assertIn("fetched_at", snap)
 
-    def test_livebench_category_averaging_helper(self) -> None:
-        sample_row = {"lcb_gen": 80.0, "code_comp": 70.0, "aime": 90.0, "amc": 82.0}
-        cat_map = {"coding": ["lcb_gen", "code_comp"], "mathematics": ["aime", "amc"]}
-        res = LiveBenchFetcher.compute_category_averages(sample_row, cat_map)
-        self.assertEqual(res["coding"], 75.0)
-        self.assertEqual(res["mathematics"], 86.0)
-        self.assertEqual(res["global_average"], 80.5)
+    def test_epoch_fit_1d_irt_monotonicity_and_bounds(self) -> None:
+        # Higher observed score on identical benchmarks must yield strictly higher IRT ECI estimate
+        obs_low = [(0.35, 155.0, 0.15), (0.25, 165.0, 0.18)]
+        obs_mid = [(0.60, 155.0, 0.15), (0.45, 165.0, 0.18)]
+        obs_high = [(0.90, 155.0, 0.15), (0.80, 165.0, 0.18)]
+        e_low = EpochFetcher.fit_1d_irt(obs_low, prior_eci=155.0, sigma_prior=20.0)
+        e_mid = EpochFetcher.fit_1d_irt(obs_mid, prior_eci=155.0, sigma_prior=20.0)
+        e_high = EpochFetcher.fit_1d_irt(obs_high, prior_eci=155.0, sigma_prior=20.0)
+        self.assertLess(e_low, e_mid)
+        self.assertLess(e_mid, e_high)
+        self.assertGreaterEqual(e_low, 20.0)
+        self.assertLessEqual(e_high, 250.0)
 
     def test_incremental_merge_preserves_existing_models(self) -> None:
         adapter = ValsFetcher(offline_mode=True)
@@ -133,26 +138,43 @@ class TestIngestionAdapters(unittest.TestCase):
             self.assertEqual(models[0]["coding_elo"], 1545)
             self.assertEqual(models[0]["vision_elo"], 1480)
 
-    def test_livebench_updates_release_extra_meta(self) -> None:
+    def test_epoch_csv_fallback_updates_release_extra_meta(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
-            adapter = LiveBenchFetcher(raw_dir=Path(tmpdir), offline_mode=False)
-
-            def fake_json(url: str, headers: dict | None = None):
-                if "contents/public" in url:
-                    return [{"name": "table_2026_11_06.csv"}]
-                return {"coding": ["lcb"], "math": ["aime"]}
+            adapter = EpochFetcher(raw_dir=Path(tmpdir), offline_mode=False)
 
             def fake_text(url: str, headers: dict | None = None, accept: str = "*/*"):
-                return "model,lcb,aime\nfuture-model-x,82.0,90.0\n"
+                if url.endswith("/eci_scores.csv"):
+                    return (
+                        "Model,Display name,Organization,date,eci,eci_ci_low,eci_ci_high,Accessibility group\n"
+                        "future-model-x,Future Model X,OpenAI,2026-11-06,162.5,160.1,164.9,Proprietary\n"
+                    )
+                if url.endswith("/edi_scores.csv"):
+                    return (
+                        "benchmark_name,is_anchor,benchmark_release_date,edi,estimated_slope_scaled\n"
+                        "FrontierCode,false,2026-01-01,150.0,0.12\n"
+                        "GPQA diamond,false,2025-01-01,140.0,0.10\n"
+                    )
+                if url.endswith("/processed_data_for_eci.csv"):
+                    return (
+                        "Model,benchmark,performance\n"
+                        "future-model-x,FrontierCode,0.82\n"
+                        "future-model-x,GPQA diamond,0.90\n"
+                    )
+                raise RuntimeError(f"404 {url}")
 
-            with patch.object(adapter, "request_json", side_effect=fake_json), patch.object(
+            with patch.object(adapter, "_fetch_from_zip", side_effect=RuntimeError("zip down")), patch.object(
                 adapter, "request_text", side_effect=fake_text
             ):
                 snap = adapter.run()
 
             self.assertEqual(snap["fetch_status"], "live")
             self.assertEqual(snap["release"], "2026-11-06")
-            self.assertEqual(snap["models"][0]["model_key"], "future-model-x")
+            self.assertEqual(len(snap["models"]), 1)
+            self.assertEqual(snap["models"][0]["epoch_model_name"], "Future Model X")
+            self.assertEqual(snap["models"][0]["provider"], "OpenAI")
+            self.assertEqual(snap["models"][0]["eci"], 162.5)
+            self.assertIsNotNone(snap["models"][0]["coding_eci"])
+            self.assertIsNotNone(snap["models"][0]["reasoning_eci"])
 
     def test_aa_scrape_handles_missing_cost_and_speed_without_fabrication(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -185,13 +207,13 @@ class TestIngestionAdapters(unittest.TestCase):
 
     def test_merge_with_lkg_preserves_first_seen_and_enriched_metadata(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
-            adapter = LiveBenchFetcher(raw_dir=Path(tmpdir), offline_mode=False)
+            adapter = EpochFetcher(raw_dir=Path(tmpdir), offline_mode=False)
             adapter.latest_path.write_text(
                 json.dumps({
                     "fetched_at": "2026-12-01T00:00:00Z",
                     "models": [
                         {
-                            "model_key": "glm-5.2",
+                            "epoch_model_name": "GLM-5.2",
                             "display_name": "GLM-5.2",
                             "provider": "Z.AI",
                             "first_seen": "2026-11-28",
@@ -199,7 +221,7 @@ class TestIngestionAdapters(unittest.TestCase):
                             "open_weights": True,
                             "license": "MIT",
                             "context_window": 1000000,
-                            "global_average": 65.0,
+                            "eci": 152.0,
                         }
                     ],
                 }),
@@ -207,27 +229,28 @@ class TestIngestionAdapters(unittest.TestCase):
             )
             merged = adapter.merge_with_lkg([
                 {
-                    "model_key": "glm-5.2",
-                    "display_name": "glm-5.2",
+                    "epoch_model_name": "GLM-5.2",
+                    "display_name": "GLM-5.2",
                     "provider": "Unknown",
-                    "global_average": 66.0,
+                    "eci": 154.5,
                 },
                 {
-                    "model_key": "brand-new-model",
-                    "display_name": "brand-new-model",
+                    "epoch_model_name": "Brand New Model",
+                    "display_name": "Brand New Model",
                     "provider": "Unknown",
-                    "global_average": 70.0,
+                    "eci": 160.0,
                 },
             ])
-            by_key = {m["model_key"]: m for m in merged}
-            self.assertEqual(by_key["glm-5.2"]["first_seen"], "2026-11-28")
-            self.assertEqual(by_key["glm-5.2"]["release_date"], "2026-06-16")
-            self.assertTrue(by_key["glm-5.2"]["open_weights"])
-            self.assertEqual(by_key["glm-5.2"]["license"], "MIT")
-            self.assertEqual(by_key["glm-5.2"]["context_window"], 1000000)
-            self.assertEqual(by_key["glm-5.2"]["display_name"], "GLM-5.2")
-            self.assertEqual(by_key["glm-5.2"]["provider"], "Z.AI")
-            self.assertIn("first_seen", by_key["brand-new-model"])
+            by_key = {m["epoch_model_name"]: m for m in merged}
+            self.assertEqual(by_key["GLM-5.2"]["first_seen"], "2026-11-28")
+            self.assertEqual(by_key["GLM-5.2"]["release_date"], "2026-06-16")
+            self.assertTrue(by_key["GLM-5.2"]["open_weights"])
+            self.assertEqual(by_key["GLM-5.2"]["license"], "MIT")
+            self.assertEqual(by_key["GLM-5.2"]["context_window"], 1000000)
+            self.assertEqual(by_key["GLM-5.2"]["display_name"], "GLM-5.2")
+            self.assertEqual(by_key["GLM-5.2"]["provider"], "Z.AI")
+            self.assertEqual(by_key["GLM-5.2"]["eci"], 154.5)
+            self.assertIn("first_seen", by_key["Brand New Model"])
 
     def test_metadata_enricher_header_vs_faq_variant_guard_and_live_run(self) -> None:
         # 1. Strict variant matching blocks Mini/8B/GGUF collisions
@@ -257,7 +280,7 @@ class TestIngestionAdapters(unittest.TestCase):
             raw_dir = tmp / "raw"
             aliases_copy = tmp / "model_aliases.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "models": []}))
 
@@ -524,7 +547,7 @@ class TestIngestionAdapters(unittest.TestCase):
             raw_dir = tmp / "raw"
             aliases_copy = tmp / "model_aliases.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "models": []}))
 
@@ -629,7 +652,7 @@ class TestIngestionAdapters(unittest.TestCase):
             raw_aliases = json.loads(aliases_copy.read_text(encoding="utf-8"))
             raw_aliases["models"] = [m for m in raw_aliases["models"] if not m.get("auto_promoted")]
             aliases_copy.write_text(json.dumps(raw_aliases, indent=2) + "\n", encoding="utf-8")
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "models": []}))
             (raw_dir / "arena" / "latest.json").write_text(json.dumps({
@@ -663,7 +686,7 @@ class TestIngestionAdapters(unittest.TestCase):
             raw_aliases = json.loads(aliases_copy.read_text(encoding="utf-8"))
             raw_aliases["models"] = [m for m in raw_aliases["models"] if not m.get("auto_promoted")]
             aliases_copy.write_text(json.dumps(raw_aliases, indent=2) + "\n", encoding="utf-8")
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(json.dumps({"fetched_at": "2026-12-01T00:00:00Z", "models": []}))
             (raw_dir / "arena" / "latest.json").write_text(json.dumps({
@@ -761,80 +784,85 @@ class TestIngestionAdapters(unittest.TestCase):
             self.assertEqual(calls, 1)
             mock_sleep.assert_not_called()
 
-    def test_livebench_v2_weighted_averaging_and_data_dir_discovery(self) -> None:
-        sample_row = {
-            "claw_eval": "61.78",
-            "deep_research_bench": "86.8",
-            "frontend_bench": "77.31",
-            "weirdml": "88.58",
-            "lcb_generation": "78.5",
-            "browser_use": "77.12",
-            "data_analysis": "83.24",
-        }
-        cat_map = {
-            "long_agentic": ["claw_eval"],
-            "research": ["deep_research_bench"],
-            "design": ["frontend_bench"],
-            "reasoning": ["weirdml"],
-            "coding": ["lcb_generation"],
-            "browser": ["browser_use"],
-            "data_analysis": ["data_analysis"],
-        }
-        weights = {"long_agentic": 2}
-        res = LiveBenchFetcher.compute_category_averages(sample_row, cat_map, weights=weights)
-        self.assertEqual(res["long_agentic"], 61.78)
-        self.assertEqual(res["research"], 86.8)
-        self.assertEqual(res["design"], 77.31)
-        self.assertEqual(res["reasoning"], 88.58)
-        self.assertEqual(res["coding"], 78.5)
-        self.assertEqual(res["browser"], 77.12)
-        self.assertEqual(res["data_analysis"], 83.24)
-        self.assertEqual(res["global_average"], 76.9)
+    def test_epoch_zip_paired_irt_effort_calibration_and_domains(self) -> None:
+        import io
+        import zipfile
+
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as zf:
+            zf.writestr(
+                "epoch_capabilities_index/eci_scores.csv",
+                "Model,Display name,Organization,date,eci,eci_ci_low,eci_ci_high,Accessibility group\n"
+                "future-model-z,Future Model Z,Google DeepMind,2026-11-06,168.0,165.0,171.0,Proprietary\n",
+            )
+            zf.writestr(
+                "epoch_capabilities_index/edi_scores.csv",
+                "benchmark_name,is_anchor,benchmark_release_date,edi,estimated_slope_scaled\n"
+                "FrontierCode,false,2026-01-01,155.0,0.12\n"
+                "GPQA diamond,false,2025-01-01,145.0,0.10\n"
+                "FrontierMath-Tiers-1-3-v2-Private,false,2026-02-01,160.0,0.14\n",
+            )
+            zf.writestr(
+                "epoch_capabilities_index/processed_data_for_eci.csv",
+                "Model,benchmark,performance\n"
+                "future-model-z,FrontierCode,0.88\n"
+                "future-model-z,GPQA diamond,0.92\n"
+                "future-model-z,FrontierMath-Tiers-1-3-v2-Private,0.80\n",
+            )
+            zf.writestr(
+                "benchmark_metadata.csv",
+                "benchmark,in_eci,source_file,score_column,scale,random_baseline,score_ceiling\n"
+                "FrontierCode,true,frontiercode.csv,score,1.0,0.0,1.0\n"
+                "GPQA diamond,true,gpqa_diamond.csv,score,1.0,0.0,1.0\n"
+                "FrontierMath-Tiers-1-3-v2-Private,true,frontiermath.csv,score,1.0,0.0,1.0\n",
+            )
+            zf.writestr(
+                "model_metadata.csv",
+                "model_version,model_group\n"
+                "future-model-z_xhigh,future-model-z\n"
+                "future-model-z_low,future-model-z\n",
+            )
+            zf.writestr(
+                "frontiercode.csv",
+                "Model version,score\nfuture-model-z_xhigh,0.88\nfuture-model-z_low,0.52\n",
+            )
+            zf.writestr(
+                "gpqa_diamond.csv",
+                "Model version,score\nfuture-model-z_xhigh,0.92\nfuture-model-z_low,0.60\n",
+            )
+            zf.writestr(
+                "frontiermath.csv",
+                "Model version,score\nfuture-model-z_xhigh,0.80\nfuture-model-z_low,0.40\n",
+            )
+        zip_bytes = buf.getvalue()
 
         with tempfile.TemporaryDirectory() as tmpdir:
-            adapter = LiveBenchFetcher(raw_dir=Path(tmpdir), offline_mode=False)
-
-            def fake_json(url: str, headers: dict | None = None):
-                if "contents/public" in url:
-                    return [{"name": "table_2026_06_25.csv"}]
-                if "data/20261106/categories.json" in url:
-                    return {**cat_map, "_overall_weights": weights}
-                raise RuntimeError(f"404 {url}")
-
-            def fake_text(url: str, headers: dict | None = None, accept: str = "*/*"):
-                if url == "https://livebench.ai/":
-                    return '<html><script src="/static/js/main.deadbeef.js"></script></html>'
-                if "main.deadbeef.js" in url:
-                    return (
-                        'const R=["20261106","20261025"];'
-                        'const M={"gemini-4-hydrogen":{displayName:"Gemini 4 Hydrogen",organization:"Google",effort:"xhigh",openweight:false}};'
-                    )
-                if "data/20261106/table.csv" in url:
-                    return (
-                        "model,claw_eval,deep_research_bench,frontend_bench,weirdml,lcb_generation,browser_use,data_analysis\n"
-                        "gemini-4-hydrogen,61.78,86.8,77.31,88.58,78.5,77.12,83.24\n"
-                    )
-                if "data/20261106/cost.csv" in url:
-                    return "model,claw_eval,nq_claw_eval\ngemini-4-hydrogen,44.436,30\n"
-                raise RuntimeError(f"404 {url}")
-
-            with patch.object(adapter, "request_json", side_effect=fake_json), patch.object(
-                adapter, "request_text", side_effect=fake_text
-            ):
+            adapter = EpochFetcher(raw_dir=Path(tmpdir), offline_mode=False)
+            with patch.object(adapter, "request_bytes", return_value=zip_bytes):
                 snap = adapter.run()
 
+            self.assertEqual(snap["fetch_status"], "live")
             self.assertEqual(snap["release"], "2026-11-06")
-            self.assertEqual(len(snap["models"]), 1)
-            m = snap["models"][0]
-            self.assertEqual(m["model_key"], "gemini-4-hydrogen")
-            self.assertEqual(m["display_name"], "Gemini 4 Hydrogen")
-            self.assertEqual(m["provider"], "Google")
-            self.assertEqual(m["global_average"], 76.9)
-            self.assertEqual(m["agentic_coding"], 61.78)
-            self.assertEqual(m["language"], 86.8)
-            self.assertEqual(m["instruction_following"], 77.31)
-            self.assertEqual(m["mathematics"], 77.12)
-            self.assertAlmostEqual(m["cost_per_question_usd"], 1.4812, places=4)
+            self.assertEqual(len(snap["models"]), 2)
+            by_name = {m["epoch_model_name"]: m for m in snap["models"]}
+            self.assertIn("Future Model Z (xHigh)", by_name)
+            self.assertIn("Future Model Z (Low)", by_name)
+
+            flag = by_name["Future Model Z (xHigh)"]
+            low = by_name["Future Model Z (Low)"]
+            self.assertEqual(flag["provider"], "Google")
+            self.assertEqual(flag["eci"], 168.0)
+            self.assertEqual(flag["eci_ci_low"], 165.0)
+            self.assertEqual(flag["eci_ci_high"], 171.0)
+            self.assertLess(low["eci"], flag["eci"])
+            delta = low["eci"] - flag["eci"]
+            self.assertAlmostEqual(low["eci_ci_low"] - flag["eci_ci_low"], delta, places=2)
+            self.assertAlmostEqual(low["eci_ci_high"] - flag["eci_ci_high"], delta, places=2)
+            for rec in (flag, low):
+                self.assertIsNotNone(rec["coding_eci"])
+                self.assertIsNotNone(rec["reasoning_eci"])
+                self.assertIsNotNone(rec["math_eci"])
+                self.assertNotIn("_synthetic_effort_variant", rec)
 
     def test_vals_table2_spacer_cells_and_subheader_filtered(self) -> None:
         with tempfile.TemporaryDirectory() as tmpdir:
@@ -1000,7 +1028,7 @@ class TestIngestionAdapters(unittest.TestCase):
             raw_dir = tmp / "raw"
             aliases_copy = tmp / "model_aliases.json"
             shutil.copy2(ALIASES_PATH, aliases_copy)
-            for src in ("artificial_analysis", "livebench", "arena", "vals"):
+            for src in ("artificial_analysis", "epoch", "arena", "vals"):
                 (raw_dir / src).mkdir(parents=True, exist_ok=True)
                 (raw_dir / src / "latest.json").write_text(json.dumps({"fetched_at": "2026-11-18T00:00:00Z", "models": []}))
 

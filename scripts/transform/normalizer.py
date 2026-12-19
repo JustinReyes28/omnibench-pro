@@ -62,10 +62,10 @@ def compute_weighted_composite(
 ) -> float:
     """Computes coverage-calibrated composite score across available benchmark pillars.
 
-    Default frontier weights emphasize objective, contamination-resistant, and
+    Default frontier weights emphasize objective, IRT-calibrated, and
     real-world agentic benchmarks:
     - Artificial Analysis Intelligence v5.0: 30%
-    - LiveBench 2.0 Contamination-Free Suite: 30%
+    - Epoch AI Capabilities Index (ECI): 30%
     - Vals.ai Enterprise Index v2.2: 25%
     - Arena.ai Human + Coding Elo: 15%
 
@@ -75,7 +75,7 @@ def compute_weighted_composite(
     low-scoring partial models receive no upward inflation.
     """
     if weights is None:
-        weights = {"aa": 30.0, "lb": 30.0, "ar": 15.0, "va": 25.0}
+        weights = {"aa": 30.0, "ep": 30.0, "ar": 15.0, "va": 25.0}
     weighted_sum = 0.0
     active_w = 0.0
     requested_w = sum(w for w in weights.values() if w > 0)

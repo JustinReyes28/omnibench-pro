@@ -24,7 +24,7 @@ Instead of paying for managed databases or always-on cloud servers, the Git repo
         │
         ▼
 [GitHub Actions Runner: ubuntu-latest (Python 3.12)]
-        ├─► Step 1: Run Phase 1 Fetchers (AA, LiveBench, Arena, Vals)
+        ├─► Step 1: Run Phase 1 Fetchers (AA, Epoch AI, Arena, Vals)
         ├─► Step 2: Run Phase 2 Entity Resolver & Normalizer
         ├─► Step 3: Run Data Integrity & Regression Gate (pytest)
         ├─► Step 4: Semantic Diff Check (Did any score or price change?)

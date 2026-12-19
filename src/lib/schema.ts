@@ -17,16 +17,16 @@ export const ArtificialAnalysisBenchSchema = z.object({
   math_index: z.number(),
 });
 
-export const LiveBenchSchema = z.object({
-  global_average: z.number(),
-  coding: z.number(),
-  mathematics: z.number(),
-  reasoning: z.number(),
-  data_analysis: z.number(),
-  language: z.number(),
-  instruction_following: z.number(),
-  agentic_coding: z.number(),
-  cost_per_question_usd: z.number().nullable(),
+export const EpochSchema = z.object({
+  eci: z.number(),
+  eci_ci_low: z.number(),
+  eci_ci_high: z.number(),
+  coding_eci: z.number().nullable(),
+  math_eci: z.number().nullable(),
+  reasoning_eci: z.number().nullable(),
+  agentic_eci: z.number().nullable(),
+  knowledge_eci: z.number().nullable(),
+  benchmarks_evaluated: z.number(),
 });
 
 export const ArenaSchema = z.object({
@@ -82,14 +82,14 @@ export const CanonicalModelSchema = z.object({
   performance: PerformanceSchema,
   benchmarks: z.object({
     artificial_analysis: ArtificialAnalysisBenchSchema.nullable(),
-    livebench: LiveBenchSchema.nullable(),
+    epoch: EpochSchema.nullable(),
     arena: ArenaSchema.nullable(),
     vals: ValsSchema.nullable(),
   }),
   normalized_pillars: z
     .object({
       aa: z.number().nullable().optional(),
-      lb: z.number().nullable().optional(),
+      ep: z.number().nullable().optional(),
       ar: z.number().nullable().optional(),
       va: z.number().nullable().optional(),
     })
@@ -109,7 +109,7 @@ export type SourceMetadataItem = z.infer<typeof SourceMetadataItemSchema>;
 
 export const SourcesMetadataSchema = z.object({
   artificial_analysis: SourceMetadataItemSchema,
-  livebench: SourceMetadataItemSchema,
+  epoch: SourceMetadataItemSchema,
   arena: SourceMetadataItemSchema,
   vals: SourceMetadataItemSchema,
 }).catchall(SourceMetadataItemSchema);

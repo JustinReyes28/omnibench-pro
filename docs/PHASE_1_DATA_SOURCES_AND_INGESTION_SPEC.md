@@ -11,7 +11,7 @@
 
 ## Executive Summary & Objective
 
-Build modular, fault-tolerant Python data ingestion adapters for **Artificial Analysis**, **LiveBench**, **Arena.ai (LMSYS)**, and **Vals.ai** that execute inside scheduled GitHub Actions and commit raw, timestamped JSON snapshots to the repository without requiring a paid runtime backend.
+Build modular, fault-tolerant Python data ingestion adapters for **Artificial Analysis**, **Epoch AI**, **Arena.ai (LMSYS)**, and **Vals.ai** that execute inside scheduled GitHub Actions and commit raw, timestamped JSON snapshots to the repository without requiring a paid runtime backend.
 
 ---
 
@@ -24,7 +24,7 @@ Browser clients never call authenticated upstream APIs or hit third-party CORS b
 | Source Provider | Official URL & Docs | Primary Access Method | Key Metrics Extracted | Auth & Rate-Limit Rules |
 | :--- | :--- | :--- | :--- | :--- |
 | **Artificial Analysis** | [artificialanalysis.ai](https://artificialanalysis.ai/) | Official REST API (`https://artificialanalysis.ai/api/v2`) using `x-api-key` header | Intelligence Index v5.0, Output Speed (tokens/s), TTFT (s), Blended/Input/Output Price ($/1M tokens) | Pass `AA_API_KEY` via GitHub Secrets. Cache responses; fall back to Last-Known-Good (LKG) snapshot if quota reached. |
-| **LiveBench** | [livebench.ai](https://livebench.ai/) / [GitHub](https://github.com/LiveBench/new-livebench) | Direct raw CSV/JSON fetch from public GitHub repository & Hugging Face datasets | Contamination-free scores (0–100) across 7 categories (Coding, Math, Reasoning, Data Analysis, Language, IF, Agentic Coding) + $/Q cost | 100% open data (MIT/Apache-2.0); zero API key required. Dynamically resolve latest date release from `src/lib/constants.js`. |
+| **Epoch AI** | [epoch.ai/eci](https://epoch.ai/eci) / [Data Hub](https://epoch.ai/benchmarks/use-this-data) | Direct ZIP download (`benchmark_data.zip`) with standalone CSV fallback (`eci_scores.csv`, `edi_scores.csv`, `processed_data_for_eci.csv`) | IRT-calibrated Epoch Capabilities Index (ECI), 90% CI bounds, paired-IRT effort tiers, and 5 domain ECIs (Coding, Math, Reasoning, Agentic, Knowledge) | CC BY 4.0 open data; zero API key required. Filter legacy pre-2026 backlog models not in tracked families. |
 | **Arena.ai (LMSYS)** | [arena.ai](https://arena.ai/leaderboard) / [Hugging Face](https://huggingface.co/spaces/lmarena-ai/arena-leaderboard) | Public Hugging Face Space/Dataset artifacts & daily archival snapshots | Crowd-BT Elo ratings, 95% confidence intervals (+X / -Y), total battle counts across Text, Coding, Vision | Public read access. Pass optional `HF_TOKEN` in GitHub Secrets to avoid anonymous runner IP rate limits. |
 | **Vals.ai** | [vals.ai](https://www.vals.ai/benchmarks) | Structured table extraction from public benchmark pages with BenchLM open data fallback | Vals Index score (% weighted by US GDP), Finance Agent accuracy, LegalBench, Tax Agent, Vibe Code Bench, and per-test execution cost ($) | Respect robots.txt, use descriptive custom User-Agent, poll at most once every 24h, and preserve clear attribution. |
 
@@ -36,7 +36,7 @@ Browser clients never call authenticated upstream APIs or hit third-party CORS b
 | :--- | :--- | :--- | :--- |
 | `scripts/ingest/base_fetcher.py` | Abstract base class providing HTTP timeouts, custom User-Agent, exponential backoff, and Last-Known-Good (LKG) snapshot fallback. | Handles HTTP 429 and 5xx responses gracefully without crashing the pipeline. | Completed |
 | `scripts/ingest/fetch_artificial_analysis.py` | REST client for `https://artificialanalysis.ai/api/v2` pulling LLM intelligence, speed, latency, and pricing metrics. | Validates `AA_API_KEY` env var or falls back to cached snapshot with structured warning. | Completed |
-| `scripts/ingest/fetch_livebench.py` | Fetches latest `table_<date>.csv`, `categories_<date>.json`, and `cost_<date>.csv` from `LiveBench/new-livebench`. | Verifies all subtask columns in CSV map cleanly to categories in JSON. | Completed |
+| `scripts/ingest/fetch_epoch.py` | Fetches Epoch AI `benchmark_data.zip` (with standalone CSV fallback) and computes paired-IRT effort tiers and 5 domain ECIs. | Validates finite ECI/CI bounds, normalized benchmark names, and zero NaN values. | Completed |
 | `scripts/ingest/fetch_arena.py` | Pulls Elo scores and confidence intervals from `lmarena-ai/arena-leaderboard` and archival JSONs. | Extracts Text, Coding, and Vision Elo ratings plus 95% confidence bounds. | Completed |
 | `scripts/ingest/fetch_vals.py` | Extracts public enterprise benchmark tables from Vals AI Benchmarks and BenchLM Open Data. | Parses accuracy percentages (0–100) and per-run cost floats cleanly. | Completed |
 | `scripts/ingest/run_all.py` | Master orchestrator running all 4 adapters sequentially with summary reporting. | Exits with status code 0; produces structured logs. | Completed |
@@ -56,10 +56,10 @@ Browser clients never call authenticated upstream APIs or hit third-party CORS b
 - Extract model metadata, Intelligence Index v5.0, Coding Index, Math Index, output speed (tokens/s), TTFT (s), and token pricing ($/1M tokens).
 - Serialize to `data/raw/artificial_analysis/latest.json`.
 
-### Step 1.3: LiveBench Adapter (`scripts/ingest/fetch_livebench.py`)
-- Read `src/lib/constants.js` from `LiveBench/new-livebench` to discover the latest release date string.
-- Download `table_<date>.csv`, `categories_<date>.json`, and `cost_<date>.csv`.
-- Aggregate subtasks into the 7 core categories (Coding, Math, Reasoning, Data Analysis, Language, IF, Agentic Coding) and write to `data/raw/livebench/latest.json`.
+### Step 1.3: Epoch AI Adapter (`scripts/ingest/fetch_epoch.py`)
+- Download `https://epoch.ai/data/benchmark_data.zip` (falling back to standalone CSVs `eci_scores.csv`, `edi_scores.csv`, `processed_data_for_eci.csv`).
+- Extract official flagship ECI scores + CI bounds, derive paired-IRT effort tier adjustments (`Max`, `xHigh`, `High`, `Medium`, `Low`, `Minimal`, `Non-Reasoning`), and fit 5 domain ECIs (Coding, Math, Reasoning, Agentic, Knowledge).
+- Filter out legacy pre-2026 models not tracked in `model_aliases.json` or other active sources and write to `data/raw/epoch/latest.json`.
 
 ### Step 1.4: Arena.ai Adapter (`scripts/ingest/fetch_arena.py`)
 - Query the `lmarena-ai/arena-leaderboard` Hugging Face Space dataset artifacts and mirror archives.

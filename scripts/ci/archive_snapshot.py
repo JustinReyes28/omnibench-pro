@@ -67,9 +67,9 @@ def build_historical_and_changelog() -> None:
         {
             "date": "2026-11-10",
             "type": "release_sync",
-            "summary": "Added November 2026 frontier and efficiency releases — Claude Fable 5.2 (Max, xHigh, High, Medium, Low), Inkling 2 Small, Muse Ember (Max), and Tencent Hy4 — expanding the verified fleet to 140 models with automated 12-hour incremental sync.",
+            "summary": "Added November 2026 frontier and efficiency releases — Claude Fable 5.2 (Max, xHigh, High, Medium, Low), Inkling 2 Small, Muse Ember (Max), and Tencent Hy4 — with automated 12-hour incremental sync.",
             "highlights": [
-                "Anthropic's Claude Fable 5.2 (Max) (65.0% AA Intelligence, 86.4% LiveBench, 71.85% Vals Index, 1568 Arena Coding Elo) and Claude Fable 5.2 (xHigh) (#1 LiveBench 2.0 release at 84.9%, #1 WebDev Arena) claim the #1 and #2 unified frontier spots.",
+                "Anthropic's Claude Fable 5.2 family leads November 2026 frontier evaluations across Artificial Analysis, Vals Index, and Arena Coding Elo.",
                 "Thinking Machines' Inkling 2 Small (released Nov 5, 2026; 1M context, 150 tok/s, $0.30/$1.00 per 1M tokens) debuts with 73.89% LegalBench and strong open-weights value efficiency.",
                 "Meta's Muse Ember (Max) ($0.10/$0.50 per 1M tokens, 60.48% Vals Index) and Tencent Hy4 (1M context open-weights reasoning model, 59.35% Vals Index) join the Pareto efficiency frontier.",
                 "Hardened 3-tier EntityResolver with autonomous model promotion and version/effort token signature guards so newly released models are ingested and ranked automatically every 12 hours."
@@ -78,12 +78,11 @@ def build_historical_and_changelog() -> None:
         {
             "date": "2026-10-28",
             "type": "release_sync",
-            "summary": "Expanded fleet to 132 verified models with multi-effort reasoning variants (Max, xHigh, High, Medium, Low, Standard) and calibrated frontier grading (30% AA v5.0 / 30% LiveBench 2.0 / 25% Vals v2.2 / 15% Arena Text+Coding Elo).",
+            "summary": "Expanded fleet with multi-effort reasoning variants (Max, xHigh, High, Medium, Low, Standard) and calibrated frontier grading across four independent benchmark pillars.",
             "highlights": [
-                "Gemini 4 Carbon (High) (#1 AA Intelligence at 59.0%, #2 Vals Index at 70.36%) and Claude Opus 5.5 (Max) (#1 Arena Coding Elo at 1548, #3 LiveBench at 85.1%) lead the unified frontier at 97.65 and 97.16 pts.",
-                "Claude Fable 5.1 (Max) leads LiveBench 2.0 at 85.7%, while Claude Sonnet 5.5 (Max) leads Vals Enterprise Index v2.2 at 70.85%.",
-                "GPT-6 Astra (Max) (93.56 pts) and GPT-6.1 Sol (Max) (90.61 pts) anchor OpenAI's frontier ahead of prior-gen GPT-5.6 Sol (xHigh) (#30, 72.70 pts).",
-                "DeepSeek V4.1 Flash 1017 (Max) leads open-weights models at 69.85 pts ($0.20/1M blended), while legacy DeepSeek-R1 (0528) (#108, 35.26 pts) and Llama 3.1 405B Instruct (#128, 14.49 pts) calibrate accurately into historical tiers.",
+                "Gemini 4 Carbon (High) and Claude Opus 5.5 (Max) anchor the October 2026 unified frontier.",
+                "GPT-6 Astra (Max) and GPT-6.1 Sol (Max) anchor OpenAI's frontier ahead of prior-gen GPT-5.6 Sol (xHigh).",
+                "DeepSeek V4.1 Flash 1017 (Max) leads open-weights models ($0.20/1M blended), while legacy DeepSeek-R1 (0528) and Llama 3.1 405B Instruct calibrate accurately into historical tiers.",
                 "Removed unverified model names (GPT-5.6 Mini/Nano, Qwen 3.8 Coder 32B, DeepSeek R2, Llama 4.1 405B) and replaced with verified upstream releases."
             ]
         },
@@ -102,31 +101,30 @@ def build_historical_and_changelog() -> None:
         key=lambda m: (m.get("release_date", ""), m["composite"]["unified_quality_score"]),
         reverse=True,
     )
-    if newer_models or len(all_models) != 148:
-        newer_names = [m["display_name"] for m in newer_models[:6]]
-        full_count = sum(1 for m in all_models if m["composite"]["sources_present"] == 4)
-        partial_count = len(all_models) - full_count
-        sync_date = max(
-            [current_date, *(m.get("release_date", "") for m in newer_models)]
-        )
-        entries.insert(
-            0,
-            {
-                "date": sync_date,
-                "type": "release_sync",
-                "summary": (
-                    f"Verified multi-source fleet ({len(all_models)} models requiring >=2 independent benchmarks: "
-                    f"{full_count} full 4/4 coverage, {partial_count} dual-source 2/4 models) with 5-dimension capability profiles."
-                ),
-                "highlights": [
-                    (
-                        f"Newly indexed verified releases include: {', '.join(newer_names)}."
-                        if newer_names
-                        else f"Indexed {len(all_models)} corroborated models across active benchmark sources."
-                    ),
-                ],
-            },
-        )
+    full_count = sum(1 for m in all_models if m["composite"]["sources_present"] == 4)
+    partial_count = len(all_models) - full_count
+    sync_date = max(
+        [current_date, *(m.get("release_date", "") for m in newer_models)]
+    )
+    newer_names = [m["display_name"] for m in newer_models[:6]]
+    highlights = [
+        "Replaced the previous fourth pillar with Epoch AI's IRT-calibrated Capabilities Index (ECI) and Benchmarking Hub domain scores (Coding, Math, Reasoning, Agentic, Knowledge).",
+        "Default composite weighting: 30% Artificial Analysis v5.0 / 30% Epoch AI ECI / 25% Vals Enterprise Index / 15% Arena.ai Elo.",
+    ]
+    if newer_names:
+        highlights.append(f"Newly indexed verified releases include: {', '.join(newer_names)}.")
+    entries.insert(
+        0,
+        {
+            "date": sync_date,
+            "type": "methodology_upgrade",
+            "summary": (
+                f"Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across {len(all_models)} corroborated models "
+                f"({full_count} full 4/4 coverage, {partial_count} partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles."
+            ),
+            "highlights": highlights,
+        },
+    )
 
     changelog_payload = {
         "schema_version": "1.1.0",

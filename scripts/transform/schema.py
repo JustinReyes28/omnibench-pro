@@ -84,11 +84,14 @@ def validate_canonical_model_record(record: dict[str, Any]) -> dict[str, Any]:
         for k in ("intelligence_index", "coding_index", "math_index"):
             _check_finite_number(aa.get(k), f"aa.{k}", allow_none=False, min_val=0.0, max_val=100.0)
 
-    lb = benchmarks.get("livebench")
-    if lb is not None:
-        for k in ("global_average", "coding", "mathematics", "reasoning", "data_analysis", "language", "instruction_following", "agentic_coding"):
-            _check_finite_number(lb.get(k), f"livebench.{k}", allow_none=False, min_val=0.0, max_val=100.0)
-        _check_finite_number(lb.get("cost_per_question_usd"), "livebench.cost_per_question_usd", allow_none=True, min_val=0.0)
+    ep = benchmarks.get("epoch")
+    if ep is not None:
+        _check_finite_number(ep.get("eci"), "epoch.eci", allow_none=False, min_val=20.0, max_val=250.0)
+        _check_finite_number(ep.get("eci_ci_low"), "epoch.eci_ci_low", allow_none=False, min_val=10.0, max_val=250.0)
+        _check_finite_number(ep.get("eci_ci_high"), "epoch.eci_ci_high", allow_none=False, min_val=20.0, max_val=260.0)
+        _check_finite_number(ep.get("benchmarks_evaluated"), "epoch.benchmarks_evaluated", allow_none=False, min_val=1.0, max_val=500.0)
+        for k in ("coding_eci", "math_eci", "reasoning_eci", "agentic_eci", "knowledge_eci"):
+            _check_finite_number(ep.get(k), f"epoch.{k}", allow_none=True, min_val=20.0, max_val=250.0)
 
     ar = benchmarks.get("arena")
     if ar is not None:

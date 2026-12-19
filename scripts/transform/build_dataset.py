@@ -10,6 +10,7 @@ from typing import Any
 from scripts.transform.entity_resolver import (
     EntityResolver,
     _extract_explicit_date,
+    _is_preview_text,
     is_stealth_model,
     model_family_key,
     release_family_key,
@@ -26,7 +27,7 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT_DIR / "data" / "raw"
 PUBLIC_DATA_DIR = ROOT_DIR / "public" / "data"
 
-_ALL_SOURCES = ("artificial_analysis", "livebench", "arena", "vals")
+_ALL_SOURCES = ("artificial_analysis", "epoch", "arena", "vals")
 _FLAGSHIP_EFFORT_ORDER = {"max": 0, "xhigh": 1, "high": 2}
 _EFFORT_PROXIMITY_SCALE = {
     "max": 0,
@@ -52,12 +53,12 @@ def build_unified_dataset(
     out_dir = public_data_dir or PUBLIC_DATA_DIR
 
     aa_raw = json.loads((src_root / "artificial_analysis" / "latest.json").read_text(encoding="utf-8"))
-    lb_raw = json.loads((src_root / "livebench" / "latest.json").read_text(encoding="utf-8"))
+    ep_raw = json.loads((src_root / "epoch" / "latest.json").read_text(encoding="utf-8"))
     ar_raw = json.loads((src_root / "arena" / "latest.json").read_text(encoding="utf-8"))
     va_raw = json.loads((src_root / "vals" / "latest.json").read_text(encoding="utf-8"))
 
     aa_fetched_date = str(aa_raw.get("fetched_at") or "")[:10] or None
-    lb_fetched_date = str(lb_raw.get("fetched_at") or "")[:10] or None
+    ep_fetched_date = str(ep_raw.get("fetched_at") or "")[:10] or None
     ar_fetched_date = str(ar_raw.get("fetched_at") or "")[:10] or None
     va_fetched_date = str(va_raw.get("fetched_at") or "")[:10] or None
 
@@ -98,7 +99,7 @@ def build_unified_dataset(
                 },
                 "benchmarks": {
                     "artificial_analysis": None,
-                    "livebench": None,
+                    "epoch": None,
                     "arena": None,
                     "vals": None,
                 },
@@ -168,30 +169,45 @@ def build_unified_dataset(
             "math_index": round(float(item["math_index"]), 2),
         }
 
-    # 2. LiveBench
-    for item in lb_raw.get("models", []):
+    # 2. Epoch AI (ECI & Benchmarking Hub)
+    epoch_match_rank: dict[str, tuple[int, int, int, str]] = {}
+    for item in ep_raw.get("models", []):
+        raw_ep_name = item.get("epoch_model_name") or item["display_name"]
         cid, tier, meta = resolver.resolve(
-            "livebench",
-            item.get("model_key") or item["display_name"],
+            "epoch",
+            raw_ep_name,
             item.get("provider", "Unknown"),
             auto_promote=True,
-            default_release_date=_item_default_date(item, lb_fetched_date),
+            default_release_date=_item_default_date(item, ep_fetched_date),
         )
         if tier == "tier3_quarantine" or cid.startswith("unmatched-"):
             continue
-        record_source_family("livebench", cid, meta)
+        rank = (
+            1 if tier == "tier1_exact" else 0,
+            0 if _is_preview_text(raw_ep_name) else 1,
+            int(item.get("benchmarks_evaluated") or 1),
+            str(item.get("release_date") or ""),
+        )
+        if cid in epoch_match_rank and rank <= epoch_match_rank[cid]:
+            continue
+        epoch_match_rank[cid] = rank
+        record_source_family("epoch", cid, meta)
         rec = ensure_record(cid, meta)
         sync_auto_metadata(cid, tier, meta, rec, item)
-        rec["benchmarks"]["livebench"] = {
-            "global_average": round(float(item["global_average"]), 2),
-            "coding": round(float(item["coding"]), 2),
-            "mathematics": round(float(item["mathematics"]), 2),
-            "reasoning": round(float(item["reasoning"]), 2),
-            "data_analysis": round(float(item["data_analysis"]), 2),
-            "language": round(float(item["language"]), 2),
-            "instruction_following": round(float(item["instruction_following"]), 2),
-            "agentic_coding": round(float(item["agentic_coding"]), 2),
-            "cost_per_question_usd": round(float(item["cost_per_question_usd"]), 4) if item.get("cost_per_question_usd") is not None else None,
+
+        def _opt_round(val: Any) -> float | None:
+            return round(float(val), 2) if val is not None else None
+
+        rec["benchmarks"]["epoch"] = {
+            "eci": round(float(item["eci"]), 2),
+            "eci_ci_low": round(float(item["eci_ci_low"]), 2),
+            "eci_ci_high": round(float(item["eci_ci_high"]), 2),
+            "coding_eci": _opt_round(item.get("coding_eci")),
+            "math_eci": _opt_round(item.get("math_eci")),
+            "reasoning_eci": _opt_round(item.get("reasoning_eci")),
+            "agentic_eci": _opt_round(item.get("agentic_eci")),
+            "knowledge_eci": _opt_round(item.get("knowledge_eci")),
+            "benchmarks_evaluated": int(item.get("benchmarks_evaluated") or 1),
         }
 
     # 3. Arena.ai
@@ -430,7 +446,7 @@ def build_unified_dataset(
     resolver.save_unmatched_queue(path=unmatched_path)
 
     # Snapshot direct Arena donors per family BEFORE the >= min_sources gate pops single-source Arena siblings
-    # (e.g., Arena publishes "Gemini 4 Neon (High)" while AA/LiveBench/Vals corroborate "Gemini 4 Neon (xHigh)").
+    # (e.g., Arena publishes "Gemini 4 Neon (High)" while AA/Epoch AI/Vals corroborate "Gemini 4 Neon (xHigh)").
     arena_donors_by_family: dict[tuple[str, str], list[tuple[str, str, dict[str, Any]]]] = {}
     for cid, rec in merged.items():
         ar_block = rec["benchmarks"].get("arena")
@@ -492,10 +508,10 @@ def build_unified_dataset(
         for cid, r in merged.items()
         if r["benchmarks"]["artificial_analysis"]
     }
-    lb_map = {
-        cid: r["benchmarks"]["livebench"]["global_average"]
+    ep_map = {
+        cid: r["benchmarks"]["epoch"]["eci"]
         for cid, r in merged.items()
-        if r["benchmarks"]["livebench"]
+        if r["benchmarks"]["epoch"]
     }
     ar_map = {
         cid: (
@@ -512,64 +528,64 @@ def build_unified_dataset(
     }
 
     aa_norm = compute_percentile_ranks(aa_map)
-    lb_norm = compute_percentile_ranks(lb_map)
+    ep_norm = compute_percentile_ranks(ep_map)
     ar_norm = compute_percentile_ranks(ar_map)
     va_norm = compute_percentile_ranks(va_map)
 
     aa_code_norm = compute_percentile_ranks({cid: r["benchmarks"]["artificial_analysis"]["coding_index"] for cid, r in merged.items() if r["benchmarks"]["artificial_analysis"]})
     aa_math_norm = compute_percentile_ranks({cid: r["benchmarks"]["artificial_analysis"]["math_index"] for cid, r in merged.items() if r["benchmarks"]["artificial_analysis"]})
-    lb_code_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["coding"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_agent_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["agentic_coding"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_math_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["mathematics"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_reas_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["reasoning"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_data_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["data_analysis"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_lang_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["language"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
-    lb_if_norm = compute_percentile_ranks({cid: r["benchmarks"]["livebench"]["instruction_following"] for cid, r in merged.items() if r["benchmarks"]["livebench"]})
+    ep_code_norm = compute_percentile_ranks({cid: r["benchmarks"]["epoch"]["coding_eci"] for cid, r in merged.items() if r["benchmarks"]["epoch"] and r["benchmarks"]["epoch"].get("coding_eci") is not None})
+    ep_math_norm = compute_percentile_ranks({cid: r["benchmarks"]["epoch"]["math_eci"] for cid, r in merged.items() if r["benchmarks"]["epoch"] and r["benchmarks"]["epoch"].get("math_eci") is not None})
+    ep_reas_norm = compute_percentile_ranks({cid: r["benchmarks"]["epoch"]["reasoning_eci"] for cid, r in merged.items() if r["benchmarks"]["epoch"] and r["benchmarks"]["epoch"].get("reasoning_eci") is not None})
+    ep_agent_norm = compute_percentile_ranks({cid: r["benchmarks"]["epoch"]["agentic_eci"] for cid, r in merged.items() if r["benchmarks"]["epoch"] and r["benchmarks"]["epoch"].get("agentic_eci") is not None})
+    ep_know_norm = compute_percentile_ranks({cid: r["benchmarks"]["epoch"]["knowledge_eci"] for cid, r in merged.items() if r["benchmarks"]["epoch"] and r["benchmarks"]["epoch"].get("knowledge_eci") is not None})
     ar_text_norm = compute_percentile_ranks({cid: float(r["benchmarks"]["arena"]["text_elo"]) for cid, r in merged.items() if r["benchmarks"]["arena"]})
     ar_code_norm = compute_percentile_ranks({cid: float(r["benchmarks"]["arena"]["coding_elo"]) for cid, r in merged.items() if r["benchmarks"]["arena"]})
     va_fin_norm = compute_percentile_ranks({cid: r["benchmarks"]["vals"]["finance_agent"] for cid, r in merged.items() if r["benchmarks"]["vals"]})
     va_leg_norm = compute_percentile_ranks({cid: r["benchmarks"]["vals"]["legal_bench"] for cid, r in merged.items() if r["benchmarks"]["vals"]})
     va_tax_norm = compute_percentile_ranks({cid: r["benchmarks"]["vals"]["tax_agent"] for cid, r in merged.items() if r["benchmarks"]["vals"]})
+    va_vibe_norm = compute_percentile_ranks({cid: r["benchmarks"]["vals"]["vibe_code"] for cid, r in merged.items() if r["benchmarks"]["vals"]})
 
     models_list: list[dict[str, Any]] = []
     for cid, rec in merged.items():
         b = rec["benchmarks"]
-        sources_present = sum(1 for k in ("artificial_analysis", "livebench", "arena", "vals") if b.get(k) is not None)
+        sources_present = sum(1 for k in ("artificial_analysis", "epoch", "arena", "vals") if b.get(k) is not None)
         coverage_ratio = round(sources_present / 4.0, 2)
 
         pillars = {
             "aa": aa_norm.get(cid),
-            "lb": lb_norm.get(cid),
+            "ep": ep_norm.get(cid),
             "ar": ar_norm.get(cid),
             "va": va_norm.get(cid),
         }
-        unified_q = compute_weighted_composite(pillars, {"aa": 30.0, "lb": 30.0, "ar": 15.0, "va": 25.0})
+        unified_q = compute_weighted_composite(pillars, {"aa": 30.0, "ep": 30.0, "ar": 15.0, "va": 25.0})
 
         cap_coding = compute_capability_score(
             {
                 "aa_code": aa_code_norm.get(cid),
-                "lb_code": lb_code_norm.get(cid),
-                "lb_agent": lb_agent_norm.get(cid),
+                "ep_code": ep_code_norm.get(cid),
                 "ar_code": ar_code_norm.get(cid),
+                "va_vibe": va_vibe_norm.get(cid),
             },
-            {"aa_code": 35.0, "lb_code": 35.0, "lb_agent": 15.0, "ar_code": 15.0},
+            {"aa_code": 40.0, "ep_code": 25.0, "ar_code": 20.0, "va_vibe": 15.0},
         )
         cap_reasoning = compute_capability_score(
             {
                 "aa_intel": aa_norm.get(cid),
                 "aa_math": aa_math_norm.get(cid),
-                "lb_reas": lb_reas_norm.get(cid),
-                "lb_math": lb_math_norm.get(cid),
+                "ep_eci": ep_norm.get(cid),
+                "ep_reas": ep_reas_norm.get(cid),
+                "ep_math": ep_math_norm.get(cid),
             },
-            {"aa_intel": 25.0, "aa_math": 25.0, "lb_reas": 25.0, "lb_math": 25.0},
+            {"aa_intel": 20.0, "aa_math": 20.0, "ep_eci": 20.0, "ep_reas": 20.0, "ep_math": 20.0},
         )
         cap_agentic = compute_capability_score(
             {
-                "lb_agent": lb_agent_norm.get(cid),
-                "lb_if": lb_if_norm.get(cid),
+                "ep_agent": ep_agent_norm.get(cid),
                 "va_fin": va_fin_norm.get(cid),
+                "va_tax": va_tax_norm.get(cid),
             },
-            {"lb_agent": 40.0, "lb_if": 35.0, "va_fin": 25.0},
+            {"ep_agent": 40.0, "va_fin": 35.0, "va_tax": 25.0},
         )
         cap_enterprise = compute_capability_score(
             {
@@ -577,16 +593,16 @@ def build_unified_dataset(
                 "va_fin": va_fin_norm.get(cid),
                 "va_leg": va_leg_norm.get(cid),
                 "va_tax": va_tax_norm.get(cid),
-                "lb_data": lb_data_norm.get(cid),
+                "ep_know": ep_know_norm.get(cid),
             },
-            {"va_idx": 35.0, "va_fin": 20.0, "va_leg": 20.0, "va_tax": 15.0, "lb_data": 10.0},
+            {"va_idx": 35.0, "va_fin": 20.0, "va_leg": 20.0, "va_tax": 15.0, "ep_know": 10.0},
         )
         cap_chat = compute_capability_score(
             {
                 "ar_text": ar_text_norm.get(cid),
-                "lb_lang": lb_lang_norm.get(cid),
+                "ep_know": ep_know_norm.get(cid),
             },
-            {"ar_text": 65.0, "lb_lang": 35.0},
+            {"ar_text": 65.0, "ep_know": 35.0},
         )
 
         # Ensure every active model retains at least one finite capability dimension even on minimal synthetic fixtures
@@ -595,33 +611,33 @@ def build_unified_dataset(
                 cap_chat = round(ar_text_norm[cid], 1)
             elif aa_norm.get(cid) is not None:
                 cap_reasoning = round(aa_norm[cid], 1)
-            elif lb_norm.get(cid) is not None:
-                cap_reasoning = round(lb_norm[cid], 1)
+            elif ep_norm.get(cid) is not None:
+                cap_reasoning = round(ep_norm[cid], 1)
             elif va_norm.get(cid) is not None:
                 cap_enterprise = round(va_norm[cid], 1)
 
         code_pillars = {
             "aa": aa_code_norm.get(cid),
-            "lb": lb_code_norm.get(cid),
+            "ep": ep_code_norm.get(cid),
             "ar": ar_code_norm.get(cid),
-            "va": None,
+            "va": va_vibe_norm.get(cid),
         }
         coding_comp = (
             cap_coding
             if cap_coding is not None
-            else compute_weighted_composite(code_pillars, {"aa": 40.0, "lb": 45.0, "ar": 15.0})
+            else compute_weighted_composite(code_pillars, {"aa": 40.0, "ep": 25.0, "ar": 20.0, "va": 15.0})
         )
 
         ent_pillars = {
             "aa": aa_norm.get(cid),
-            "lb": lb_norm.get(cid),
+            "ep": ep_norm.get(cid),
             "ar": ar_norm.get(cid),
             "va": va_norm.get(cid),
         }
         enterprise_comp = (
             cap_enterprise
             if cap_enterprise is not None
-            else compute_weighted_composite(ent_pillars, {"aa": 25.0, "lb": 20.0, "ar": 5.0, "va": 50.0})
+            else compute_weighted_composite(ent_pillars, {"aa": 25.0, "ep": 20.0, "ar": 5.0, "va": 50.0})
         )
 
         blended_price = rec["pricing"]["blended_per_1m_usd"]
@@ -633,7 +649,7 @@ def build_unified_dataset(
 
         rec["normalized_pillars"] = {
             "aa": pillars["aa"],
-            "lb": pillars["lb"],
+            "ep": pillars["ep"],
             "ar": pillars["ar"],
             "va": pillars["va"],
         }
@@ -670,7 +686,7 @@ def build_unified_dataset(
         validate_canonical_model_record(m)
 
     payload = {
-        "schema_version": "1.1.0",
+        "schema_version": "1.2.0",
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "sources_metadata": {
             "artificial_analysis": {
@@ -679,12 +695,12 @@ def build_unified_dataset(
                 "url": "https://artificialanalysis.ai/",
                 "methodology_url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
             },
-            "livebench": {
-                "last_updated": lb_raw.get("fetched_at", "2026-10-28T06:00:00Z"),
-                "release": lb_raw.get("release", "2026-10-25"),
-                "status": lb_raw.get("fetch_status", "live"),
-                "url": "https://livebench.ai/",
-                "repo_url": "https://github.com/LiveBench/new-livebench",
+            "epoch": {
+                "last_updated": ep_raw.get("fetched_at", "2026-12-19T00:00:00Z"),
+                "release": ep_raw.get("release", "2026-12-19"),
+                "status": ep_raw.get("fetch_status", "live"),
+                "url": "https://epoch.ai/eci",
+                "methodology_url": "https://epoch.ai/benchmarks/about",
             },
             "arena": {
                 "last_updated": ar_raw.get("fetched_at", "2026-10-28T06:00:00Z"),

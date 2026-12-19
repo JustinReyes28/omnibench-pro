@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-18T22:33:26Z",
+  "updated_at": "2026-12-19T02:53:55Z",
   "entries": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "type": "release_sync",
       "summary": "Verified multi-source fleet (165 models requiring >=2 independent benchmarks: 146 full 4/4 coverage, 19 dual-source 2/4 models) with 5-dimension capability profiles.",
       "highlights": [
-        "Newly indexed verified releases include: Gemini Helium Xhigh, Mistral 5 Flash, Mistral 5 Nano, DeepSeek V4.1 Flash 1214 (Max), GPT-6.3 Astra (Max), Muse Ember 1.1."
+        "Newly indexed verified releases include: Gemini Helium, Mistral 5 Flash, Mistral 5 Nano, DeepSeek V4.1 Flash 1214 (Max), GPT-6.3 Astra (Max), Muse Ember 1.1."
       ]
     },
     {

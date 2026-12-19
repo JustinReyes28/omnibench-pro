@@ -180,7 +180,7 @@ export const App: React.FC = () => {
                   Four Independent Benchmarks. One Weighted Frontier.
                 </h1>
                 <p className="mt-2 sm:mt-3 max-w-3xl text-xs sm:text-sm leading-relaxed text-[#373C44]">
-                  OmniBench aggregates Artificial Analysis, LiveBench 2.0, Arena.ai, and Vals.ai across{' '}
+                  OmniBench aggregates Artificial Analysis, Epoch AI ECI, Arena.ai, and Vals.ai across{' '}
                   {payload.models.length} corroborated models (requiring ≥2 independent benchmarks), surfacing
                   calibrated 5-domain capability profiles (Coding, Reasoning, Agentic, Enterprise, and Chat)
                   alongside thinking effort tiers.

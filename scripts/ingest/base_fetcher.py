@@ -176,8 +176,8 @@ class BaseFetcher:
         except Exception:
             return False
 
-    def request_text(self, url: str, headers: dict[str, str] | None = None, accept: str = "*/*") -> str:
-        """Performs an HTTP GET returning decoded UTF-8 text with exponential backoff."""
+    def request_bytes(self, url: str, headers: dict[str, str] | None = None, accept: str = "*/*") -> bytes:
+        """Performs an HTTP GET returning raw bytes with exponential backoff."""
         if self.offline_mode:
             raise ConnectionError(f"Offline mode active; skipping live HTTP GET to {url}")
 
@@ -192,7 +192,7 @@ class BaseFetcher:
                 with urllib.request.urlopen(req, timeout=self.default_timeout) as resp:
                     if resp.status in (429, 502, 503, 504):
                         raise urllib.error.HTTPError(url, resp.status, "Transient upstream error", resp.headers, None)
-                    return resp.read().decode("utf-8", errors="replace")
+                    return resp.read()
             except urllib.error.HTTPError as exc:
                 last_err = exc
                 # Do not retry deterministic 400/401/403/404/410/501 responses
@@ -217,6 +217,10 @@ class BaseFetcher:
                 if attempt + 1 < self.max_retries and not self.offline_mode:
                     time.sleep(wait_sec)
         raise RuntimeError(f"[{self.source_key}] HTTP GET failed for {url}: {last_err}")
+
+    def request_text(self, url: str, headers: dict[str, str] | None = None, accept: str = "*/*") -> str:
+        """Performs an HTTP GET returning decoded UTF-8 text with exponential backoff."""
+        return self.request_bytes(url, headers=headers, accept=accept).decode("utf-8", errors="replace")
 
     def request_json(self, url: str, headers: dict[str, str] | None = None) -> dict[str, Any]:
         """Performs an HTTP GET and parses JSON response."""
@@ -254,7 +258,7 @@ class BaseFetcher:
             val = (
                 item.get(self.model_id_field)
                 or item.get("model_name")
-                or item.get("model_key")
+                or item.get("epoch_model_name")
                 or item.get("arena_model_id")
                 or item.get("vals_model_name")
                 or item.get("display_name")
@@ -266,7 +270,7 @@ class BaseFetcher:
             return _raw_id(item).lower()
 
         resolver = None
-        if self.source_key in ("artificial_analysis", "livebench", "arena", "vals"):
+        if self.source_key in ("artificial_analysis", "epoch", "arena", "vals"):
             try:
                 from scripts.transform.entity_resolver import EntityResolver
                 resolver = EntityResolver()
@@ -342,17 +346,13 @@ class BaseFetcher:
                     if clean_item.get("open_weights") is True:
                         combined["open_weights"] = True
                     combined["first_seen"] = preserved_first_seen
-                elif self.source_key in ("livebench", "arena") and k != ex_key:
+                elif self.source_key == "arena" and k != ex_key:
                     combined["first_seen"] = preserved_first_seen
-                    if combined.get("cost_per_question_usd") is None and clean_item.get("cost_per_question_usd") is not None:
-                        combined["cost_per_question_usd"] = clean_item["cost_per_question_usd"]
                     if clean_item.get("open_weights") is True:
                         combined["open_weights"] = True
                 else:
                     combined.update(clean_item)
                     combined["first_seen"] = clean_item.get("first_seen") or preserved_first_seen
-                    if clean_item.get("cost_per_question_usd") is None and matched_existing.get("cost_per_question_usd") is not None:
-                        combined["cost_per_question_usd"] = matched_existing["cost_per_question_usd"]
                     if not combined.get("release_date") and matched_existing.get("release_date"):
                         combined["release_date"] = matched_existing["release_date"]
                     if (not combined.get("license") or combined.get("license") == "Proprietary") and matched_existing.get("license") not in (None, "", "Proprietary"):
@@ -366,7 +366,7 @@ class BaseFetcher:
                     if clean_item.get("provider") in (None, "", "Unknown") and matched_existing.get("provider") not in (None, "", "Unknown"):
                         combined["provider"] = matched_existing["provider"]
                     if k != ex_key:
-                        for id_f in (self.model_id_field, "model_name", "model_key", "arena_model_id", "vals_model_name", "display_name", "provider", "organization"):
+                        for id_f in (self.model_id_field, "model_name", "epoch_model_name", "arena_model_id", "vals_model_name", "display_name", "provider", "organization"):
                             if id_f in matched_existing:
                                 combined[id_f] = matched_existing[id_f]
                 merged.append(combined)

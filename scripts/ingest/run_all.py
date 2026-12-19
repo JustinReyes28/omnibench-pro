@@ -3,7 +3,7 @@
 from __future__ import annotations
 import sys
 from scripts.ingest.fetch_artificial_analysis import ArtificialAnalysisFetcher
-from scripts.ingest.fetch_livebench import LiveBenchFetcher
+from scripts.ingest.fetch_epoch import EpochFetcher
 from scripts.ingest.fetch_arena import ArenaFetcher
 from scripts.ingest.fetch_vals import ValsFetcher
 from scripts.ingest.metadata_enricher import enrich_snapshots
@@ -12,7 +12,7 @@ from scripts.ingest.metadata_enricher import enrich_snapshots
 def run_all(offline_mode: bool | None = None) -> dict[str, dict]:
     adapters = [
         ArtificialAnalysisFetcher(offline_mode=offline_mode),
-        LiveBenchFetcher(offline_mode=offline_mode),
+        EpochFetcher(offline_mode=offline_mode),
         ValsFetcher(offline_mode=offline_mode),
         ArenaFetcher(offline_mode=offline_mode),
     ]

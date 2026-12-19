@@ -11,7 +11,7 @@
 
 ## Executive Summary & Objective
 
-Reconcile heterogeneous model naming conventions across **Artificial Analysis**, **LiveBench**, **Arena.ai (LMSYS)**, and **Vals.ai** into a canonical model dictionary, validate all records against strict Pydantic v2 / TypeScript Zod schemas, and compute unified percentile ranks and Pareto efficiency frontier flags.
+Reconcile heterogeneous model naming conventions across **Artificial Analysis**, **Epoch AI**, **Arena.ai (LMSYS)**, and **Vals.ai** into a canonical model dictionary, validate all records against strict Pydantic v2 / TypeScript Zod schemas, and compute unified percentile ranks and Pareto efficiency frontier flags.
 
 ---
 
@@ -20,7 +20,7 @@ Reconcile heterogeneous model naming conventions across **Artificial Analysis**,
 Every upstream benchmark identifies models differently:
 - **Artificial Analysis:** Lists provider-branded names like `Claude 3.7 Sonnet (Reasoning)` or `GPT-5.6 Sol` with provider-level endpoints.
 - **Arena.ai (LMSYS):** Uses date-stamped API endpoints such as `claude-3-7-sonnet-20250219-thinking-32k` or `gpt-5.6-sol-max`.
-- **LiveBench:** Uses lowercase release slugs like `qwen3.8-27b` in its raw CSV table.
+- **Epoch AI:** Uses canonical display names with effort-tier variants derived from `model_metadata.csv` (e.g., `Claude Fable 5.2 (Max)`, `GPT-6.3 Astra (xHigh)`).
 - **Vals.ai:** Appends reasoning effort tags such as `Gemini 4 Argon (High)` or `Kimi K3.1 Pro`.
 
 Naive string comparison leads to row fragmentation (one physical model split across multiple incomplete rows). Phase 2 resolves this with a deterministic 3-tier Entity Resolution Pipeline backed by `data/registry/model_aliases.json`.
@@ -46,27 +46,28 @@ Every record in `public/data/models_unified.json` must strictly validate against
 
 ```json
 {
-  "schema_version": "1.0.0",
-  "generated_at": "2026-10-28T12:00:00Z",
+  "schema_version": "1.2.0",
+  "generated_at": "2026-12-19T12:00:00Z",
   "sources_metadata": {
     "artificial_analysis": {
-      "last_updated": "2026-10-28T06:00:00Z",
+      "last_updated": "2026-12-19T06:00:00Z",
       "status": "live",
       "url": "https://artificialanalysis.ai/"
     },
-    "livebench": {
-      "last_updated": "2026-10-28T06:00:00Z",
-      "release": "2026-10-15",
+    "epoch": {
+      "last_updated": "2026-12-19T06:00:00Z",
+      "release": "2026-12-17",
       "status": "live",
-      "url": "https://livebench.ai/"
+      "url": "https://epoch.ai/eci",
+      "methodology_url": "https://epoch.ai/benchmarks/about"
     },
     "arena": {
-      "last_updated": "2026-10-28T06:00:00Z",
+      "last_updated": "2026-12-19T06:00:00Z",
       "status": "live",
       "url": "https://arena.ai/leaderboard"
     },
     "vals": {
-      "last_updated": "2026-10-28T06:00:00Z",
+      "last_updated": "2026-12-19T06:00:00Z",
       "status": "live",
       "url": "https://www.vals.ai/benchmarks"
     }
@@ -96,16 +97,16 @@ Every record in `public/data/models_unified.json` must strictly validate against
           "coding_index": 64.2,
           "math_index": 71.0
         },
-        "livebench": {
-          "global_average": 74.8,
-          "coding": 79.1,
-          "mathematics": 76.4,
-          "reasoning": 81.2,
-          "data_analysis": 70.5,
-          "language": 68.9,
-          "instruction_following": 78.0,
-          "agentic_coding": 72.3,
-          "cost_per_question_usd": 0.042
+        "epoch": {
+          "eci": 168.18,
+          "eci_ci_low": 165.52,
+          "eci_ci_high": 171.17,
+          "coding_eci": 169.36,
+          "math_eci": 169.39,
+          "reasoning_eci": 168.58,
+          "agentic_eci": 168.26,
+          "knowledge_eci": 168.87,
+          "benchmarks_evaluated": 25
         },
         "arena": {
           "text_elo": 1412,
@@ -148,10 +149,10 @@ Every record in `public/data/models_unified.json` must strictly validate against
 * **Tier 3 (Quarantine Queue):** Any unrecognized model is assigned a provisional slug and written to `data/registry/unmatched_models.json` for maintainer review via pull request.
 
 ### Step 2.2: Cross-Scale Statistical Normalization (`scripts/transform/normalizer.py`)
-* **Percentile Ranks:** Because Arena Elo (~1000–1450+) and percentage benchmarks (0–100%) have different bounds, compute percentile ranks across the active model fleet before computing composite scores.
+* **Percentile Ranks:** Because Arena Elo (~1000–1550+), Epoch ECI (~50–175+), and percentage benchmarks (0–100%) have different scales, compute calibrated percentile ranks across the active model fleet before computing composite scores.
 * **Unified Quality Score:** Default weighting:
-  $$\text{Score} = 0.25 \cdot AA + 0.25 \cdot LiveBench + 0.25 \cdot Arena + 0.25 \cdot Vals$$
-  Re-normalized over the set of sources present for each model.
+  $$\text{Score} = 0.30 \cdot AA + 0.30 \cdot Epoch + 0.15 \cdot Arena + 0.25 \cdot Vals$$
+  Re-normalized with downward-only Bayesian shrinkage over the set of sources present for each model.
 * **Pareto Frontier (`is_pareto_optimal`):** A model is on the Pareto frontier if no other model simultaneously achieves a strictly higher `unified_quality_score` AND a lower or equal `blended_per_1m_usd` price.
 
 ---

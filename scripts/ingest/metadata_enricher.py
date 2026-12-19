@@ -807,14 +807,14 @@ def enrich_snapshots(
     def _raw_id_for(source_key: str, item: dict[str, Any]) -> str:
         return str(
             item.get("model_name")
-            or item.get("model_key")
+            or item.get("epoch_model_name")
             or item.get("arena_model_id")
             or item.get("vals_model_name")
             or item.get("display_name")
             or ""
         ).strip()
 
-    for source_key in ("artificial_analysis", "livebench", "arena", "vals"):
+    for source_key in ("artificial_analysis", "epoch", "arena", "vals"):
         snap_path = src_root / source_key / "latest.json"
         if not snap_path.exists():
             continue
@@ -892,7 +892,7 @@ def enrich_snapshots(
                     inferred_prov == "Unknown"
                     and not (or_meta and or_meta.get("provider"))
                 ):
-                    # Fallback SSR slug probe for Arena/LiveBench/Vals items absent from OpenRouter
+                    # Fallback SSR slug probe for Arena/Epoch AI/Vals items absent from OpenRouter
                     derived_cands: list[str] = [cache_key]
                     base_slug = re.sub(
                         r"-(?:xhigh|high|medium|low|minimal|max|reasoning|instant)$",

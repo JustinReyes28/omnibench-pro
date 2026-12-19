@@ -57,7 +57,7 @@ class ArenaFetcher(BaseFetcher):
             return set()
 
     def _load_cross_source_families(self, resolver: Any = None) -> set[tuple[str, str]]:
-        """Loads post-2025 (provider, model_family_key) pairs tracked in AA, LiveBench, or Vals snapshots."""
+        """Loads post-2025 (provider, model_family_key) pairs tracked in AA, Epoch AI, or Vals snapshots."""
         families: set[tuple[str, str]] = set()
         try:
             from scripts.transform.entity_resolver import _infer_provider, model_family_key
@@ -67,7 +67,7 @@ class ArenaFetcher(BaseFetcher):
         raw_root = self.raw_dir.parent
         source_fields = (
             ("artificial_analysis", ("model_name", "display_name"), "provider"),
-            ("livebench", ("model_key", "display_name"), "provider"),
+            ("epoch", ("epoch_model_name", "display_name"), "provider"),
             ("vals", ("vals_model_name", "display_name"), "provider"),
         )
         for src_key, name_fields, prov_field in source_fields:
@@ -206,7 +206,7 @@ class ArenaFetcher(BaseFetcher):
             if _is_pre_2026_checkpoint(raw_id):
                 continue
 
-            # Admit non-frontier Arena models whose family is already tracked by AA, LiveBench, or Vals
+            # Admit non-frontier Arena models whose family is already tracked by AA, Epoch AI, or Vals
             if cross_source_families and infer_provider_fn is not None and family_key_fn is not None:
                 inferred_prov = infer_provider_fn(raw_id, org)
                 ar_fk = family_key_fn(raw_id, inferred_prov)

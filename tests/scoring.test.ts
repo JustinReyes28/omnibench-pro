@@ -41,17 +41,17 @@ describe("UnifiedDatasetSchema & scoring invariants", () => {
     expect(xhigh).toBeDefined();
     expect(high).toBeDefined();
     expect(xhigh?.composite.sources_present).toBeGreaterThanOrEqual(2);
+    expect(xhigh?.benchmarks.epoch).not.toBeNull();
     expect(xhigh?.release_date).toBe("2026-11-12");
     expect(high?.release_date).toBe("2026-11-12");
 
     // Ensure 1/4 single-source outliers no longer leak into public/data/models_unified.json
+    // (models corroborated by Epoch AI + Arena graduate cleanly at >=2 sources)
     const ids = new Set(parsed.models.map((m) => m.id));
     for (const singleOutlier of [
-      "zai-glm-5-2-max",
       "zai-glm-5-2",
       "xai-grok-4-20-beta-1",
-      "deepseek-v4-1-flash-max",
-      "meta-muse-spark",
+      "google-gemini-3-1-pro",
     ]) {
       expect(ids.has(singleOutlier)).toBe(false);
     }
@@ -59,7 +59,7 @@ describe("UnifiedDatasetSchema & scoring invariants", () => {
 
   it("scores partial-source models with downward-only shrinkage and excludes single-source models from Pareto frontier", () => {
     const partialHigh = computeDynamicCompositeScore(
-      { aa: 90, lb: null, ar: null, va: 90 },
+      { aa: 90, ep: null, ar: null, va: 90 },
       WEIGHT_PRESETS.frontier.weights
     );
     // Shrinkage pulls high 2/4 scores below raw mean of 90 toward prior 48
@@ -67,7 +67,7 @@ describe("UnifiedDatasetSchema & scoring invariants", () => {
     expect(partialHigh).toBeLessThan(90);
 
     const partialLow = computeDynamicCompositeScore(
-      { aa: 6, lb: null, ar: 4, va: null },
+      { aa: 6, ep: null, ar: 4, va: null },
       WEIGHT_PRESETS.frontier.weights
     );
     // Downward-only shrinkage must NOT boost low-scoring partial models toward 48

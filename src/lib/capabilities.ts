@@ -18,7 +18,7 @@ export const CAPABILITY_AXES: CapabilityAxisMeta[] = [
     shortLabel: 'CODE',
     tableLabel: 'Coding',
     color: '#255C99',
-    description: 'AA Coding Index, LiveBench Coding & Agentic, and Arena Coding Elo',
+    description: 'AA Coding Index, Epoch AI Coding ECI, Arena Coding Elo & Vals Vibe Code',
   },
   {
     key: 'reasoning',
@@ -26,7 +26,7 @@ export const CAPABILITY_AXES: CapabilityAxisMeta[] = [
     shortLabel: 'REAS',
     tableLabel: 'Reason.',
     color: '#111317',
-    description: 'AA Intelligence & Math Index, LiveBench Reasoning & Mathematics',
+    description: 'AA Intelligence & Math Index, Epoch AI ECI, Reasoning & Math ECI',
   },
   {
     key: 'agentic',
@@ -34,7 +34,7 @@ export const CAPABILITY_AXES: CapabilityAxisMeta[] = [
     shortLabel: 'AGNT',
     tableLabel: 'Agentic',
     color: '#C57B18',
-    description: 'LiveBench Agentic Coding & Instruction Following, Vals Finance Agent',
+    description: 'Epoch AI Agentic ECI, Vals Finance Agent & Tax Agent',
   },
   {
     key: 'enterprise',
@@ -42,7 +42,7 @@ export const CAPABILITY_AXES: CapabilityAxisMeta[] = [
     shortLabel: 'ENTP',
     tableLabel: 'Entpr.',
     color: '#1F7A63',
-    description: 'Vals Enterprise Index (Finance, Legal, Tax) & LiveBench Data Analysis',
+    description: 'Vals Enterprise Index (Finance, Legal, Tax) & Epoch AI Knowledge ECI',
   },
   {
     key: 'chat',
@@ -50,7 +50,7 @@ export const CAPABILITY_AXES: CapabilityAxisMeta[] = [
     shortLabel: 'CHAT',
     tableLabel: 'Chat',
     color: '#C84B31',
-    description: 'Arena.ai Text Crowd-BT Elo & LiveBench Language Fluency',
+    description: 'Arena.ai Text Crowd-BT Elo & Epoch AI Knowledge ECI',
   },
 ];
 
@@ -60,7 +60,7 @@ export function getCapabilityScores(model: CanonicalModel): ModelCapabilities {
   }
   return {
     coding: model.composite.coding_composite_score ?? null,
-    reasoning: model.normalized_pillars?.aa ?? model.normalized_pillars?.lb ?? null,
+    reasoning: model.normalized_pillars?.aa ?? model.normalized_pillars?.ep ?? null,
     agentic: null,
     enterprise: model.composite.enterprise_agent_score ?? null,
     chat: model.normalized_pillars?.ar ?? null,

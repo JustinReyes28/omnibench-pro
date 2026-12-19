@@ -19,7 +19,7 @@ Build a fast, zero-backend React 18 + TypeScript + Vite + Tailwind CSS applicati
 
 Developers currently keep four browser tabs open because each benchmark measures a distinct capability dimension:
 - **Artificial Analysis:** Measures API inference speed (tokens/sec), latency (TTFT), token pricing ($/1M), and agentic knowledge work (AA-Briefcase).
-- **LiveBench:** Measures contamination-free mathematical, coding, and reasoning capabilities refreshed monthly.
+- **Epoch AI ECI:** Measures IRT-calibrated general and domain capabilities across 59 benchmarks (Coding, Math, Reasoning, Agentic, Knowledge).
 - **Arena.ai (LMSYS):** Measures crowd-sourced human preference across blind pairwise evaluations.
 - **Vals.ai:** Measures real-world enterprise domain agent workflows (Finance, Law, Tax, Vibe Coding) weighted by US GDP.
 
@@ -34,7 +34,7 @@ Omnibench Pro aggregates all four sources into a single interactive workbench wi
 | **Runtime Zod Data Loader** | `src/lib/dataLoader.ts` | Fetches `data/models_unified.json` using `import.meta.env.BASE_URL` and validates at runtime with Zod. | Completed |
 | **Dynamic Scoring Engine** | `src/lib/scoring.ts` | Recalculates weighted composite scores across active sources in < 16ms when sliders move. | Completed |
 | **Unified Master Table** | `src/components/LeaderboardTable.tsx` | Built on `@tanstack/react-table`; supports multi-column sorting, search, provider filters, open-weights toggles, and expandable subtask rows. | Completed |
-| **Weight Mixer Drawer** | `src/components/WeightMixer.tsx` | Interactive sliders for the 4 sources (AA, LiveBench, Arena, Vals) plus presets (*Calibrated Frontier*, *Coding & Agentic*, *Enterprise Finance/Legal*, *Human Arena Preference*). | Completed |
+| **Weight Mixer Drawer** | `src/components/WeightMixer.tsx` | Interactive sliders for the 4 sources (AA, Epoch AI ECI, Arena, Vals) plus presets (*Calibrated Frontier*, *Coding & Agentic*, *Enterprise Finance/Legal*, *Human Arena Preference*). | Completed |
 | **Pareto Scatter Plot** | `src/components/ParetoChart.tsx` | Recharts scatter plot: Log-scale X-axis (Blended $/1M tokens) vs. Y-axis (Unified Quality), highlighting the Pareto efficiency frontier. | Completed |
 | **Model Radar Comparison** | `src/components/ModelComparisonModal.tsx` | Side-by-side 8-axis radar comparison of up to 4 models across speed, cost, coding, reasoning, and domain agent skills. | Completed |
 | **Attribution & Status Bar** | `src/components/SourceAttributionBar.tsx` | Displays live sync status, upstream last-updated timestamps, and direct attribution backlinks. | Completed |

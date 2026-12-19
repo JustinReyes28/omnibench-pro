@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-19T16:10:35Z",
+  "updated_at": "2026-12-19T22:29:12Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -19,11 +19,6 @@
           "Claude Fable 5.2",
           "Claude Fable 5.2 (max with fallback)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-2-max",
-          "claude-fable-5.2-(max)",
-          "claude-fable-5-2-max"
-        ],
         "arena": [
           "anthropic-claude-fable-5-2-max-202611",
           "claude-fable-5-2-max",
@@ -33,6 +28,9 @@
         "vals": [
           "Claude Fable 5.2 (Max)",
           "Claude Fable 5.2"
+        ],
+        "epoch": [
+          "Claude Fable 5.2 (Max)"
         ]
       }
     },
@@ -52,18 +50,15 @@
           "Claude Fable 5.2 (xHigh) (reasoning)",
           "Claude Fable 5.2 (xhigh with fallback)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-2-xhigh",
-          "claude-fable-5.2-(xhigh)",
-          "claude-fable-5-2-xhigh",
-          "claude-fable-5.2"
-        ],
         "arena": [
           "anthropic-claude-fable-5-2-xhigh-202611",
           "claude-fable-5-2-xhigh",
           "Claude Fable 5.2 (xHigh)"
         ],
         "vals": [
+          "Claude Fable 5.2 (xHigh)"
+        ],
+        "epoch": [
           "Claude Fable 5.2 (xHigh)"
         ]
       }
@@ -84,17 +79,15 @@
           "Claude Fable 5.2 (High) (reasoning)",
           "Claude Fable 5.2 (high with fallback)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-2-high",
-          "claude-fable-5.2-(high)",
-          "claude-fable-5-2-high"
-        ],
         "arena": [
           "anthropic-claude-fable-5-2-high-202611",
           "claude-fable-5-2-high",
           "Claude Fable 5.2 (High)"
         ],
         "vals": [
+          "Claude Fable 5.2 (High)"
+        ],
+        "epoch": [
           "Claude Fable 5.2 (High)"
         ]
       }
@@ -113,15 +106,14 @@
         "artificial_analysis": [
           "Claude Fable 5.2 (Medium)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-2-medium",
-          "claude-fable-5.2-(medium)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-2-medium-202611",
           "Claude Fable 5.2 (Medium)"
         ],
         "vals": [
+          "Claude Fable 5.2 (Medium)"
+        ],
+        "epoch": [
           "Claude Fable 5.2 (Medium)"
         ]
       }
@@ -140,15 +132,14 @@
         "artificial_analysis": [
           "Claude Fable 5.2 (Low)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-2-low",
-          "claude-fable-5.2-(low)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-2-low-202611",
           "Claude Fable 5.2 (Low)"
         ],
         "vals": [
+          "Claude Fable 5.2 (Low)"
+        ],
+        "epoch": [
           "Claude Fable 5.2 (Low)"
         ]
       }
@@ -169,11 +160,6 @@
           "Inkling 2",
           "Inkling 2 Small (Reasoning)"
         ],
-        "livebench": [
-          "thinking-machines-inkling-2-small",
-          "inkling-2-small",
-          "inkling-2"
-        ],
         "arena": [
           "thinking-machines-inkling-2-small-202611",
           "inkling-2-small",
@@ -183,6 +169,9 @@
         "vals": [
           "Inkling 2 Small",
           "Inkling 2"
+        ],
+        "epoch": [
+          "Inkling 2 Small"
         ]
       }
     },
@@ -201,10 +190,6 @@
           "Muse Ember (Max)",
           "Muse Ember"
         ],
-        "livebench": [
-          "meta-muse-ember-max",
-          "muse-ember-(max)"
-        ],
         "arena": [
           "meta-muse-ember-max-202611",
           "Muse Ember (Max)",
@@ -212,6 +197,9 @@
         ],
         "vals": [
           "Muse Ember (Max)",
+          "Muse Ember"
+        ],
+        "epoch": [
           "Muse Ember"
         ]
       }
@@ -232,10 +220,6 @@
           "Hunyuan 4",
           "Tencent Hy4 (Reasoning)"
         ],
-        "livebench": [
-          "tencent-hy4",
-          "hunyuan-4"
-        ],
         "arena": [
           "tencent-hy4-202611",
           "Tencent Hy4"
@@ -243,6 +227,9 @@
         "vals": [
           "Tencent Hy4",
           "Hy4"
+        ],
+        "epoch": [
+          "Tencent Hy4"
         ]
       }
     },
@@ -265,10 +252,6 @@
           "Claude Opus 5.5 (max with fallback)",
           "Claude Opus 5.5 Max"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5-5",
-          "claude-opus-5.5-(max)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-5-202610",
           "Claude Opus 5.5 (Max)",
@@ -276,6 +259,9 @@
         ],
         "vals": [
           "Claude Opus 5.5",
+          "Claude Opus 5.5 (Max)"
+        ],
+        "epoch": [
           "Claude Opus 5.5 (Max)"
         ]
       }
@@ -295,15 +281,14 @@
           "Claude Opus 5.5 (xHigh)",
           "Claude Opus 5.5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5-5-xhigh",
-          "claude-opus-5.5-(xhigh)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-5-xhigh-202610",
           "Claude Opus 5.5 (xHigh)"
         ],
         "vals": [
+          "Claude Opus 5.5 (xHigh)"
+        ],
+        "epoch": [
           "Claude Opus 5.5 (xHigh)"
         ]
       }
@@ -323,15 +308,14 @@
           "Claude Opus 5.5 (High)",
           "Claude Opus 5.5 (High) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5-5-high",
-          "claude-opus-5.5-(high)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-5-high-202610",
           "Claude Opus 5.5 (High)"
         ],
         "vals": [
+          "Claude Opus 5.5 (High)"
+        ],
+        "epoch": [
           "Claude Opus 5.5 (High)"
         ]
       }
@@ -351,15 +335,14 @@
           "Claude Opus 5.5 (Medium)",
           "Claude Opus 5.5 (Medium) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5-5-medium",
-          "claude-opus-5.5-(medium)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-5-medium-202610",
           "Claude Opus 5.5 (Medium)"
         ],
         "vals": [
+          "Claude Opus 5.5 (Medium)"
+        ],
+        "epoch": [
           "Claude Opus 5.5 (Medium)"
         ]
       }
@@ -379,15 +362,14 @@
           "Claude Opus 5.5 (Low)",
           "Claude Opus 5.5 (Low) (hybrid)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5-5-low",
-          "claude-opus-5.5-(low)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-5-low-202610",
           "Claude Opus 5.5 (Low)"
         ],
         "vals": [
+          "Claude Opus 5.5 (Low)"
+        ],
+        "epoch": [
           "Claude Opus 5.5 (Low)"
         ]
       }
@@ -407,16 +389,14 @@
           "Claude Fable 5.1 (Max)",
           "Claude Fable 5.1 (Max) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-1-max",
-          "claude-fable-5.1-(max)",
-          "claude-fable-5.1"
-        ],
         "arena": [
           "anthropic-claude-fable-5-1-max-202610",
           "Claude Fable 5.1 (Max)"
         ],
         "vals": [
+          "Claude Fable 5.1 (Max)"
+        ],
+        "epoch": [
           "Claude Fable 5.1 (Max)"
         ]
       }
@@ -436,15 +416,14 @@
           "Claude Fable 5.1 (xHigh)",
           "Claude Fable 5.1 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-1-xhigh",
-          "claude-fable-5.1-(xhigh)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-1-xhigh-202610",
           "Claude Fable 5.1 (xHigh)"
         ],
         "vals": [
+          "Claude Fable 5.1 (xHigh)"
+        ],
+        "epoch": [
           "Claude Fable 5.1 (xHigh)"
         ]
       }
@@ -464,15 +443,14 @@
           "Claude Fable 5.1 (High)",
           "Claude Fable 5.1 (High) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-1-high",
-          "claude-fable-5.1-(high)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-1-high-202610",
           "Claude Fable 5.1 (High)"
         ],
         "vals": [
+          "Claude Fable 5.1 (High)"
+        ],
+        "epoch": [
           "Claude Fable 5.1 (High)"
         ]
       }
@@ -492,15 +470,14 @@
           "Claude Fable 5.1 (Medium)",
           "Claude Fable 5.1 (Medium) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-1-medium",
-          "claude-fable-5.1-(medium)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-1-medium-202610",
           "Claude Fable 5.1 (Medium)"
         ],
         "vals": [
+          "Claude Fable 5.1 (Medium)"
+        ],
+        "epoch": [
           "Claude Fable 5.1 (Medium)"
         ]
       }
@@ -520,15 +497,14 @@
           "Claude Fable 5.1 (Low)",
           "Claude Fable 5.1 (Low) (hybrid)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-1-low",
-          "claude-fable-5.1-(low)"
-        ],
         "arena": [
           "anthropic-claude-fable-5-1-low-202610",
           "Claude Fable 5.1 (Low)"
         ],
         "vals": [
+          "Claude Fable 5.1 (Low)"
+        ],
+        "epoch": [
           "Claude Fable 5.1 (Low)"
         ]
       }
@@ -549,10 +525,6 @@
           "Claude Sonnet 5.5 (Max) (reasoning)",
           "Claude Sonnet 5.5 Max"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-5",
-          "claude-sonnet-5.5-(max)"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-5-202610",
           "Claude Sonnet 5.5 (Max)"
@@ -560,6 +532,9 @@
         "vals": [
           "Claude Sonnet 5.5 (Max)",
           "Claude Sonnet 5.5"
+        ],
+        "epoch": [
+          "Claude Sonnet 5.5 (Max)"
         ]
       }
     },
@@ -578,15 +553,14 @@
           "Claude Sonnet 5.5 (xHigh)",
           "Claude Sonnet 5.5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-5-xhigh",
-          "claude-sonnet-5.5-(xhigh)"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-5-xhigh-202610",
           "Claude Sonnet 5.5 (xHigh)"
         ],
         "vals": [
+          "Claude Sonnet 5.5 (xHigh)"
+        ],
+        "epoch": [
           "Claude Sonnet 5.5 (xHigh)"
         ]
       }
@@ -606,15 +580,14 @@
           "Claude Sonnet 5.5 (High)",
           "Claude Sonnet 5.5 (High) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-5-high",
-          "claude-sonnet-5.5-(high)"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-5-high-202610",
           "Claude Sonnet 5.5 (High)"
         ],
         "vals": [
+          "Claude Sonnet 5.5 (High)"
+        ],
+        "epoch": [
           "Claude Sonnet 5.5 (High)"
         ]
       }
@@ -634,15 +607,14 @@
           "Claude Sonnet 5.5 (Medium)",
           "Claude Sonnet 5.5 (Medium) (hybrid)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-5-medium",
-          "claude-sonnet-5.5-(medium)"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-5-medium-202610",
           "Claude Sonnet 5.5 (Medium)"
         ],
         "vals": [
+          "Claude Sonnet 5.5 (Medium)"
+        ],
+        "epoch": [
           "Claude Sonnet 5.5 (Medium)"
         ]
       }
@@ -662,15 +634,14 @@
           "Claude Sonnet 5.5 (Low)",
           "Claude Sonnet 5.5 (Low) (standard)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-5-low",
-          "claude-sonnet-5.5-(low)"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-5-low-202610",
           "Claude Sonnet 5.5 (Low)"
         ],
         "vals": [
+          "Claude Sonnet 5.5 (Low)"
+        ],
+        "epoch": [
           "Claude Sonnet 5.5 (Low)"
         ]
       }
@@ -690,10 +661,6 @@
           "Claude Haiku 5.5 (Max)",
           "Claude Haiku 5.5 (Max) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-5-5-max",
-          "claude-haiku-5.5-(max)"
-        ],
         "arena": [
           "anthropic-claude-haiku-5-5-max-202610",
           "Claude Haiku 5.5 (Max)"
@@ -701,6 +668,9 @@
         "vals": [
           "Claude Haiku 5.5 (Max)",
           "Claude Haiku 5.5"
+        ],
+        "epoch": [
+          "Claude Haiku 5.5 (Max)"
         ]
       }
     },
@@ -719,15 +689,14 @@
           "Claude Haiku 5.5 (xHigh)",
           "Claude Haiku 5.5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-5-5-xhigh",
-          "claude-haiku-5.5-(xhigh)"
-        ],
         "arena": [
           "anthropic-claude-haiku-5-5-xhigh-202610",
           "Claude Haiku 5.5 (xHigh)"
         ],
         "vals": [
+          "Claude Haiku 5.5 (xHigh)"
+        ],
+        "epoch": [
           "Claude Haiku 5.5 (xHigh)"
         ]
       }
@@ -747,15 +716,14 @@
           "Claude Haiku 5.5 (High)",
           "Claude Haiku 5.5 (High) (hybrid)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-5-5-high",
-          "claude-haiku-5.5-(high)"
-        ],
         "arena": [
           "anthropic-claude-haiku-5-5-high-202610",
           "Claude Haiku 5.5 (High)"
         ],
         "vals": [
+          "Claude Haiku 5.5 (High)"
+        ],
+        "epoch": [
           "Claude Haiku 5.5 (High)"
         ]
       }
@@ -775,15 +743,14 @@
           "Claude Haiku 5.5 (Medium)",
           "Claude Haiku 5.5 (Medium) (standard)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-5-5-medium",
-          "claude-haiku-5.5-(medium)"
-        ],
         "arena": [
           "anthropic-claude-haiku-5-5-medium-202610",
           "Claude Haiku 5.5 (Medium)"
         ],
         "vals": [
+          "Claude Haiku 5.5 (Medium)"
+        ],
+        "epoch": [
           "Claude Haiku 5.5 (Medium)"
         ]
       }
@@ -803,15 +770,14 @@
           "Claude Haiku 5.5 (Low)",
           "Claude Haiku 5.5 (Low) (standard)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-5-5-low",
-          "claude-haiku-5.5-(low)"
-        ],
         "arena": [
           "anthropic-claude-haiku-5-5-low-202610",
           "Claude Haiku 5.5 (Low)"
         ],
         "vals": [
+          "Claude Haiku 5.5 (Low)"
+        ],
+        "epoch": [
           "Claude Haiku 5.5 (Low)"
         ]
       }
@@ -831,15 +797,14 @@
           "Claude Opus 5 (Max)",
           "Claude Opus 5 (Max) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-5",
-          "claude-opus-5-(max)"
-        ],
         "arena": [
           "anthropic-claude-opus-5-202610",
           "Claude Opus 5 (Max)"
         ],
         "vals": [
+          "Claude Opus 5 (Max)"
+        ],
+        "epoch": [
           "Claude Opus 5 (Max)"
         ]
       }
@@ -859,16 +824,14 @@
           "Claude Fable 5 (xHigh)",
           "Claude Fable 5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-fable-5-xhigh",
-          "claude-fable-5-(xhigh)",
-          "claude-fable-5-xhigh-effort"
-        ],
         "arena": [
           "anthropic-claude-fable-5-xhigh-202610",
           "Claude Fable 5 (xHigh)"
         ],
         "vals": [
+          "Claude Fable 5 (xHigh)"
+        ],
+        "epoch": [
           "Claude Fable 5 (xHigh)"
         ]
       }
@@ -888,16 +851,14 @@
           "Claude Sonnet 5 (xHigh)",
           "Claude Sonnet 5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-5-xhigh",
-          "claude-sonnet-5-(xhigh)",
-          "claude-sonnet-5-xhigh-effort"
-        ],
         "arena": [
           "anthropic-claude-sonnet-5-xhigh-202610",
           "Claude Sonnet 5 (xHigh)"
         ],
         "vals": [
+          "Claude Sonnet 5 (xHigh)"
+        ],
+        "epoch": [
           "Claude Sonnet 5 (xHigh)"
         ]
       }
@@ -917,16 +878,14 @@
           "Claude Opus 4.8 (xHigh)",
           "Claude Opus 4.8 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-4-8-xhigh",
-          "claude-opus-4.8-(xhigh)",
-          "claude-opus-4-8-xhigh-effort"
-        ],
         "arena": [
           "anthropic-claude-opus-4-8-xhigh-202610",
           "Claude Opus 4.8 (xHigh)"
         ],
         "vals": [
+          "Claude Opus 4.8 (xHigh)"
+        ],
+        "epoch": [
           "Claude Opus 4.8 (xHigh)"
         ]
       }
@@ -946,16 +905,14 @@
           "Claude Opus 4.7 (xHigh)",
           "Claude Opus 4.7 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-4-7-xhigh",
-          "claude-opus-4.7-(xhigh)",
-          "claude-opus-4-7-xhigh-effort"
-        ],
         "arena": [
           "anthropic-claude-opus-4-7-xhigh-202610",
           "Claude Opus 4.7 (xHigh)"
         ],
         "vals": [
+          "Claude Opus 4.7 (xHigh)"
+        ],
+        "epoch": [
           "Claude Opus 4.7 (xHigh)"
         ]
       }
@@ -975,16 +932,14 @@
           "Claude Opus 4.6 (High)",
           "Claude Opus 4.6 (High) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-4-6-high",
-          "claude-opus-4.6-(high)",
-          "claude-opus-4-6-thinking-auto-high-effort"
-        ],
         "arena": [
           "anthropic-claude-opus-4-6-high-202610",
           "Claude Opus 4.6 (High)"
         ],
         "vals": [
+          "Claude Opus 4.6 (High)"
+        ],
+        "epoch": [
           "Claude Opus 4.6 (High)"
         ]
       }
@@ -1004,16 +959,14 @@
           "Claude Sonnet 4.6 (Medium)",
           "Claude Sonnet 4.6 (Medium) (hybrid)"
         ],
-        "livebench": [
-          "anthropic-claude-sonnet-4-6-medium",
-          "claude-sonnet-4.6-(medium)",
-          "claude-sonnet-4-6-thinking-auto-medium-effort"
-        ],
         "arena": [
           "anthropic-claude-sonnet-4-6-medium-202610",
           "Claude Sonnet 4.6 (Medium)"
         ],
         "vals": [
+          "Claude Sonnet 4.6 (Medium)"
+        ],
+        "epoch": [
           "Claude Sonnet 4.6 (Medium)"
         ]
       }
@@ -1033,17 +986,15 @@
           "Claude Opus 4.5 (High)",
           "Claude Opus 4.5 (High) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-opus-4-5-high",
-          "claude-opus-4.5-(high)",
-          "claude-opus-4-5-20251101-thinking-64k-high-effort"
-        ],
         "arena": [
           "anthropic-claude-opus-4-5-high-202610",
           "Claude Opus 4.5 (High)"
         ],
         "vals": [
           "Claude Opus 4.5 (High)"
+        ],
+        "epoch": [
+          "Claude Opus 4.5"
         ]
       }
     },
@@ -1062,15 +1013,14 @@
           "Claude Haiku 4.5",
           "Claude Haiku 4.5 (standard)"
         ],
-        "livebench": [
-          "anthropic-claude-haiku-4-5",
-          "claude-haiku-4.5"
-        ],
         "arena": [
           "anthropic-claude-haiku-4-5-202610",
           "Claude Haiku 4.5"
         ],
         "vals": [
+          "Claude Haiku 4.5"
+        ],
+        "epoch": [
           "Claude Haiku 4.5"
         ]
       }
@@ -1090,16 +1040,15 @@
           "Claude 3.7 Sonnet (Thinking)",
           "Claude 3.7 Sonnet (Thinking) (reasoning)"
         ],
-        "livebench": [
-          "anthropic-claude-3-7-sonnet",
-          "claude-3.7-sonnet-(thinking)"
-        ],
         "arena": [
           "anthropic-claude-3-7-sonnet-202610",
           "Claude 3.7 Sonnet (Thinking)"
         ],
         "vals": [
           "Claude 3.7 Sonnet (Thinking)"
+        ],
+        "epoch": [
+          "Claude 3.7 Sonnet"
         ]
       }
     },
@@ -1118,10 +1067,6 @@
           "GPT-6 Astra (Max)",
           "GPT-6 Astra (Max) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-astra-max",
-          "gpt-6-astra-(max)"
-        ],
         "arena": [
           "openai-gpt-6-astra-max-202610",
           "GPT-6 Astra (Max)"
@@ -1129,6 +1074,9 @@
         "vals": [
           "GPT-6 Astra (Max)",
           "GPT-6 Astra"
+        ],
+        "epoch": [
+          "GPT-6 Astra (Max)"
         ]
       }
     },
@@ -1147,15 +1095,14 @@
           "GPT-6 Astra (xHigh)",
           "GPT-6 Astra (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-astra-xhigh",
-          "gpt-6-astra-(xhigh)"
-        ],
         "arena": [
           "openai-gpt-6-astra-xhigh-202610",
           "GPT-6 Astra (xHigh)"
         ],
         "vals": [
+          "GPT-6 Astra (xHigh)"
+        ],
+        "epoch": [
           "GPT-6 Astra (xHigh)"
         ]
       }
@@ -1175,15 +1122,14 @@
           "GPT-6 Astra (High)",
           "GPT-6 Astra (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-astra-high",
-          "gpt-6-astra-(high)"
-        ],
         "arena": [
           "openai-gpt-6-astra-high-202610",
           "GPT-6 Astra (High)"
         ],
         "vals": [
+          "GPT-6 Astra (High)"
+        ],
+        "epoch": [
           "GPT-6 Astra (High)"
         ]
       }
@@ -1203,15 +1149,14 @@
           "GPT-6 Astra (Medium)",
           "GPT-6 Astra (Medium) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-astra-medium",
-          "gpt-6-astra-(medium)"
-        ],
         "arena": [
           "openai-gpt-6-astra-medium-202610",
           "GPT-6 Astra (Medium)"
         ],
         "vals": [
+          "GPT-6 Astra (Medium)"
+        ],
+        "epoch": [
           "GPT-6 Astra (Medium)"
         ]
       }
@@ -1231,15 +1176,14 @@
           "GPT-6 Astra (Low)",
           "GPT-6 Astra (Low) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-6-astra-low",
-          "gpt-6-astra-(low)"
-        ],
         "arena": [
           "openai-gpt-6-astra-low-202610",
           "GPT-6 Astra (Low)"
         ],
         "vals": [
+          "GPT-6 Astra (Low)"
+        ],
+        "epoch": [
           "GPT-6 Astra (Low)"
         ]
       }
@@ -1259,10 +1203,6 @@
           "GPT-6.1 Sol (Max)",
           "GPT-6.1 Sol (Max) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-sol-max",
-          "gpt-6.1-sol-(max)"
-        ],
         "arena": [
           "openai-gpt-6-1-sol-max-202610",
           "GPT-6.1 Sol (Max)"
@@ -1270,6 +1210,9 @@
         "vals": [
           "GPT-6.1 Sol (Max)",
           "GPT-6.1 Sol"
+        ],
+        "epoch": [
+          "GPT-6.1 Sol (Max)"
         ]
       }
     },
@@ -1288,15 +1231,14 @@
           "GPT-6.1 Sol (xHigh)",
           "GPT-6.1 Sol (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-sol-xhigh",
-          "gpt-6.1-sol-(xhigh)"
-        ],
         "arena": [
           "openai-gpt-6-1-sol-xhigh-202610",
           "GPT-6.1 Sol (xHigh)"
         ],
         "vals": [
+          "GPT-6.1 Sol (xHigh)"
+        ],
+        "epoch": [
           "GPT-6.1 Sol (xHigh)"
         ]
       }
@@ -1316,15 +1258,14 @@
           "GPT-6.1 Sol (High)",
           "GPT-6.1 Sol (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-sol-high",
-          "gpt-6.1-sol-(high)"
-        ],
         "arena": [
           "openai-gpt-6-1-sol-high-202610",
           "GPT-6.1 Sol (High)"
         ],
         "vals": [
+          "GPT-6.1 Sol (High)"
+        ],
+        "epoch": [
           "GPT-6.1 Sol (High)"
         ]
       }
@@ -1344,15 +1285,14 @@
           "GPT-6.1 Sol (Medium)",
           "GPT-6.1 Sol (Medium) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-sol-medium",
-          "gpt-6.1-sol-(medium)"
-        ],
         "arena": [
           "openai-gpt-6-1-sol-medium-202610",
           "GPT-6.1 Sol (Medium)"
         ],
         "vals": [
+          "GPT-6.1 Sol (Medium)"
+        ],
+        "epoch": [
           "GPT-6.1 Sol (Medium)"
         ]
       }
@@ -1372,15 +1312,14 @@
           "GPT-6.1 Sol (Low)",
           "GPT-6.1 Sol (Low) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-sol-low",
-          "gpt-6.1-sol-(low)"
-        ],
         "arena": [
           "openai-gpt-6-1-sol-low-202610",
           "GPT-6.1 Sol (Low)"
         ],
         "vals": [
+          "GPT-6.1 Sol (Low)"
+        ],
+        "epoch": [
           "GPT-6.1 Sol (Low)"
         ]
       }
@@ -1400,10 +1339,6 @@
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra (Max) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra",
-          "gpt-6.1-terra-(max)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-202610",
           "GPT-6.1 Terra (Max)"
@@ -1411,6 +1346,9 @@
         "vals": [
           "GPT-6.1 Terra (Max)",
           "GPT-6.1 Terra"
+        ],
+        "epoch": [
+          "GPT-6.1 Terra (Max)"
         ]
       }
     },
@@ -1429,15 +1367,14 @@
           "GPT-6.1 Terra (xHigh)",
           "GPT-6.1 Terra (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra-xhigh",
-          "gpt-6.1-terra-(xhigh)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-xhigh-202610",
           "GPT-6.1 Terra (xHigh)"
         ],
         "vals": [
+          "GPT-6.1 Terra (xHigh)"
+        ],
+        "epoch": [
           "GPT-6.1 Terra (xHigh)"
         ]
       }
@@ -1457,17 +1394,14 @@
           "GPT-6.1 Terra (High)",
           "GPT-6.1 Terra (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra-high",
-          "gpt-6.1-terra-(high)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-high-202610",
           "GPT-6.1 Terra (High)"
         ],
         "vals": [
           "GPT-6.1 Terra (High)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -1485,17 +1419,14 @@
           "GPT-6.1 Terra (Medium)",
           "GPT-6.1 Terra (Medium) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra-medium",
-          "gpt-6.1-terra-(medium)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-medium-202610",
           "GPT-6.1 Terra (Medium)"
         ],
         "vals": [
           "GPT-6.1 Terra (Medium)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -1513,17 +1444,14 @@
           "GPT-6.1 Terra (Non-Reasoning)",
           "GPT-6.1 Terra (Non-Reasoning) (standard)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra-non-reasoning",
-          "gpt-6.1-terra-(non-reasoning)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-non-reasoning-202610",
           "GPT-6.1 Terra (Non-Reasoning)"
         ],
         "vals": [
           "GPT-6.1 Terra (Non-Reasoning)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -1541,17 +1469,14 @@
           "GPT-6.1 Terra (Low)",
           "GPT-6.1 Terra (Low) (standard)"
         ],
-        "livebench": [
-          "openai-gpt-6-1-terra-low",
-          "gpt-6.1-terra-(low)"
-        ],
         "arena": [
           "openai-gpt-6-1-terra-low-202610",
           "GPT-6.1 Terra (Low)"
         ],
         "vals": [
           "GPT-6.1 Terra (Low)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -1569,15 +1494,14 @@
           "GPT-6 Sol (Max)",
           "GPT-6 Sol (Max) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-sol-max",
-          "gpt-6-sol-(max)"
-        ],
         "arena": [
           "openai-gpt-6-sol-max-202610",
           "GPT-6 Sol (Max)"
         ],
         "vals": [
+          "GPT-6 Sol (Max)"
+        ],
+        "epoch": [
           "GPT-6 Sol (Max)"
         ]
       }
@@ -1597,10 +1521,6 @@
           "GPT-6 Luna (Max)",
           "GPT-6 Luna (Max) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-luna-max",
-          "gpt-6-luna-(max)"
-        ],
         "arena": [
           "openai-gpt-6-luna-max-202610",
           "GPT-6 Luna (Max)"
@@ -1608,6 +1528,9 @@
         "vals": [
           "GPT-6 Luna (Max)",
           "GPT-6 Luna"
+        ],
+        "epoch": [
+          "GPT-6 Luna (Max)"
         ]
       }
     },
@@ -1626,15 +1549,14 @@
           "GPT-6 Luna (xHigh)",
           "GPT-6 Luna (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-6-luna-xhigh",
-          "gpt-6-luna-(xhigh)"
-        ],
         "arena": [
           "openai-gpt-6-luna-xhigh-202610",
           "GPT-6 Luna (xHigh)"
         ],
         "vals": [
+          "GPT-6 Luna (xHigh)"
+        ],
+        "epoch": [
           "GPT-6 Luna (xHigh)"
         ]
       }
@@ -1654,15 +1576,14 @@
           "GPT-6 Luna (High)",
           "GPT-6 Luna (High) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-6-luna-high",
-          "gpt-6-luna-(high)"
-        ],
         "arena": [
           "openai-gpt-6-luna-high-202610",
           "GPT-6 Luna (High)"
         ],
         "vals": [
+          "GPT-6 Luna (High)"
+        ],
+        "epoch": [
           "GPT-6 Luna (High)"
         ]
       }
@@ -1682,15 +1603,14 @@
           "GPT-6 Luna (Medium)",
           "GPT-6 Luna (Medium) (standard)"
         ],
-        "livebench": [
-          "openai-gpt-6-luna-medium",
-          "gpt-6-luna-(medium)"
-        ],
         "arena": [
           "openai-gpt-6-luna-medium-202610",
           "GPT-6 Luna (Medium)"
         ],
         "vals": [
+          "GPT-6 Luna (Medium)"
+        ],
+        "epoch": [
           "GPT-6 Luna (Medium)"
         ]
       }
@@ -1710,15 +1630,14 @@
           "GPT-6 Luna (Low)",
           "GPT-6 Luna (Low) (standard)"
         ],
-        "livebench": [
-          "openai-gpt-6-luna-low",
-          "gpt-6-luna-(low)"
-        ],
         "arena": [
           "openai-gpt-6-luna-low-202610",
           "GPT-6 Luna (Low)"
         ],
         "vals": [
+          "GPT-6 Luna (Low)"
+        ],
+        "epoch": [
           "GPT-6 Luna (Low)"
         ]
       }
@@ -1740,11 +1659,6 @@
           "GPT-5.6 Sol",
           "GPT-5.6 Sol (Reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-6-sol",
-          "gpt-5.6-sol-(xhigh)",
-          "gpt-5.6-sol"
-        ],
         "arena": [
           "openai-gpt-5-6-sol-202610",
           "GPT-5.6 Sol",
@@ -1752,6 +1666,9 @@
         ],
         "vals": [
           "GPT-5.6 Sol",
+          "GPT-5.6 Sol (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.6 Sol (xHigh)"
         ]
       }
@@ -1771,15 +1688,14 @@
           "GPT-5.6 Terra (xHigh)",
           "GPT-5.6 Terra (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-6-terra",
-          "gpt-5.6-terra-(xhigh)"
-        ],
         "arena": [
           "openai-gpt-5-6-terra-202610",
           "GPT-5.6 Terra (xHigh)"
         ],
         "vals": [
+          "GPT-5.6 Terra (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.6 Terra (xHigh)"
         ]
       }
@@ -1799,15 +1715,14 @@
           "GPT-5.6 Luna (High)",
           "GPT-5.6 Luna (High) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-5-6-luna",
-          "gpt-5.6-luna-(high)"
-        ],
         "arena": [
           "openai-gpt-5-6-luna-202610",
           "GPT-5.6 Luna (High)"
         ],
         "vals": [
+          "GPT-5.6 Luna (High)"
+        ],
+        "epoch": [
           "GPT-5.6 Luna (High)"
         ]
       }
@@ -1827,16 +1742,14 @@
           "GPT-5.5 (xHigh)",
           "GPT-5.5 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-5-xhigh",
-          "gpt-5.5-(xhigh)",
-          "gpt-5.5-xhigh"
-        ],
         "arena": [
           "openai-gpt-5-5-xhigh-202610",
           "GPT-5.5 (xHigh)"
         ],
         "vals": [
+          "GPT-5.5 (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.5 (xHigh)"
         ]
       }
@@ -1856,16 +1769,14 @@
           "GPT-5.4 (xHigh)",
           "GPT-5.4 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-4-xhigh",
-          "gpt-5.4-(xhigh)",
-          "gpt-5.4-xhigh"
-        ],
         "arena": [
           "openai-gpt-5-4-xhigh-202610",
           "GPT-5.4 (xHigh)"
         ],
         "vals": [
+          "GPT-5.4 (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.4 (xHigh)"
         ]
       }
@@ -1885,16 +1796,14 @@
           "GPT-5.4 Mini (xHigh)",
           "GPT-5.4 Mini (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-4-mini-xhigh",
-          "gpt-5.4-mini-(xhigh)",
-          "gpt-5.4-mini-xhigh"
-        ],
         "arena": [
           "openai-gpt-5-4-mini-xhigh-202610",
           "GPT-5.4 Mini (xHigh)"
         ],
         "vals": [
+          "GPT-5.4 Mini (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.4 Mini (xHigh)"
         ]
       }
@@ -1914,16 +1823,14 @@
           "GPT-5.4 Nano (xHigh)",
           "GPT-5.4 Nano (xHigh) (hybrid)"
         ],
-        "livebench": [
-          "openai-gpt-5-4-nano-xhigh",
-          "gpt-5.4-nano-(xhigh)",
-          "gpt-5.4-nano-xhigh"
-        ],
         "arena": [
           "openai-gpt-5-4-nano-xhigh-202610",
           "GPT-5.4 Nano (xHigh)"
         ],
         "vals": [
+          "GPT-5.4 Nano (xHigh)"
+        ],
+        "epoch": [
           "GPT-5.4 Nano (xHigh)"
         ]
       }
@@ -1943,16 +1850,14 @@
           "GPT-5.2 (High)",
           "GPT-5.2 (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-2-high",
-          "gpt-5.2-(high)",
-          "gpt-5.2-2025-12-11-high"
-        ],
         "arena": [
           "openai-gpt-5-2-high-202610",
           "GPT-5.2 (High)"
         ],
         "vals": [
+          "GPT-5.2 (High)"
+        ],
+        "epoch": [
           "GPT-5.2 (High)"
         ]
       }
@@ -1972,16 +1877,15 @@
           "GPT-5 Mini (High)",
           "GPT-5 Mini (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-gpt-5-mini-high",
-          "gpt-5-mini-(high)"
-        ],
         "arena": [
           "openai-gpt-5-mini-high-202610",
           "GPT-5 Mini (High)"
         ],
         "vals": [
           "GPT-5 Mini (High)"
+        ],
+        "epoch": [
+          "GPT-5 mini (High)"
         ]
       }
     },
@@ -2000,15 +1904,14 @@
           "o3 (High)",
           "o3 (High) (reasoning)"
         ],
-        "livebench": [
-          "openai-o3-high",
-          "o3-(high)"
-        ],
         "arena": [
           "openai-o3-high-202610",
           "o3 (High)"
         ],
         "vals": [
+          "o3 (High)"
+        ],
+        "epoch": [
           "o3 (High)"
         ]
       }
@@ -2028,15 +1931,14 @@
           "GPT-4.1",
           "GPT-4.1 (standard)"
         ],
-        "livebench": [
-          "openai-gpt-4-1",
-          "gpt-4.1"
-        ],
         "arena": [
           "openai-gpt-4-1-202610",
           "GPT-4.1"
         ],
         "vals": [
+          "GPT-4.1"
+        ],
+        "epoch": [
           "GPT-4.1"
         ]
       }
@@ -2056,10 +1958,6 @@
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-4-carbon-high",
-          "gemini-4-carbon-(high)"
-        ],
         "arena": [
           "google-gemini-4-carbon-high-202610",
           "Gemini 4 Carbon (High)"
@@ -2067,6 +1965,9 @@
         "vals": [
           "Gemini 4 Carbon (High)",
           "Gemini 4 Carbon"
+        ],
+        "epoch": [
+          "Gemini 4 Carbon (High)"
         ]
       }
     },
@@ -2085,10 +1986,6 @@
           "Gemini 4 Argon (High)",
           "Gemini 4 Argon (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-4-argon",
-          "gemini-4-argon-(high)"
-        ],
         "arena": [
           "google-gemini-4-argon-202610",
           "Gemini 4 Argon (High)"
@@ -2096,6 +1993,9 @@
         "vals": [
           "Gemini 4 Argon (High)",
           "Gemini 4 Argon"
+        ],
+        "epoch": [
+          "Gemini 4 Argon (High)"
         ]
       }
     },
@@ -2114,10 +2014,6 @@
           "Gemini 3.8 Flash (High)",
           "Gemini 3.8 Flash (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-3-8-flash-high",
-          "gemini-3.8-flash-(high)"
-        ],
         "arena": [
           "google-gemini-3-8-flash-high-202610",
           "Gemini 3.8 Flash (High)"
@@ -2125,6 +2021,9 @@
         "vals": [
           "Gemini 3.8 Flash (High)",
           "Gemini 3.8 Flash"
+        ],
+        "epoch": [
+          "Gemini 3.8 Flash (High)"
         ]
       }
     },
@@ -2143,15 +2042,14 @@
           "Gemini 3.8 Flash (Medium)",
           "Gemini 3.8 Flash (Medium) (hybrid)"
         ],
-        "livebench": [
-          "google-gemini-3-8-flash-medium",
-          "gemini-3.8-flash-(medium)"
-        ],
         "arena": [
           "google-gemini-3-8-flash-medium-202610",
           "Gemini 3.8 Flash (Medium)"
         ],
         "vals": [
+          "Gemini 3.8 Flash (Medium)"
+        ],
+        "epoch": [
           "Gemini 3.8 Flash (Medium)"
         ]
       }
@@ -2171,15 +2069,14 @@
           "Gemini 3.8 Flash (Low)",
           "Gemini 3.8 Flash (Low) (standard)"
         ],
-        "livebench": [
-          "google-gemini-3-8-flash-low",
-          "gemini-3.8-flash-(low)"
-        ],
         "arena": [
           "google-gemini-3-8-flash-low-202610",
           "Gemini 3.8 Flash (Low)"
         ],
         "vals": [
+          "Gemini 3.8 Flash (Low)"
+        ],
+        "epoch": [
           "Gemini 3.8 Flash (Low)"
         ]
       }
@@ -2199,15 +2096,14 @@
           "Gemini 3.7 Flash (High)",
           "Gemini 3.7 Flash (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-3-7-flash-high",
-          "gemini-3.7-flash-(high)"
-        ],
         "arena": [
           "google-gemini-3-7-flash-high-202610",
           "Gemini 3.7 Flash (High)"
         ],
         "vals": [
+          "Gemini 3.7 Flash (High)"
+        ],
+        "epoch": [
           "Gemini 3.7 Flash (High)"
         ]
       }
@@ -2227,15 +2123,14 @@
           "Gemini 3.6 Flash (High)",
           "Gemini 3.6 Flash (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-3-6-flash-high",
-          "gemini-3.6-flash-(high)"
-        ],
         "arena": [
           "google-gemini-3-6-flash-high-202610",
           "Gemini 3.6 Flash (High)"
         ],
         "vals": [
+          "Gemini 3.6 Flash (High)"
+        ],
+        "epoch": [
           "Gemini 3.6 Flash (High)"
         ]
       }
@@ -2255,16 +2150,14 @@
           "Gemini 3.5 Flash (High)",
           "Gemini 3.5 Flash (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-3-5-flash-high",
-          "gemini-3.5-flash-(high)",
-          "gemini-3.5-flash-high"
-        ],
         "arena": [
           "google-gemini-3-5-flash-high-202610",
           "Gemini 3.5 Flash (High)"
         ],
         "vals": [
+          "Gemini 3.5 Flash (High)"
+        ],
+        "epoch": [
           "Gemini 3.5 Flash (High)"
         ]
       }
@@ -2284,15 +2177,15 @@
           "Gemini 3.5 Flash-Lite",
           "Gemini 3.5 Flash-Lite (standard)"
         ],
-        "livebench": [
-          "google-gemini-3-5-flash-lite",
-          "gemini-3.5-flash-lite"
-        ],
         "arena": [
           "google-gemini-3-5-flash-lite-202610",
           "Gemini 3.5 Flash-Lite"
         ],
         "vals": [
+          "Gemini 3.5 Flash-Lite"
+        ],
+        "epoch": [
+          "Gemini 3.5 Flash-Lite (High)",
           "Gemini 3.5 Flash-Lite"
         ]
       }
@@ -2312,16 +2205,14 @@
           "Gemini 3.1 Pro (High)",
           "Gemini 3.1 Pro (High) (reasoning)"
         ],
-        "livebench": [
-          "google-gemini-3-1-pro-high",
-          "gemini-3.1-pro-(high)",
-          "gemini-3.1-pro-preview-high"
-        ],
         "arena": [
           "google-gemini-3-1-pro-high-202610",
           "Gemini 3.1 Pro (High)"
         ],
         "vals": [
+          "Gemini 3.1 Pro (High)"
+        ],
+        "epoch": [
           "Gemini 3.1 Pro (High)"
         ]
       }
@@ -2342,16 +2233,15 @@
           "Gemma 4 31B (standard)",
           "Gemma 4 31B Reasoning"
         ],
-        "livebench": [
-          "google-gemma-4-31b",
-          "gemma-4-31b"
-        ],
         "arena": [
           "google-gemma-4-31b-202610",
           "Gemma 4 31B"
         ],
         "vals": [
           "Gemma 4 31B"
+        ],
+        "epoch": [
+          "Gemma 4 31B IT"
         ]
       }
     },
@@ -2370,15 +2260,14 @@
           "Gemma 4 26B A4B",
           "Gemma 4 26B A4B (standard)"
         ],
-        "livebench": [
-          "google-gemma-4-26b-a4b",
-          "gemma-4-26b-a4b"
-        ],
         "arena": [
           "google-gemma-4-26b-a4b-202610",
           "Gemma 4 26B A4B"
         ],
         "vals": [
+          "Gemma 4 26B A4B"
+        ],
+        "epoch": [
           "Gemma 4 26B A4B"
         ]
       }
@@ -2398,17 +2287,14 @@
           "Gemma 4 12B (Non-Reasoning)",
           "Gemma 4 12B (Non-Reasoning) (standard)"
         ],
-        "livebench": [
-          "google-gemma-4-12b",
-          "gemma-4-12b-(non-reasoning)"
-        ],
         "arena": [
           "google-gemma-4-12b-202610",
           "Gemma 4 12B (Non-Reasoning)"
         ],
         "vals": [
           "Gemma 4 12B (Non-Reasoning)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2426,10 +2312,6 @@
           "Muse Wonder Full (Max)",
           "Muse Wonder Full (Max) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-wonder-full-max",
-          "muse-wonder-full-(max)"
-        ],
         "arena": [
           "meta-muse-wonder-full-max-202610",
           "Muse Wonder Full (Max)"
@@ -2437,7 +2319,8 @@
         "vals": [
           "Muse Wonder Full (Max)",
           "Wonder Full"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2455,11 +2338,6 @@
           "Muse Wonder 1.0 (Max)",
           "Muse Wonder 1.0 (Max) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-wonder-max",
-          "muse-wonder-1.0-(max)",
-          "muse-wonder-1.0"
-        ],
         "arena": [
           "meta-muse-wonder-max-202610",
           "Muse Wonder 1.0 (Max)"
@@ -2467,6 +2345,9 @@
         "vals": [
           "Muse Wonder 1.0 (Max)",
           "Wonder"
+        ],
+        "epoch": [
+          "Muse Wonder (Max)"
         ]
       }
     },
@@ -2485,17 +2366,14 @@
           "Muse Spark 1.3 (High)",
           "Muse Spark 1.3 (High) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-spark-1-3",
-          "muse-spark-1.3-(high)"
-        ],
         "arena": [
           "meta-muse-spark-1-3-202610",
           "Muse Spark 1.3 (High)"
         ],
         "vals": [
           "Muse Spark 1.3 (High)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2513,16 +2391,15 @@
           "Muse Spark 1.2 (High)",
           "Muse Spark 1.2 (High) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-spark-1-2",
-          "muse-spark-1.2-(high)"
-        ],
         "arena": [
           "meta-muse-spark-1-2-202610",
           "Muse Spark 1.2 (High)"
         ],
         "vals": [
           "Muse Spark 1.2 (High)"
+        ],
+        "epoch": [
+          "Muse Spark 1.2"
         ]
       }
     },
@@ -2541,17 +2418,14 @@
           "Muse Spark 1.1 (xHigh)",
           "Muse Spark 1.1 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-spark-1-1-xhigh",
-          "muse-spark-1.1-(xhigh)"
-        ],
         "arena": [
           "meta-muse-spark-1-1-xhigh-202610",
           "Muse Spark 1.1 (xHigh)"
         ],
         "vals": [
           "Muse Spark 1.1 (xHigh)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2569,10 +2443,6 @@
           "Muse Spark Open (xHigh)",
           "Muse Spark Open (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "meta-muse-spark-open-xhigh",
-          "muse-spark-open-(xhigh)"
-        ],
         "arena": [
           "meta-muse-spark-open-xhigh-202610",
           "Muse Spark Open (xHigh)"
@@ -2580,6 +2450,9 @@
         "vals": [
           "Muse Spark Open (xHigh)",
           "Muse Spark Open"
+        ],
+        "epoch": [
+          "Muse Spark Open (xHigh)"
         ]
       }
     },
@@ -2598,17 +2471,14 @@
           "Muse Glimmer (High)",
           "Muse Glimmer (High) (hybrid)"
         ],
-        "livebench": [
-          "meta-muse-glimmer-high",
-          "muse-glimmer-(high)"
-        ],
         "arena": [
           "meta-muse-glimmer-high-202610",
           "Muse Glimmer (High)"
         ],
         "vals": [
           "Muse Glimmer (High)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2626,16 +2496,15 @@
           "Llama 4 Maverick 17B 128E Instruct",
           "Llama 4 Maverick 17B 128E Instruct (standard)"
         ],
-        "livebench": [
-          "meta-llama-4-maverick-17b-128e",
-          "llama-4-maverick-17b-128e-instruct"
-        ],
         "arena": [
           "meta-llama-4-maverick-17b-128e-202610",
           "Llama 4 Maverick 17B 128E Instruct"
         ],
         "vals": [
           "Llama 4 Maverick 17B 128E Instruct"
+        ],
+        "epoch": [
+          "Llama 4 Maverick"
         ]
       }
     },
@@ -2654,16 +2523,15 @@
           "Llama 4 Scout 17B 16E Instruct",
           "Llama 4 Scout 17B 16E Instruct (standard)"
         ],
-        "livebench": [
-          "meta-llama-4-scout-17b-16e",
-          "llama-4-scout-17b-16e-instruct"
-        ],
         "arena": [
           "meta-llama-4-scout-17b-16e-202610",
           "Llama 4 Scout 17B 16E Instruct"
         ],
         "vals": [
           "Llama 4 Scout 17B 16E Instruct"
+        ],
+        "epoch": [
+          "Llama 4 Scout"
         ]
       }
     },
@@ -2682,16 +2550,15 @@
           "Llama 3.3 70B Instruct",
           "Llama 3.3 70B Instruct (standard)"
         ],
-        "livebench": [
-          "meta-llama-3-3-70b-instruct",
-          "llama-3.3-70b-instruct"
-        ],
         "arena": [
           "meta-llama-3-3-70b-instruct-202610",
           "Llama 3.3 70B Instruct"
         ],
         "vals": [
           "Llama 3.3 70B Instruct"
+        ],
+        "epoch": [
+          "Llama 3.3 70B"
         ]
       }
     },
@@ -2710,16 +2577,15 @@
           "Llama 3.1 405B Instruct",
           "Llama 3.1 405B Instruct (standard)"
         ],
-        "livebench": [
-          "meta-llama-3-1-405b-instruct",
-          "llama-3.1-405b-instruct"
-        ],
         "arena": [
           "meta-llama-3-1-405b-instruct-202610",
           "Llama 3.1 405B Instruct"
         ],
         "vals": [
           "Llama 3.1 405B Instruct"
+        ],
+        "epoch": [
+          "Llama 3.1-405B"
         ]
       }
     },
@@ -2738,10 +2604,6 @@
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017 (Max) (reasoning)"
         ],
-        "livebench": [
-          "deepseek-v4-1-flash-1017",
-          "deepseek-v4.1-flash-1017-(max)"
-        ],
         "arena": [
           "deepseek-v4-1-flash-1017-202610",
           "DeepSeek V4.1 Flash 1017 (Max)"
@@ -2749,6 +2611,9 @@
         "vals": [
           "DeepSeek V4.1 Flash 1017 (Max)",
           "DeepSeek V4.1 Flash 1017"
+        ],
+        "epoch": [
+          "DeepSeek V4.1 Flash 1017 (Max)"
         ]
       }
     },
@@ -2767,11 +2632,6 @@
           "DeepSeek V4 Pro 0813 (Max)",
           "DeepSeek V4 Pro 0813 (Max) (reasoning)"
         ],
-        "livebench": [
-          "deepseek-v4-pro-0813",
-          "deepseek-v4-pro-0813-(max)",
-          "deepseek-v4-pro"
-        ],
         "arena": [
           "deepseek-v4-pro-0813-202610",
           "DeepSeek V4 Pro 0813 (Max)"
@@ -2779,6 +2639,9 @@
         "vals": [
           "DeepSeek V4 Pro 0813 (Max)",
           "DeepSeek V4 Pro 0813"
+        ],
+        "epoch": [
+          "DeepSeek V4 Pro 0813 (Max)"
         ]
       }
     },
@@ -2797,15 +2660,16 @@
           "DeepSeek V4 Pro 0423",
           "DeepSeek V4 Pro 0423 (reasoning)"
         ],
-        "livebench": [
-          "deepseek-v4-pro-0423"
-        ],
         "arena": [
           "deepseek-v4-pro-0423-202610",
           "DeepSeek V4 Pro 0423"
         ],
         "vals": [
           "DeepSeek V4 Pro 0423"
+        ],
+        "epoch": [
+          "DeepSeek-V4-Pro (Max)",
+          "DeepSeek-V4-Pro"
         ]
       }
     },
@@ -2824,16 +2688,14 @@
           "DeepSeek V4 Flash 0731 (High)",
           "DeepSeek V4 Flash 0731 (High) (reasoning)"
         ],
-        "livebench": [
-          "deepseek-v4-flash-0731",
-          "deepseek-v4-flash-0731-(high)",
-          "deepseek-v4-flash"
-        ],
         "arena": [
           "deepseek-v4-flash-0731-202610",
           "DeepSeek V4 Flash 0731 (High)"
         ],
         "vals": [
+          "DeepSeek V4 Flash 0731 (High)"
+        ],
+        "epoch": [
           "DeepSeek V4 Flash 0731 (High)"
         ]
       }
@@ -2853,15 +2715,15 @@
           "DeepSeek V4 Flash 0423",
           "DeepSeek V4 Flash 0423 (standard)"
         ],
-        "livebench": [
-          "deepseek-v4-flash-0423"
-        ],
         "arena": [
           "deepseek-v4-flash-0423-202610",
           "DeepSeek V4 Flash 0423"
         ],
         "vals": [
           "DeepSeek V4 Flash 0423"
+        ],
+        "epoch": [
+          "DeepSeek-V4-Flash"
         ]
       }
     },
@@ -2880,16 +2742,15 @@
           "DeepSeek V3.2",
           "DeepSeek V3.2 (standard)"
         ],
-        "livebench": [
-          "deepseek-v3-2",
-          "deepseek-v3.2"
-        ],
         "arena": [
           "deepseek-v3-2-202610",
           "DeepSeek V3.2"
         ],
         "vals": [
           "DeepSeek V3.2"
+        ],
+        "epoch": [
+          "DeepSeek-V3.2"
         ]
       }
     },
@@ -2908,16 +2769,16 @@
           "DeepSeek-R1 (0528)",
           "DeepSeek-R1 (0528) (reasoning)"
         ],
-        "livebench": [
-          "deepseek-r1-0528",
-          "deepseek-r1-(0528)"
-        ],
         "arena": [
           "deepseek-r1-0528-202610",
           "DeepSeek-R1 (0528)"
         ],
         "vals": [
           "DeepSeek-R1 (0528)"
+        ],
+        "epoch": [
+          "DeepSeek-R1 (May 2025)",
+          "DeepSeek-R1"
         ]
       }
     },
@@ -2936,10 +2797,6 @@
           "Qwen3.8 Max (0902)",
           "Qwen3.8 Max (0902) (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-8-max-0902",
-          "qwen3.8-max-(0902)"
-        ],
         "arena": [
           "qwen-3-8-max-0902-202610",
           "Qwen3.8 Max (0902)"
@@ -2947,6 +2804,10 @@
         "vals": [
           "Qwen3.8 Max (0902)",
           "Qwen 3.8 Max 0902"
+        ],
+        "epoch": [
+          "Qwen3.8 Max (0902)",
+          "Qwen 3.8 Max"
         ]
       }
     },
@@ -2965,17 +2826,14 @@
           "Qwen3.8-Flash-Next",
           "Qwen3.8-Flash-Next (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-8-flash-next",
-          "qwen3.8-flash-next"
-        ],
         "arena": [
           "qwen-3-8-flash-next-202610",
           "Qwen3.8-Flash-Next"
         ],
         "vals": [
           "Qwen3.8-Flash-Next"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -2993,17 +2851,15 @@
           "Qwen3.8 27B (xHigh)",
           "Qwen3.8 27B (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-8-27b-xhigh",
-          "qwen3.8-27b-(xhigh)",
-          "qwen3.8-27b"
-        ],
         "arena": [
           "qwen-3-8-27b-xhigh-202610",
           "Qwen3.8 27B (xHigh)"
         ],
         "vals": [
           "Qwen3.8 27B (xHigh)"
+        ],
+        "epoch": [
+          "Qwen 3.8 27B (xHigh)"
         ]
       }
     },
@@ -3022,16 +2878,15 @@
           "Qwen3.7 Max",
           "Qwen3.7 Max (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-7-max",
-          "qwen3.7-max"
-        ],
         "arena": [
           "qwen-3-7-max-202610",
           "Qwen3.7 Max"
         ],
         "vals": [
           "Qwen3.7 Max"
+        ],
+        "epoch": [
+          "Qwen3.7-Max"
         ]
       }
     },
@@ -3050,16 +2905,15 @@
           "Qwen3.6 Plus",
           "Qwen3.6 Plus (hybrid)"
         ],
-        "livebench": [
-          "qwen-3-6-plus",
-          "qwen3.6-plus"
-        ],
         "arena": [
           "qwen-3-6-plus-202610",
           "Qwen3.6 Plus"
         ],
         "vals": [
           "Qwen3.6 Plus"
+        ],
+        "epoch": [
+          "Qwen 3.6 Plus"
         ]
       }
     },
@@ -3078,16 +2932,15 @@
           "Qwen3.5 397B A17B (Reasoning)",
           "Qwen3.5 397B A17B (Reasoning) (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-5-397b-a17b",
-          "qwen3.5-397b-a17b-(reasoning)"
-        ],
         "arena": [
           "qwen-3-5-397b-a17b-202610",
           "Qwen3.5 397B A17B (Reasoning)"
         ],
         "vals": [
           "Qwen3.5 397B A17B (Reasoning)"
+        ],
+        "epoch": [
+          "Qwen3.5 397B-A17B"
         ]
       }
     },
@@ -3106,17 +2959,14 @@
           "Qwen3.5 122B A10B (Reasoning)",
           "Qwen3.5 122B A10B (Reasoning) (reasoning)"
         ],
-        "livebench": [
-          "qwen-3-5-122b-a10b",
-          "qwen3.5-122b-a10b-(reasoning)"
-        ],
         "arena": [
           "qwen-3-5-122b-a10b-202610",
           "Qwen3.5 122B A10B (Reasoning)"
         ],
         "vals": [
           "Qwen3.5 122B A10B (Reasoning)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3134,17 +2984,14 @@
           "Qwen3-Coder 480B A35B Instruct",
           "Qwen3-Coder 480B A35B Instruct (standard)"
         ],
-        "livebench": [
-          "qwen-3-coder-480b-a35b",
-          "qwen3-coder-480b-a35b-instruct"
-        ],
         "arena": [
           "qwen-3-coder-480b-a35b-202610",
           "Qwen3-Coder 480B A35B Instruct"
         ],
         "vals": [
           "Qwen3-Coder 480B A35B Instruct"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3162,16 +3009,15 @@
           "Qwen3 235B A22B Instruct 2507",
           "Qwen3 235B A22B Instruct 2507 (standard)"
         ],
-        "livebench": [
-          "qwen-3-235b-a22b-2507",
-          "qwen3-235b-a22b-instruct-2507"
-        ],
         "arena": [
           "qwen-3-235b-a22b-2507-202610",
           "Qwen3 235B A22B Instruct 2507"
         ],
         "vals": [
           "Qwen3 235B A22B Instruct 2507"
+        ],
+        "epoch": [
+          "Qwen3-235B-A22B-Instruct (Jul 2025)"
         ]
       }
     },
@@ -3191,16 +3037,15 @@
           "Kimi K3.1 Pro (Max) (reasoning)",
           "Kimi K3.1 Pro"
         ],
-        "livebench": [
-          "moonshot-kimi-k3-1-pro",
-          "kimi-k3.1-pro-(max)"
-        ],
         "arena": [
           "moonshot-kimi-k3-1-pro-202610",
           "Kimi K3.1 Pro (Max)"
         ],
         "vals": [
           "Kimi K3.1 Pro (Max)",
+          "Kimi K3.1 Pro"
+        ],
+        "epoch": [
           "Kimi K3.1 Pro"
         ]
       }
@@ -3220,10 +3065,6 @@
           "Kimi K3 (Max)",
           "Kimi K3 (Max) (reasoning)"
         ],
-        "livebench": [
-          "moonshot-kimi-k3-base",
-          "kimi-k3-(max)"
-        ],
         "arena": [
           "moonshot-kimi-k3-base-202610",
           "Kimi K3 (Max)"
@@ -3231,6 +3072,9 @@
         "vals": [
           "Kimi K3 (Max)",
           "Kimi K3"
+        ],
+        "epoch": [
+          "Kimi K3 (Max)"
         ]
       }
     },
@@ -3249,16 +3093,15 @@
           "Kimi K2.6 Thinking",
           "Kimi K2.6 Thinking (reasoning)"
         ],
-        "livebench": [
-          "moonshot-kimi-k2-6-thinking",
-          "kimi-k2.6-thinking"
-        ],
         "arena": [
           "moonshot-kimi-k2-6-thinking-202610",
           "Kimi K2.6 Thinking"
         ],
         "vals": [
           "Kimi K2.6 Thinking"
+        ],
+        "epoch": [
+          "Kimi K2.6"
         ]
       }
     },
@@ -3277,10 +3120,6 @@
           "Grok 4.7 (xHigh)",
           "Grok 4.7 (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "xai-grok-4-7-xhigh",
-          "grok-4.7-(xhigh)"
-        ],
         "arena": [
           "xai-grok-4-7-xhigh-202610",
           "Grok 4.7 (xHigh)"
@@ -3288,6 +3127,9 @@
         "vals": [
           "Grok 4.7 (xHigh)",
           "Grok 4.7"
+        ],
+        "epoch": [
+          "Grok 4.7 (xHigh)"
         ]
       }
     },
@@ -3306,15 +3148,14 @@
           "Grok 4.7 (High)",
           "Grok 4.7 (High) (reasoning)"
         ],
-        "livebench": [
-          "xai-grok-4-7-high",
-          "grok-4.7-(high)"
-        ],
         "arena": [
           "xai-grok-4-7-high-202610",
           "Grok 4.7 (High)"
         ],
         "vals": [
+          "Grok 4.7 (High)"
+        ],
+        "epoch": [
           "Grok 4.7 (High)"
         ]
       }
@@ -3334,15 +3175,14 @@
           "Grok 4.7 (Low)",
           "Grok 4.7 (Low) (hybrid)"
         ],
-        "livebench": [
-          "xai-grok-4-7-low",
-          "grok-4.7-(low)"
-        ],
         "arena": [
           "xai-grok-4-7-low-202610",
           "Grok 4.7 (Low)"
         ],
         "vals": [
+          "Grok 4.7 (Low)"
+        ],
+        "epoch": [
           "Grok 4.7 (Low)"
         ]
       }
@@ -3362,16 +3202,14 @@
           "Grok 4.6 (High)",
           "Grok 4.6 (High) (reasoning)"
         ],
-        "livebench": [
-          "xai-grok-4-6-high",
-          "grok-4.6-(high)",
-          "grok-4.6"
-        ],
         "arena": [
           "xai-grok-4-6-high-202610",
           "Grok 4.6 (High)"
         ],
         "vals": [
+          "Grok 4.6 (High)"
+        ],
+        "epoch": [
           "Grok 4.6 (High)"
         ]
       }
@@ -3391,15 +3229,14 @@
           "Grok 4.5 (High)",
           "Grok 4.5 (High) (reasoning)"
         ],
-        "livebench": [
-          "xai-grok-4-5-high",
-          "grok-4.5-(high)"
-        ],
         "arena": [
           "xai-grok-4-5-high-202610",
           "Grok 4.5 (High)"
         ],
         "vals": [
+          "Grok 4.5 (High)"
+        ],
+        "epoch": [
           "Grok 4.5 (High)"
         ]
       }
@@ -3419,10 +3256,6 @@
           "GLM-5.3 (Max)",
           "GLM-5.3 (Max) (reasoning)"
         ],
-        "livebench": [
-          "zai-glm-5-3-max",
-          "glm-5.3-(max)"
-        ],
         "arena": [
           "zai-glm-5-3-max-202610",
           "GLM-5.3 (Max)"
@@ -3430,6 +3263,9 @@
         "vals": [
           "GLM-5.3 (Max)",
           "GLM 5.3"
+        ],
+        "epoch": [
+          "GLM-5.3"
         ]
       }
     },
@@ -3448,17 +3284,14 @@
           "GLM-5.3 (Low)",
           "GLM-5.3 (Low) (hybrid)"
         ],
-        "livebench": [
-          "zai-glm-5-3-low",
-          "glm-5.3-(low)"
-        ],
         "arena": [
           "zai-glm-5-3-low-202610",
           "GLM-5.3 (Low)"
         ],
         "vals": [
           "GLM-5.3 (Low)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3477,10 +3310,6 @@
           "GLM-5.3 Flash (Max) (reasoning)",
           "GLM-5.3-Flash"
         ],
-        "livebench": [
-          "zai-glm-5-3-flash",
-          "glm-5.3-flash-(max)"
-        ],
         "arena": [
           "zai-glm-5-3-flash-202610",
           "GLM-5.3 Flash (Max)"
@@ -3488,6 +3317,9 @@
         "vals": [
           "GLM-5.3 Flash (Max)",
           "GLM 5.3 Flash"
+        ],
+        "epoch": [
+          "GLM-5.3-Flash (Max)"
         ]
       }
     },
@@ -3506,10 +3338,6 @@
           "MiMo-V2.6-Pro",
           "MiMo-V2.6-Pro (reasoning)"
         ],
-        "livebench": [
-          "xiaomi-mimo-v2-6-pro",
-          "mimo-v2.6-pro"
-        ],
         "arena": [
           "xiaomi-mimo-v2-6-pro-202610",
           "MiMo-V2.6-Pro"
@@ -3517,7 +3345,8 @@
         "vals": [
           "MiMo-V2.6-Pro",
           "MiMo V2.6 Pro"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3535,10 +3364,6 @@
           "MiMo-V2.6-Flash",
           "MiMo-V2.6-Flash (hybrid)"
         ],
-        "livebench": [
-          "xiaomi-mimo-v2-6-flash",
-          "mimo-v2.6-flash"
-        ],
         "arena": [
           "xiaomi-mimo-v2-6-flash-202610",
           "MiMo-V2.6-Flash"
@@ -3546,7 +3371,8 @@
         "vals": [
           "MiMo-V2.6-Flash",
           "MiMo V2.6 Flash"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3564,17 +3390,14 @@
           "MiniMax-M3.1-Flash",
           "MiniMax-M3.1-Flash (reasoning)"
         ],
-        "livebench": [
-          "minimax-m3-1-flash",
-          "minimax-m3.1-flash"
-        ],
         "arena": [
           "minimax-m3-1-flash-202610",
           "MiniMax-M3.1-Flash"
         ],
         "vals": [
           "MiniMax-M3.1-Flash"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3592,14 +3415,14 @@
           "MiniMax-M3",
           "MiniMax-M3 (standard)"
         ],
-        "livebench": [
-          "minimax-m3"
-        ],
         "arena": [
           "minimax-m3-202610",
           "MiniMax-M3"
         ],
         "vals": [
+          "MiniMax-M3"
+        ],
+        "epoch": [
           "MiniMax-M3"
         ]
       }
@@ -3620,15 +3443,16 @@
           "Mistral Large 4 (reasoning)",
           "Mistral Large 4 (high)"
         ],
-        "livebench": [
-          "mistral-large-4"
-        ],
         "arena": [
           "mistral-large-4-202610",
           "Mistral Large 4"
         ],
         "vals": [
           "Mistral Large 4"
+        ],
+        "epoch": [
+          "Mistral Large 4",
+          "Mistral Large 4 Preview"
         ]
       }
     },
@@ -3647,17 +3471,14 @@
           "Step 5 Preview",
           "Step 5 Preview (reasoning)"
         ],
-        "livebench": [
-          "stepfun-step-5-preview",
-          "step-5-preview"
-        ],
         "arena": [
           "stepfun-step-5-preview-202610",
           "Step 5 Preview"
         ],
         "vals": [
           "Step 5 Preview"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3675,17 +3496,14 @@
           "Hy4 Preview",
           "Hy4 Preview (reasoning)"
         ],
-        "livebench": [
-          "tencent-hy4-preview",
-          "hy4-preview"
-        ],
         "arena": [
           "tencent-hy4-preview-202610",
           "Hy4 Preview"
         ],
         "vals": [
           "Hy4 Preview"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3703,17 +3521,14 @@
           "Ling 3.1 Flash 1019",
           "Ling 3.1 Flash 1019 (reasoning)"
         ],
-        "livebench": [
-          "inclusionai-ling-3-1-flash-1019",
-          "ling-3.1-flash-1019"
-        ],
         "arena": [
           "inclusionai-ling-3-1-flash-1019-202610",
           "Ling 3.1 Flash 1019"
         ],
         "vals": [
           "Ling 3.1 Flash 1019"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3731,17 +3546,14 @@
           "Smaug-Nemotron-3.5-NVFP4",
           "Smaug-Nemotron-3.5-NVFP4 (reasoning)"
         ],
-        "livebench": [
-          "nvidia-smaug-nemotron-3-5-nvfp4",
-          "smaug-nemotron-3.5-nvfp4"
-        ],
         "arena": [
           "nvidia-smaug-nemotron-3-5-nvfp4-202610",
           "Smaug-Nemotron-3.5-NVFP4"
         ],
         "vals": [
           "Smaug-Nemotron-3.5-NVFP4"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3759,18 +3571,14 @@
           "Nemotron 3.5 Super VL",
           "Nemotron 3.5 Super VL (standard)"
         ],
-        "livebench": [
-          "nvidia-nemotron-3-5-super-vl",
-          "nemotron-3.5-super-vl",
-          "nemotron-super-vl-3.5"
-        ],
         "arena": [
           "nvidia-nemotron-3-5-super-vl-202610",
           "Nemotron 3.5 Super VL"
         ],
         "vals": [
           "Nemotron 3.5 Super VL"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3789,15 +3597,14 @@
           "Nemotron 3 Ultra (reasoning)",
           "Nemotron 3 Ultra 550B A55B Reasoning"
         ],
-        "livebench": [
-          "nvidia-nemotron-3-ultra",
-          "nemotron-3-ultra"
-        ],
         "arena": [
           "nvidia-nemotron-3-ultra-202610",
           "Nemotron 3 Ultra"
         ],
         "vals": [
+          "Nemotron 3 Ultra"
+        ],
+        "epoch": [
           "Nemotron 3 Ultra"
         ]
       }
@@ -3817,10 +3624,6 @@
           "Mercury 3 (High)",
           "Mercury 3 (High) (reasoning)"
         ],
-        "livebench": [
-          "inception-mercury-3-high",
-          "mercury-3-(high)"
-        ],
         "arena": [
           "inception-mercury-3-high-202610",
           "Mercury 3 (High)"
@@ -3828,7 +3631,8 @@
         "vals": [
           "Mercury 3 (High)",
           "Mercury 3"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3846,15 +3650,15 @@
           "Beam 1.0",
           "Beam 1.0 (standard)"
         ],
-        "livebench": [
-          "reflection-beam-1-0",
-          "beam-1.0"
-        ],
         "arena": [
           "reflection-beam-1-0-202610",
           "Beam 1.0"
         ],
         "vals": [
+          "Beam 1.0"
+        ],
+        "epoch": [
+          "Beam 1.0 (xHigh)",
           "Beam 1.0"
         ]
       }
@@ -3874,17 +3678,14 @@
           "K2 Horizon 375B A23B",
           "K2 Horizon 375B A23B (standard)"
         ],
-        "livebench": [
-          "ifm-k2-horizon-375b-a23b",
-          "k2-horizon-375b-a23b"
-        ],
         "arena": [
           "ifm-k2-horizon-375b-a23b-202610",
           "K2 Horizon 375B A23B"
         ],
         "vals": [
           "K2 Horizon 375B A23B"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3902,10 +3703,6 @@
           "Inkling (xHigh)",
           "Inkling (xHigh) (reasoning)"
         ],
-        "livebench": [
-          "thinking-machines-inkling-xhigh",
-          "inkling-(xhigh)"
-        ],
         "arena": [
           "thinking-machines-inkling-xhigh-202610",
           "Inkling (xHigh)"
@@ -3913,6 +3710,9 @@
         "vals": [
           "Inkling (xHigh)",
           "Inkling"
+        ],
+        "epoch": [
+          "Inkling (xHigh)"
         ]
       }
     },
@@ -3931,16 +3731,16 @@
           "Inkling Small",
           "Inkling Small (standard)"
         ],
-        "livebench": [
-          "thinking-machines-inkling-small",
-          "inkling-small"
-        ],
         "arena": [
           "thinking-machines-inkling-small-202610",
           "Inkling Small"
         ],
         "vals": [
           "Inkling Small"
+        ],
+        "epoch": [
+          "Inkling-Small (xHigh)",
+          "Inkling-Small"
         ]
       }
     },
@@ -3959,17 +3759,14 @@
           "Command A+",
           "Command A+ (standard)"
         ],
-        "livebench": [
-          "cohere-command-a-plus",
-          "command-a+"
-        ],
         "arena": [
           "cohere-command-a-plus-202610",
           "Command A+"
         ],
         "vals": [
           "Command A+"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -3986,9 +3783,11 @@
         "artificial_analysis": [
           "Gemini 4 Carbon (medium)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Carbon (Medium)"
+        ]
       }
     },
     {
@@ -4005,9 +3804,11 @@
         "artificial_analysis": [
           "Gemini 4 Carbon (low)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Carbon (Low)"
+        ]
       }
     },
     {
@@ -4024,14 +3825,14 @@
         "artificial_analysis": [
           "Gemini 4 Hydrogen (xhigh)"
         ],
-        "livebench": [
-          "gemini-4-hydrogen"
-        ],
         "arena": [
           "Gemini 4 Hydrogen (xHigh)"
         ],
         "vals": [
           "Gemini 4 Hydrogen"
+        ],
+        "epoch": [
+          "Gemini 4 Hydrogen (xHigh)"
         ]
       }
     },
@@ -4049,11 +3850,13 @@
         "artificial_analysis": [
           "Gemini 4 Hydrogen (high)"
         ],
-        "livebench": [],
         "arena": [
           "Gemini 4 Hydrogen (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Hydrogen (High)"
+        ]
       }
     },
     {
@@ -4070,9 +3873,11 @@
         "artificial_analysis": [
           "Gemini 4 Hydrogen (medium)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Hydrogen (Medium)"
+        ]
       }
     },
     {
@@ -4089,9 +3894,9 @@
         "artificial_analysis": [
           "Muse Wonder (high)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4108,9 +3913,9 @@
         "artificial_analysis": [
           "Muse Ember (xhigh)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4127,9 +3932,11 @@
         "artificial_analysis": [
           "DeepSeek V4.1 Flash 1017 (high)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "DeepSeek V4.1 Flash 1017 (High)"
+        ]
       }
     },
     {
@@ -4146,9 +3953,11 @@
         "artificial_analysis": [
           "Gemini 4 Hydrogen (low)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Hydrogen (Low)"
+        ]
       }
     },
     {
@@ -4165,9 +3974,9 @@
         "artificial_analysis": [
           "Agnes 2.5 Pro Theta"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4184,9 +3993,9 @@
         "artificial_analysis": [
           "Mistral Large 4 (medium)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4203,9 +4012,9 @@
         "artificial_analysis": [
           "Nanbeige4.3-33B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4222,9 +4031,9 @@
         "artificial_analysis": [
           "JT-4.1 Flash 236B A21B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4241,9 +4050,11 @@
         "artificial_analysis": [
           "DeepSeek V4.1 Flash 1017 (non-reasoning)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "DeepSeek V4.1 Flash 1017 (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -4260,9 +4071,11 @@
         "artificial_analysis": [
           "Qwen3.8 27B (medium)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Qwen 3.8 27B (Medium)"
+        ]
       }
     },
     {
@@ -4279,9 +4092,11 @@
         "artificial_analysis": [
           "Qwen3.8 27B (low)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Qwen 3.8 27B (Low)"
+        ]
       }
     },
     {
@@ -4298,11 +4113,11 @@
         "artificial_analysis": [
           "Solar Pro 4"
         ],
-        "livebench": [],
         "arena": [
           "Solar Pro 4"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4319,9 +4134,9 @@
         "artificial_analysis": [
           "Apodex 1.1"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4338,9 +4153,11 @@
         "artificial_analysis": [
           "DeepSeek V4 Pro 0813 (non-reasoning)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "DeepSeek V4 Pro 0813 (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -4357,9 +4174,11 @@
         "artificial_analysis": [
           "Qwen3.8 27B (non-reasoning)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Qwen 3.8 27B (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -4376,9 +4195,11 @@
         "artificial_analysis": [
           "GPT-6 Luna (non-reasoning)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-6 Luna (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -4395,9 +4216,9 @@
         "artificial_analysis": [
           "K-EXAONE 2.0"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4414,9 +4235,9 @@
         "artificial_analysis": [
           "Nemotron 3.5 Lightning"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4433,11 +4254,11 @@
         "artificial_analysis": [
           "Granite 4.2 8B"
         ],
-        "livebench": [],
         "arena": [
           "Granite 4.2 8B"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4454,11 +4275,11 @@
         "artificial_analysis": [
           "Granite 4.2 3B"
         ],
-        "livebench": [],
         "arena": [
           "Granite 4.2 3B"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4475,11 +4296,13 @@
         "artificial_analysis": [
           "Mistral Medium 3.5"
         ],
-        "livebench": [],
         "arena": [
           "Mistral Medium 3.5"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Mistral Medium 3.5"
+        ]
       }
     },
     {
@@ -4497,9 +4320,9 @@
           "Mistral Small 4",
           "Mistral Small 4 Reasoning"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4516,9 +4339,11 @@
         "artificial_analysis": [
           "gpt-oss-120b (high)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "gpt-oss-120b (High)"
+        ]
       }
     },
     {
@@ -4535,9 +4360,9 @@
         "artificial_analysis": [
           "North Mini Code"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4554,9 +4379,9 @@
         "artificial_analysis": [
           "Nemotron 3 Nano 4B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4571,11 +4396,9 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "glm-5.2"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4590,11 +4413,9 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "gpt-5.2-codex"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4609,13 +4430,13 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "gpt-5.5"
-        ],
         "arena": [
           "GPT-5.5"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.5 (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -4630,13 +4451,13 @@
       "thinking_effort": "high",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "gpt-5.5-high"
-        ],
         "arena": [
           "GPT-5.5 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.5 (High)"
+        ]
       }
     },
     {
@@ -4651,13 +4472,13 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "grok-4.3"
-        ],
         "arena": [
           "Grok 4.3"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Grok 4.3 Beta"
+        ]
       }
     },
     {
@@ -4672,11 +4493,9 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "grok-build-0.1"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4691,11 +4510,11 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "kimi-k2.7-code"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Kimi K2.7 Code"
+        ]
       }
     },
     {
@@ -4710,11 +4529,11 @@
       "thinking_effort": "standard",
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "qwen3.6-27b"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Qwen3.6 27B"
+        ]
       }
     },
     {
@@ -4731,11 +4550,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Fable 5 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Claude Fable 5 (High)"
+        ]
       }
     },
     {
@@ -4752,11 +4573,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 4.7 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Claude Opus 4.7 (High)"
+        ]
       }
     },
     {
@@ -4773,11 +4596,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Muse Spark 1.3 (Max)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Muse Spark 1.3 (Max)"
+        ]
       }
     },
     {
@@ -4794,11 +4619,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 4.6"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4815,11 +4640,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 4.7"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4836,11 +4661,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Muse Spark 1.2 (xHigh)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4857,11 +4682,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Muse Spark 1.1"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Muse Spark 1.1"
+        ]
       }
     },
     {
@@ -4878,11 +4705,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 5 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Claude Opus 5 (High)"
+        ]
       }
     },
     {
@@ -4899,11 +4728,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Muse Spark"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Muse Spark"
+        ]
       }
     },
     {
@@ -4920,11 +4751,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Gemini 3.1 Pro Preview"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4941,11 +4772,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 4.8 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Claude Opus 4.8 (High)"
+        ]
       }
     },
     {
@@ -4962,11 +4795,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Gemini 3.5 Flash (Medium)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -4983,11 +4816,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.2 Chat (20260210)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5004,11 +4837,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.4 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.4 (High)"
+        ]
       }
     },
     {
@@ -5025,18 +4860,20 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GLM-5.2 (Max)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GLM-5.2 (Max)"
+        ]
       }
     },
     {
       "canonical_id": "xai-grok-4-20-beta-1",
       "display_name": "Grok 4.20 Beta 1",
       "provider": "xAI",
-      "release_date": "2026-03-09",
+      "release_date": "2026-02-17",
       "license": "Proprietary",
       "is_open_weights": false,
       "context_window": 128000,
@@ -5046,11 +4883,11 @@
       "metadata_verified": false,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Grok 4.20 Beta 1"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5067,11 +4904,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "DeepSeek-V4.1-Flash-20260910 (Max)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "DeepSeek V4.1 Flash (Max)"
+        ]
       }
     },
     {
@@ -5088,11 +4927,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Opus 4.8"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5109,11 +4948,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.5 Instant"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5130,11 +4969,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Sonnet 4.6"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5151,11 +4990,11 @@
       "metadata_verified": false,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Grok 4.20 Beta (Reasoning, 0309)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5172,11 +5011,11 @@
       "metadata_verified": false,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Grok 4.20 Multi-Agent Beta (0309)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5193,11 +5032,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "DeepSeek-V4-Pro (High, 20260813)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "DeepSeek-V4-Pro (High)"
+        ]
       }
     },
     {
@@ -5214,11 +5055,9 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "mistral-large-4-0"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5235,11 +5074,9 @@
       "metadata_verified": false,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [
-          "nemotron-super-vl-3.5-nvfp4"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5258,12 +5095,12 @@
         "artificial_analysis": [
           "Qwen4 Max"
         ],
-        "livebench": [
-          "qwen4-max"
-        ],
         "arena": [],
         "vals": [
           "Qwen 4 Max"
+        ],
+        "epoch": [
+          "Qwen4-Max"
         ]
       }
     },
@@ -5283,9 +5120,9 @@
         "artificial_analysis": [
           "Gemma 4 E4B Reasoning"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5304,14 +5141,14 @@
         "artificial_analysis": [
           "GPT-6.2 Astra Max"
         ],
-        "livebench": [
-          "gpt-6.2-astra"
-        ],
         "arena": [
           "GPT-6.2 Astra (Max)"
         ],
         "vals": [
           "GPT-6.2 Astra"
+        ],
+        "epoch": [
+          "GPT-6.2 Astra (Max)"
         ]
       }
     },
@@ -5331,14 +5168,14 @@
         "artificial_analysis": [
           "GPT-6.2 Sol Max"
         ],
-        "livebench": [
-          "gpt-6.2-sol"
-        ],
         "arena": [
           "GPT-6.2 Sol (Max)"
         ],
         "vals": [
           "GPT-6.2 Sol"
+        ],
+        "epoch": [
+          "GPT-6.2 Sol (Max)"
         ]
       }
     },
@@ -5358,11 +5195,11 @@
         "artificial_analysis": [
           "Tencent Hy4 Flash"
         ],
-        "livebench": [],
         "arena": [],
         "vals": [
           "Hy4 Flash"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -5381,9 +5218,9 @@
         "artificial_analysis": [
           "A.X-K2"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5402,14 +5239,14 @@
         "artificial_analysis": [
           "Gemini 4 Neon Xhigh"
         ],
-        "livebench": [
-          "gemini-4-neon"
-        ],
         "arena": [
           "Gemini 4 Neon (xHigh)"
         ],
         "vals": [
           "Gemini 4 Neon"
+        ],
+        "epoch": [
+          "Gemini 4 Neon (xHigh)"
         ]
       }
     },
@@ -5429,9 +5266,9 @@
         "artificial_analysis": [
           "JoyAI-VL-Preview"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5450,9 +5287,9 @@
         "artificial_analysis": [
           "K2 Horizon 32B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5471,9 +5308,9 @@
         "artificial_analysis": [
           "K2 Horizon MoVA 36B A4B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5492,9 +5329,9 @@
         "artificial_analysis": [
           "K2 Horizon 7B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5513,9 +5350,9 @@
         "artificial_analysis": [
           "K2 Horizon 3.7B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5534,9 +5371,9 @@
         "artificial_analysis": [
           "LFM3-1.7B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5555,11 +5392,11 @@
         "artificial_analysis": [
           "Granite 4.2 30B"
         ],
-        "livebench": [],
         "arena": [
           "Granite 4.2 30B"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5578,9 +5415,9 @@
         "artificial_analysis": [
           "K2 Horizon 0.9B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5599,9 +5436,9 @@
         "artificial_analysis": [
           "LFM3-VL-2B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5618,11 +5455,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Gemini 4 Neon (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Gemini 4 Neon (High)"
+        ]
       }
     },
     {
@@ -5639,11 +5478,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.4"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5660,11 +5499,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Grok 4.5"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5681,11 +5520,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Claude Sonnet 5 (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Claude Sonnet 5 (High)"
+        ]
       }
     },
     {
@@ -5702,11 +5543,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.6 Luna (xHigh)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.6 Luna (xHigh)"
+        ]
       }
     },
     {
@@ -5723,11 +5566,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.4 mini (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.4 Mini (High)"
+        ]
       }
     },
     {
@@ -5744,11 +5589,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "Muse Glimmer"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5765,11 +5610,13 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [
           "GPT-5.4 nano (High)"
         ],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "GPT-5.4 Nano (High)"
+        ]
       }
     },
     {
@@ -5788,13 +5635,13 @@
         "artificial_analysis": [
           "Inkling 2 Mini"
         ],
-        "livebench": [
-          "inkling-2-mini"
-        ],
         "arena": [
           "Inkling 2 Mini"
         ],
         "vals": [
+          "Inkling 2 Mini"
+        ],
+        "epoch": [
           "Inkling 2 Mini"
         ]
       }
@@ -5815,9 +5662,9 @@
         "artificial_analysis": [
           "Ling-3.2-air"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5836,9 +5683,9 @@
         "artificial_analysis": [
           "ERNIE 5.5 Flash Preview"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5857,9 +5704,9 @@
         "artificial_analysis": [
           "Quasar 1.2 358B Max, Based on GLM-5.3"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5878,9 +5725,9 @@
         "artificial_analysis": [
           "Gemma 4 26B A4B Reasoning"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5899,9 +5746,9 @@
         "artificial_analysis": [
           "Mi:dm K 3.0 Pro"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -5920,12 +5767,6 @@
           "Amazon Ergo 1.0",
           "Ergo 1.0"
         ],
-        "livebench": [
-          "ergo-1.0",
-          "amazon-ergo",
-          "amazon-ergo-1.0",
-          "Ergo 1.0"
-        ],
         "arena": [
           "amazon-ergo",
           "Amazon Ergo",
@@ -5934,6 +5775,9 @@
         ],
         "vals": [
           "Ergo 1.0",
+          "Amazon Ergo"
+        ],
+        "epoch": [
           "Amazon Ergo"
         ]
       }
@@ -5953,17 +5797,14 @@
           "Step 5",
           "Step 5 (reasoning)"
         ],
-        "livebench": [
-          "stepfun-step-5",
-          "step-5"
-        ],
         "arena": [
           "step-5",
           "Step 5"
         ],
         "vals": [
           "Step 5"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -5982,9 +5823,9 @@
         "artificial_analysis": [
           "MiniCPM5-15B-A2.5B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6003,12 +5844,12 @@
         "artificial_analysis": [
           "GLM-5.4 Max"
         ],
-        "livebench": [
-          "glm-5.4"
-        ],
         "arena": [],
         "vals": [
           "GLM 5.4"
+        ],
+        "epoch": [
+          "GLM-5.4"
         ]
       }
     },
@@ -6028,11 +5869,11 @@
         "artificial_analysis": [
           "Qwen4 35B A3B Xhigh"
         ],
-        "livebench": [
-          "qwen4-35b-a3b"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Qwen4-35B-A3B"
+        ]
       }
     },
     {
@@ -6052,15 +5893,13 @@
           "MiniMax-M4",
           "MiniMax-M4 Max"
         ],
-        "livebench": [
-          "minimax-m4"
-        ],
         "arena": [
           "MiniMax-M4"
         ],
         "vals": [
           "MiniMax-M4"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -6079,11 +5918,11 @@
         "artificial_analysis": [
           "Muse Ember 1.1 Max"
         ],
-        "livebench": [
-          "muse-ember-1.1"
-        ],
         "arena": [],
         "vals": [
+          "Muse Ember 1.1"
+        ],
+        "epoch": [
           "Muse Ember 1.1"
         ]
       }
@@ -6104,9 +5943,9 @@
         "artificial_analysis": [
           "Ling 3.2 Flash"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6125,14 +5964,14 @@
         "artificial_analysis": [
           "GPT-6.3 Astra Max"
         ],
-        "livebench": [
-          "gpt-6.3-astra"
-        ],
         "arena": [
           "GPT-6.3 Astra (Max)"
         ],
         "vals": [
           "GPT-6.3 Astra"
+        ],
+        "epoch": [
+          "GPT-6.3 Astra (Max)"
         ]
       }
     },
@@ -6152,9 +5991,9 @@
         "artificial_analysis": [
           "Beam 2.0 (Pre-RL Checkpoint)"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6173,9 +6012,9 @@
         "artificial_analysis": [
           "Solar Mini 4.5"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6194,9 +6033,9 @@
         "artificial_analysis": [
           "Nanbeige4.3-3B"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6215,9 +6054,9 @@
         "artificial_analysis": [
           "Nex N3-Flash-Preview max"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6234,11 +6073,11 @@
       "metadata_verified": true,
       "aliases": {
         "artificial_analysis": [],
-        "livebench": [],
         "arena": [],
         "vals": [
           "Ergo 1.0 (12/11/26)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -6256,10 +6095,6 @@
           "DeepSeek V4.1 Flash 1214 Max",
           "DeepSeek V4.1 Flash 1214 (Max)"
         ],
-        "livebench": [
-          "deepseek-v4.1-flash-1214",
-          "deepseek-v4-1-flash-1214"
-        ],
         "arena": [
           "deepseek-v4-1-flash-1214",
           "DeepSeek V4.1 Flash 1214 (Max)"
@@ -6267,7 +6102,8 @@
         "vals": [
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214 (Max)"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -6286,9 +6122,9 @@
         "artificial_analysis": [
           "Gemma 4 12B Reasoning"
         ],
-        "livebench": [],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6307,11 +6143,11 @@
         "artificial_analysis": [
           "Mistral 5 Flash Max"
         ],
-        "livebench": [
-          "mistral-5-flash"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": [
+          "Mistral 5 Flash Preview"
+        ]
       }
     },
     {
@@ -6330,11 +6166,9 @@
         "artificial_analysis": [
           "Mistral 5 Nano Max"
         ],
-        "livebench": [
-          "mistral-5-nano"
-        ],
         "arena": [],
-        "vals": []
+        "vals": [],
+        "epoch": []
       }
     },
     {
@@ -6353,15 +6187,13 @@
         "artificial_analysis": [
           "Gemini Helium Xhigh"
         ],
-        "livebench": [
-          "gemini-helium"
-        ],
         "arena": [
           "Gemini Helium (xHigh)"
         ],
         "vals": [
           "Gemini Helium"
-        ]
+        ],
+        "epoch": []
       }
     },
     {
@@ -6380,7 +6212,742 @@
         "artificial_analysis": [
           "Muse Glimmer 1.5 Xhigh"
         ],
-        "livebench": [],
+        "arena": [],
+        "vals": [],
+        "epoch": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-fable-5-max",
+      "display_name": "Claude Fable 5 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-06-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Fable 5 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-sol-max",
+      "display_name": "GPT-5.6 Sol (Max)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Sol (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-sol-non-reasoning",
+      "display_name": "GPT-5.6 Sol (Non-Reasoning)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Sol (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-5-pro-xhigh",
+      "display_name": "GPT-5.5 Pro (xHigh)",
+      "provider": "OpenAI",
+      "release_date": "2026-04-23",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.5 Pro (xHigh)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-terra-max",
+      "display_name": "GPT-5.6 Terra (Max)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Terra (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-terra-non-reasoning",
+      "display_name": "GPT-5.6 Terra (Non-Reasoning)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Terra (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-4-pro",
+      "display_name": "GPT-5.4 Pro",
+      "provider": "OpenAI",
+      "release_date": "2026-03-05",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.4 Pro"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-opus-4-8-max",
+      "display_name": "Claude Opus 4.8 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-05-28",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Opus 4.8 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-opus-4-8-non-reasoning",
+      "display_name": "Claude Opus 4.8 (Non-Reasoning)",
+      "provider": "Anthropic",
+      "release_date": "2026-05-28",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Opus 4.8 (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-4-non-reasoning",
+      "display_name": "GPT-5.4 (Non-Reasoning)",
+      "provider": "OpenAI",
+      "release_date": "2026-03-05",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.4 (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "xai-grok-4-6-xhigh",
+      "display_name": "Grok 4.6 (xHigh)",
+      "provider": "xAI",
+      "release_date": "2026-08-12",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 500000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Grok 4.6 (xHigh)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-opus-4-7-max",
+      "display_name": "Claude Opus 4.7 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-04-16",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Opus 4.7 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-luna-max",
+      "display_name": "GPT-5.6 Luna (Max)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Luna (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-6-luna-non-reasoning",
+      "display_name": "GPT-5.6 Luna (Non-Reasoning)",
+      "provider": "OpenAI",
+      "release_date": "2026-07-09",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.6 Luna (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-sonnet-5-max",
+      "display_name": "Claude Sonnet 5 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-06-30",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Sonnet 5 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-opus-4-6-max",
+      "display_name": "Claude Opus 4.6 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-02-05",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Opus 4.6 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "openai-gpt-5-2-xhigh",
+      "display_name": "GPT-5.2 (xHigh)",
+      "provider": "OpenAI",
+      "release_date": "2025-12-11",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 400000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GPT-5.2 (xHigh)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "deepseek-v4-flash-0731-max",
+      "display_name": "DeepSeek V4 Flash 0731 (Max)",
+      "provider": "DeepSeek",
+      "release_date": "2026-07-31",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "DeepSeek V4 Flash 0731 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "deepseek-v4-flash-0731-non-reasoning",
+      "display_name": "DeepSeek V4 Flash 0731 (Non-Reasoning)",
+      "provider": "DeepSeek",
+      "release_date": "2026-07-31",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "DeepSeek V4 Flash 0731 (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-sonnet-4-6-max",
+      "display_name": "Claude Sonnet 4.6 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-02-17",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Claude Sonnet 4.6 (Max)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "xai-grok-4-20",
+      "display_name": "Grok 4.20",
+      "provider": "xAI",
+      "release_date": "2026-02-17",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Grok 4.20"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "zai-glm-5-1",
+      "display_name": "GLM-5.1",
+      "provider": "Z.AI",
+      "release_date": "2026-04-07",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GLM-5.1"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "thinking-machines-inkling-small-non-reasoning",
+      "display_name": "Inkling-Small (Non-Reasoning)",
+      "provider": "Thinking Machines",
+      "release_date": "2026-07-15",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Inkling-Small (Non-Reasoning)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen-3-6-max",
+      "display_name": "Qwen 3.6 Max",
+      "provider": "Alibaba",
+      "release_date": "2026-04-20",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen 3.6 Max (Preview)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "moonshot-kimi-k2-5",
+      "display_name": "Kimi K2.5",
+      "provider": "Moonshot AI",
+      "release_date": "2026-01-27",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Kimi K2.5"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen3-7-plus",
+      "display_name": "Qwen3.7-Plus",
+      "provider": "Alibaba",
+      "release_date": "2026-06-02",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen3.7-Plus"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen-3-5-plus-hosted-397b-a17b",
+      "display_name": "Qwen 3.5 Plus (hosted 397B-A17B)",
+      "provider": "Alibaba",
+      "release_date": "2026-02-16",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen 3.5 Plus (hosted 397B-A17B)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "zai-glm-5",
+      "display_name": "GLM-5",
+      "provider": "Z.AI",
+      "release_date": "2026-02-11",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "GLM-5"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "google-gemma-4-31b-it-qat",
+      "display_name": "Gemma 4 31B IT QAT",
+      "provider": "Google",
+      "release_date": "2026-06-05",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Gemma 4 31B IT QAT"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "google-gemini-3-1-flash-lite-high",
+      "display_name": "Gemini 3.1 Flash-Lite (High)",
+      "provider": "Google",
+      "release_date": "2026-03-03",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "high",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Gemini 3.1 Flash-Lite (High)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen-3-6-35b-a3b",
+      "display_name": "Qwen 3.6 35B-A3B",
+      "provider": "Alibaba",
+      "release_date": "2026-04-14",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen 3.6 35B-A3B"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen3-5-35b-a3b",
+      "display_name": "Qwen3.5-35B-A3B",
+      "provider": "Alibaba",
+      "release_date": "2026-02-24",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen3.5-35B-A3B"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen-3-5-flash-hosted-35b-a3b",
+      "display_name": "Qwen 3.5 Flash (hosted 35B-A3B)",
+      "provider": "Alibaba",
+      "release_date": "2026-02-25",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen 3.5 Flash (hosted 35B-A3B)"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen-3-6-flash",
+      "display_name": "Qwen 3.6 Flash",
+      "provider": "Alibaba",
+      "release_date": "2026-04-27",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen 3.6 Flash"
+        ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen3-5-9b",
+      "display_name": "Qwen3.5-9B",
+      "provider": "Alibaba",
+      "release_date": "2026-02-24",
+      "license": "Proprietary",
+      "is_open_weights": true,
+      "context_window": 128000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "Qwen3.5-9B"
+        ],
         "arena": [],
         "vals": []
       }

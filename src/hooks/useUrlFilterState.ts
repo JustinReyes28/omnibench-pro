@@ -25,7 +25,7 @@ export function useUrlFilterState() {
     if (wParam) {
       const parts = wParam.split(",").map(Number);
       if (parts.length === 4 && parts.every((n) => !Number.isNaN(n) && n >= 0)) {
-        weights = { aa: parts[0], lb: parts[1], ar: parts[2], va: parts[3] };
+        weights = { aa: parts[0], ep: parts[1], ar: parts[2], va: parts[3] };
       }
     }
     const compareParam = params.get("compare");
@@ -48,9 +48,9 @@ export function useUrlFilterState() {
       comparedModelIds: compareParam
         ? compareParam.split(",").filter(Boolean).slice(0, 4)
         : [
+            "openai-gpt-6-3-astra-max",
             "anthropic-claude-fable-5-2-max",
-            "google-gemini-4-carbon-high",
-            "openai-gpt-6-astra-max",
+            "google-gemini-4-neon-xhigh",
             "deepseek-v4-1-flash-1017",
           ],
     };
@@ -60,8 +60,8 @@ export function useUrlFilterState() {
     const params = new URLSearchParams();
     if (state.activePage === "timeline") params.set("page", "timeline");
     if (state.paretoScale === "linear") params.set("scale", "linear");
-    const { aa, lb, ar, va } = state.weights;
-    params.set("weights", `${aa},${lb},${ar},${va}`);
+    const { aa, ep, ar, va } = state.weights;
+    params.set("weights", `${aa},${ep},${ar},${va}`);
     if (state.searchQuery) params.set("q", state.searchQuery);
     if (state.openWeightsOnly) params.set("open", "1");
     if (state.paretoOnly) params.set("pareto", "1");

@@ -33,7 +33,7 @@ type SortColumn =
   | 'chat'
   | 'va'
   | 'aa'
-  | 'lb'
+  | 'ep'
   | 'ar'
   | 'price'
   | 'speed';
@@ -140,9 +140,9 @@ export const LeaderboardTable: React.FC<Props> = ({
           valA = a.benchmarks.artificial_analysis?.intelligence_index ?? -1;
           valB = b.benchmarks.artificial_analysis?.intelligence_index ?? -1;
           break;
-        case 'lb':
-          valA = a.benchmarks.livebench?.global_average ?? -1;
-          valB = b.benchmarks.livebench?.global_average ?? -1;
+        case 'ep':
+          valA = a.benchmarks.epoch?.eci ?? -1;
+          valB = b.benchmarks.epoch?.eci ?? -1;
           break;
         case 'ar':
           valA = a.benchmarks.arena?.text_elo ?? -1;
@@ -179,7 +179,7 @@ export const LeaderboardTable: React.FC<Props> = ({
 
   const handleTableViewSwitch = (nextMode: TableViewMode) => {
     setTableViewMode(nextMode);
-    if (nextMode === 'capabilities' && ['va', 'aa', 'lb', 'ar'].includes(sortCol)) {
+    if (nextMode === 'capabilities' && ['va', 'aa', 'ep', 'ar'].includes(sortCol)) {
       setSortCol('dynamicScore');
       setSortAsc(false);
     } else if (nextMode === 'sources' && ['coding', 'reasoning', 'agentic', 'enterprise', 'chat'].includes(sortCol)) {
@@ -208,13 +208,13 @@ export const LeaderboardTable: React.FC<Props> = ({
   };
 
   const w = filterState.weights;
-  const totalW = w.aa + w.lb + w.ar + w.va;
+  const totalW = w.aa + w.ep + w.ar + w.va;
   const shareAA = totalW > 0 ? w.aa / totalW : 0.3;
-  const shareLB = totalW > 0 ? w.lb / totalW : 0.3;
+  const shareEP = totalW > 0 ? w.ep / totalW : 0.3;
   const shareAR = totalW > 0 ? w.ar / totalW : 0.15;
   const shareVA = totalW > 0 ? w.va / totalW : 0.25;
   const pctAA = Math.round(shareAA * 100);
-  const pctLB = Math.round(shareLB * 100);
+  const pctEP = Math.round(shareEP * 100);
   const pctAR = Math.round(shareAR * 100);
   const pctVA = Math.round(shareVA * 100);
 
@@ -324,7 +324,7 @@ export const LeaderboardTable: React.FC<Props> = ({
                   <span className="h-2.5 w-2.5 bg-[#255C99]" /> AA ({pctAA}%)
                 </span>
                 <span className="inline-flex items-center gap-1 font-semibold">
-                  <span className="h-2.5 w-2.5 bg-[#C57B18]" /> LiveBench ({pctLB}%)
+                  <span className="h-2.5 w-2.5 bg-[#C57B18]" /> Epoch AI ECI ({pctEP}%)
                 </span>
                 <span className="inline-flex items-center gap-1 font-semibold">
                   <span className="h-2.5 w-2.5 bg-[#C84B31]" /> Arena ({pctAR}%)
@@ -363,12 +363,12 @@ export const LeaderboardTable: React.FC<Props> = ({
           {topStackModels.map((m, idx) => {
             const p = m.normalized_pillars ?? {};
             const segAA = (p.aa ?? 0) * shareAA;
-            const segLB = (p.lb ?? 0) * shareLB;
+            const segEP = (p.ep ?? 0) * shareEP;
             const segAR = (p.ar ?? 0) * shareAR;
             const segVA = (p.va ?? 0) * shareVA;
             const activeWeightPct =
               ((typeof p.aa === 'number' ? shareAA : 0) +
-                (typeof p.lb === 'number' ? shareLB : 0) +
+                (typeof p.ep === 'number' ? shareEP : 0) +
                 (typeof p.ar === 'number' ? shareAR : 0) +
                 (typeof p.va === 'number' ? shareVA : 0)) *
               100;
@@ -484,11 +484,11 @@ export const LeaderboardTable: React.FC<Props> = ({
                           title={`Artificial Analysis Weighted Pts: ${segAA.toFixed(1)} / ${(shareAA * 100).toFixed(0)}`}
                         />
                       )}
-                      {segLB > 0 && (
+                      {segEP > 0 && (
                         <div
                           className="h-full bg-[#C57B18] transition-all"
-                          style={{ width: `${segLB}%` }}
-                          title={`LiveBench Weighted Pts: ${segLB.toFixed(1)} / ${(shareLB * 100).toFixed(0)}`}
+                          style={{ width: `${segEP}%` }}
+                          title={`Epoch AI ECI Weighted Pts: ${segEP.toFixed(1)} / ${(shareEP * 100).toFixed(0)}`}
                         />
                       )}
                       {segAR > 0 && (
@@ -538,7 +538,7 @@ export const LeaderboardTable: React.FC<Props> = ({
             Showing {topStackModels.length} corroborated models (min 2/4 sources) · Click any row to compare in Radar
           </span>
           <span>
-            Weights: {pctAA}% AA · {pctLB}% LiveBench · {pctAR}% Arena · {pctVA}% Vals
+            Weights: {pctAA}% AA · {pctEP}% Epoch ECI · {pctAR}% Arena · {pctVA}% Vals
           </span>
         </div>
       </div>
@@ -732,11 +732,11 @@ export const LeaderboardTable: React.FC<Props> = ({
                       AA Intell. {sortCol === 'aa' ? (sortAsc ? '▲' : '▼') : ''}
                     </th>
                     <th
-                      onClick={() => handleHeaderSort('lb')}
+                      onClick={() => handleHeaderSort('ep')}
                       className="px-3 py-3 text-right cursor-pointer hover:bg-[#373C44]"
-                      title="Click to sort by LiveBench Average"
+                      title="Click to sort by Epoch AI Capabilities Index (ECI)"
                     >
-                      LiveBench {sortCol === 'lb' ? (sortAsc ? '▲' : '▼') : ''}
+                      Epoch ECI {sortCol === 'ep' ? (sortAsc ? '▲' : '▼') : ''}
                     </th>
                     <th
                       onClick={() => handleHeaderSort('ar')}
@@ -780,7 +780,7 @@ export const LeaderboardTable: React.FC<Props> = ({
                   const isSelected = comparedIds.includes(m.id);
                   const isExpanded = expandedId === m.id;
                   const aa = m.benchmarks.artificial_analysis;
-                  const lb = m.benchmarks.livebench;
+                  const ep = m.benchmarks.epoch;
                   const ar = m.benchmarks.arena;
                   const va = m.benchmarks.vals;
                   const caps = getCapabilityScores(m);
@@ -883,8 +883,15 @@ export const LeaderboardTable: React.FC<Props> = ({
                             <td className="px-3 py-3 text-right font-mono text-[#111317]">
                               {aa ? `${aa.intelligence_index.toFixed(1)}%` : '—'}
                             </td>
-                            <td className="px-3 py-3 text-right font-mono text-[#111317]">
-                              {lb ? `${lb.global_average.toFixed(1)}%` : '—'}
+                            <td
+                              className="px-3 py-3 text-right font-mono text-[#111317]"
+                              title={
+                                ep
+                                  ? `Epoch AI ECI: ${ep.eci.toFixed(1)} (${ep.eci_ci_low.toFixed(1)}–${ep.eci_ci_high.toFixed(1)}) across ${ep.benchmarks_evaluated} benchmarks`
+                                  : 'Not evaluated on Epoch AI ECI'
+                              }
+                            >
+                              {ep ? ep.eci.toFixed(1) : '—'}
                             </td>
                             <td
                               className="px-3 py-3 text-right font-mono text-[#111317]"
@@ -1029,14 +1036,22 @@ export const LeaderboardTable: React.FC<Props> = ({
                               </div>
                               <div className="border-l-4 border-[#C57B18] bg-[#FFFFFF] p-3 shadow-sm">
                                 <div className="font-bold uppercase text-[#C57B18] mb-1">
-                                  LiveBench Subtasks
+                                  Epoch AI ECI
                                 </div>
-                                {lb ? (
+                                {ep ? (
                                   <div className="space-y-1 text-[#111317]">
-                                    <div>Global Avg: {lb.global_average}%</div>
-                                    <div>Coding: {lb.coding}% • Agentic: {lb.agentic_coding}%</div>
-                                    <div>Reasoning: {lb.reasoning}% • IF: {lb.instruction_following}%</div>
-                                    <div>Math: {lb.mathematics}% • Data: {lb.data_analysis}%</div>
+                                    <div>
+                                      ECI: {ep.eci.toFixed(1)} ({ep.eci_ci_low.toFixed(1)}–{ep.eci_ci_high.toFixed(1)})
+                                    </div>
+                                    <div>
+                                      Coding: {ep.coding_eci !== null ? ep.coding_eci.toFixed(1) : '—'} • Math: {ep.math_eci !== null ? ep.math_eci.toFixed(1) : '—'}
+                                    </div>
+                                    <div>
+                                      Reasoning: {ep.reasoning_eci !== null ? ep.reasoning_eci.toFixed(1) : '—'} • Agentic: {ep.agentic_eci !== null ? ep.agentic_eci.toFixed(1) : '—'}
+                                    </div>
+                                    <div>
+                                      Knowledge: {ep.knowledge_eci !== null ? ep.knowledge_eci.toFixed(1) : '—'} • {ep.benchmarks_evaluated} evals
+                                    </div>
                                   </div>
                                 ) : (
                                   <div className="text-[#68707C]">Not evaluated</div>

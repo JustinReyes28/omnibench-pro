@@ -7,11 +7,11 @@ interface Props {
 }
 
 export const WeightMixer: React.FC<Props> = ({ weights, onChange }) => {
-  const sum = weights.aa + weights.lb + weights.ar + weights.va || 1;
+  const sum = weights.aa + weights.ep + weights.ar + weights.va || 1;
   const pctAA = Math.round((weights.aa / sum) * 100);
-  const pctLB = Math.round((weights.lb / sum) * 100);
+  const pctEP = Math.round((weights.ep / sum) * 100);
   const pctAR = Math.round((weights.ar / sum) * 100);
-  const pctVA = Math.max(0, 100 - pctAA - pctLB - pctAR);
+  const pctVA = Math.max(0, 100 - pctAA - pctEP - pctAR);
 
   const handleSlider = (key: keyof PillarWeights, val: number) => {
     onChange({ ...weights, [key]: val });
@@ -47,7 +47,7 @@ export const WeightMixer: React.FC<Props> = ({ weights, onChange }) => {
       <div className="mt-4">
         <div className="flex h-3 w-full overflow-hidden border border-[#111317] bg-[#EBE8E0]">
           <div className="h-full bg-[#255C99] transition-all duration-200" style={{ width: `${(weights.aa / sum) * 100}%` }} />
-          <div className="h-full bg-[#C57B18] transition-all duration-200" style={{ width: `${(weights.lb / sum) * 100}%` }} />
+          <div className="h-full bg-[#C57B18] transition-all duration-200" style={{ width: `${(weights.ep / sum) * 100}%` }} />
           <div className="h-full bg-[#C84B31] transition-all duration-200" style={{ width: `${(weights.ar / sum) * 100}%` }} />
           <div className="h-full bg-[#1F7A63] transition-all duration-200" style={{ width: `${(weights.va / sum) * 100}%` }} />
         </div>
@@ -68,12 +68,12 @@ export const WeightMixer: React.FC<Props> = ({ weights, onChange }) => {
         <div className="border border-[#D8D4C8] bg-[#F4F2ED]/60 p-3">
           <div className="mb-1.5 flex items-center justify-between font-mono text-[11px]">
             <span className="inline-flex items-center gap-1.5 font-semibold text-[#111317]">
-              <span className="h-2.5 w-2.5 bg-[#C57B18]" /> LIVEBENCH 2.0
+              <span className="h-2.5 w-2.5 bg-[#C57B18]" /> EPOCH AI ECI
             </span>
-            <span className="bg-[#C57B18] px-1.5 py-0.5 text-[10px] font-bold text-white">{pctLB}%</span>
+            <span className="bg-[#C57B18] px-1.5 py-0.5 text-[10px] font-bold text-white">{pctEP}%</span>
           </div>
-          <input type="range" min={0} max={100} value={weights.lb} onChange={(e) => handleSlider('lb', Number(e.target.value))} className="w-full accent-[#111317]" />
-          <div className="mt-1 font-mono text-[10px] text-[#68707C]">Contamination-Free Agentic &amp; Coding</div>
+          <input type="range" min={0} max={100} value={weights.ep} onChange={(e) => handleSlider('ep', Number(e.target.value))} className="w-full accent-[#111317]" />
+          <div className="mt-1 font-mono text-[10px] text-[#68707C]">IRT-Calibrated Index Across 59 Benchmarks</div>
         </div>
 
         <div className="border border-[#D8D4C8] bg-[#F4F2ED]/60 p-3">

@@ -2,10 +2,10 @@
   "source_key": "arena",
   "source_name": "Arena.ai (LMSYS)",
   "source_url": "https://arena.ai/leaderboard",
-  "fetched_at": "2026-12-19T16:10:31Z",
+  "fetched_at": "2026-12-20T02:38:40Z",
   "status": "live",
   "fetch_status": "live",
-  "model_count": 188,
+  "model_count": 195,
   "models": [
     {
       "arena_model_id": "GPT-6.3 Astra (Max)",
@@ -564,6 +564,23 @@
       "first_seen": "2026-11-10"
     },
     {
+      "arena_model_id": "GLM-5.1",
+      "display_name": "GLM-5.1",
+      "organization": "zai",
+      "license": "MIT",
+      "text_elo": 1462,
+      "text_ci_lower": 1459,
+      "text_ci_upper": 1466,
+      "coding_elo": 1485,
+      "vision_elo": null,
+      "votes": 66458,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-04-03",
+      "metadata_verified": true,
+      "open_weights": true,
+      "context_window": 204800
+    },
+    {
       "arena_model_id": "Claude Opus 4.8 (High)",
       "display_name": "Claude Opus 4.8 (High)",
       "organization": "anthropic",
@@ -622,6 +639,35 @@
       "first_seen": "2026-11-10"
     },
     {
+      "arena_model_id": "moonshot-kimi-k2-6-thinking-202610",
+      "display_name": "Kimi K2.6 Thinking",
+      "organization": "Moonshot AI",
+      "license": "MIT",
+      "text_elo": 1455,
+      "text_ci_lower": 1449,
+      "text_ci_upper": 1461,
+      "coding_elo": 1458,
+      "vision_elo": 1362,
+      "votes": 38900,
+      "first_seen": "2026-11-10"
+    },
+    {
+      "arena_model_id": "Qwen3.7-Plus",
+      "display_name": "Qwen3.7-Plus",
+      "organization": "alibaba",
+      "license": "Proprietary",
+      "text_elo": 1454,
+      "text_ci_lower": 1450,
+      "text_ci_upper": 1458,
+      "coding_elo": 1472,
+      "vision_elo": 1277,
+      "votes": 40954,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-06-03",
+      "metadata_verified": true,
+      "context_window": 1000000
+    },
+    {
       "arena_model_id": "Claude Opus 4.8",
       "display_name": "Claude Opus 4.8",
       "organization": "anthropic",
@@ -667,16 +713,29 @@
       "first_seen": "2026-11-13"
     },
     {
-      "arena_model_id": "deepseek-v4-pro-0813-202610",
-      "display_name": "DeepSeek V4 Pro 0813 (Max)",
+      "arena_model_id": "deepseek-v4-pro-0423-202610",
+      "display_name": "DeepSeek V4 Pro 0423",
       "organization": "DeepSeek",
       "license": "MIT",
-      "text_elo": 1458,
-      "text_ci_lower": 1454,
-      "text_ci_upper": 1462,
-      "coding_elo": 1501,
-      "vision_elo": null,
-      "votes": 56857,
+      "text_elo": 1451,
+      "text_ci_lower": 1445,
+      "text_ci_upper": 1457,
+      "coding_elo": 1468,
+      "vision_elo": 1352,
+      "votes": 46800,
+      "first_seen": "2026-11-10"
+    },
+    {
+      "arena_model_id": "anthropic-claude-opus-4-5-high-202610",
+      "display_name": "Claude Opus 4.5 (High)",
+      "organization": "Anthropic",
+      "license": "Proprietary",
+      "text_elo": 1451,
+      "text_ci_lower": 1445,
+      "text_ci_upper": 1457,
+      "coding_elo": 1458,
+      "vision_elo": 1370,
+      "votes": 81200,
       "first_seen": "2026-11-10"
     },
     {
@@ -735,6 +794,38 @@
       "context_window": 500000
     },
     {
+      "arena_model_id": "Qwen3.6-Max-Preview",
+      "display_name": "Qwen3.6-Max-Preview",
+      "organization": "alibaba",
+      "license": "Proprietary",
+      "text_elo": 1447,
+      "text_ci_lower": 1438,
+      "text_ci_upper": 1455,
+      "coding_elo": 1471,
+      "vision_elo": null,
+      "votes": 5350,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-04-20",
+      "metadata_verified": true
+    },
+    {
+      "arena_model_id": "GLM-5",
+      "display_name": "GLM-5",
+      "organization": "zai",
+      "license": "MIT",
+      "text_elo": 1446,
+      "text_ci_lower": 1442,
+      "text_ci_upper": 1450,
+      "coding_elo": 1462,
+      "vision_elo": null,
+      "votes": 28878,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-02-11",
+      "metadata_verified": true,
+      "open_weights": true,
+      "context_window": 204800
+    },
+    {
       "arena_model_id": "openai-gpt-6-1-sol-max-202610",
       "display_name": "GPT-6.1 Sol (Max)",
       "organization": "OpenAI",
@@ -762,6 +853,23 @@
       "release_date": "2026-12-03",
       "metadata_verified": true,
       "context_window": 1000000
+    },
+    {
+      "arena_model_id": "Kimi K2.5 (Thinking)",
+      "display_name": "Kimi K2.5",
+      "organization": "moonshot",
+      "license": "Modified MIT",
+      "text_elo": 1445,
+      "text_ci_lower": 1441,
+      "text_ci_upper": 1448,
+      "coding_elo": 1474,
+      "vision_elo": 1269,
+      "votes": 73433,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-01-01",
+      "metadata_verified": true,
+      "open_weights": true,
+      "context_window": 262144
     },
     {
       "arena_model_id": "DeepSeek-V4-Pro (High, 20260813)",
@@ -862,17 +970,21 @@
       "context_window": 1000000
     },
     {
-      "arena_model_id": "qwen-3-8-27b-xhigh-202610",
-      "display_name": "Qwen3.8 27B (xHigh)",
-      "organization": "Alibaba",
-      "license": "Apache-2.0",
-      "text_elo": 1440,
-      "text_ci_lower": 1434,
-      "text_ci_upper": 1446,
-      "coding_elo": 1456,
-      "vision_elo": 1358,
-      "votes": 31800,
-      "first_seen": "2026-11-10"
+      "arena_model_id": "Qwen3.8-27B",
+      "display_name": "Qwen3.8-27B",
+      "organization": "alibaba",
+      "license": "Apache 2.0",
+      "text_elo": 1442,
+      "text_ci_lower": 1417,
+      "text_ci_upper": 1466,
+      "coding_elo": 1482,
+      "vision_elo": 1274,
+      "votes": 563,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-08-05",
+      "metadata_verified": true,
+      "open_weights": true,
+      "context_window": 1024000
     },
     {
       "arena_model_id": "qwen-3-5-397b-a17b-202610",
@@ -942,16 +1054,16 @@
       "first_seen": "2026-11-10"
     },
     {
-      "arena_model_id": "deepseek-v4-flash-0731-202610",
-      "display_name": "DeepSeek V4 Flash 0731 (High)",
+      "arena_model_id": "deepseek-v4-flash-0423-202610",
+      "display_name": "DeepSeek V4 Flash 0423",
       "organization": "DeepSeek",
       "license": "MIT",
-      "text_elo": 1436,
-      "text_ci_lower": 1432,
-      "text_ci_upper": 1440,
-      "coding_elo": 1484,
-      "vision_elo": null,
-      "votes": 51336,
+      "text_elo": 1432,
+      "text_ci_lower": 1426,
+      "text_ci_upper": 1438,
+      "coding_elo": 1446,
+      "vision_elo": 1336,
+      "votes": 38900,
       "first_seen": "2026-11-10"
     },
     {
@@ -1256,6 +1368,23 @@
       "first_seen": "2026-11-10"
     },
     {
+      "arena_model_id": "Qwen3.5-35B-A3B",
+      "display_name": "Qwen3.5-35B-A3B",
+      "organization": "alibaba",
+      "license": "Apache 2.0",
+      "text_elo": 1395,
+      "text_ci_lower": 1391,
+      "text_ci_upper": 1399,
+      "coding_elo": 1409,
+      "vision_elo": null,
+      "votes": 30032,
+      "first_seen": "2026-12-20",
+      "release_date": "2026-02-24",
+      "metadata_verified": true,
+      "open_weights": true,
+      "context_window": 262144
+    },
+    {
       "arena_model_id": "openai-gpt-6-luna-max-202610",
       "display_name": "GPT-6 Luna (Max)",
       "organization": "OpenAI",
@@ -1461,6 +1590,45 @@
       "coding_elo": 1318,
       "vision_elo": null,
       "votes": 54476,
+      "first_seen": "2026-11-10"
+    },
+    {
+      "arena_model_id": "deepseek-v4-pro-0813-202610",
+      "display_name": "DeepSeek V4 Pro 0813 (Max)",
+      "organization": "DeepSeek",
+      "license": "MIT",
+      "text_elo": 1458,
+      "text_ci_lower": 1454,
+      "text_ci_upper": 1462,
+      "coding_elo": 1501,
+      "vision_elo": null,
+      "votes": 56857,
+      "first_seen": "2026-11-10"
+    },
+    {
+      "arena_model_id": "qwen-3-8-27b-xhigh-202610",
+      "display_name": "Qwen3.8 27B (xHigh)",
+      "organization": "Alibaba",
+      "license": "Apache-2.0",
+      "text_elo": 1440,
+      "text_ci_lower": 1434,
+      "text_ci_upper": 1446,
+      "coding_elo": 1456,
+      "vision_elo": 1358,
+      "votes": 31800,
+      "first_seen": "2026-11-10"
+    },
+    {
+      "arena_model_id": "deepseek-v4-flash-0731-202610",
+      "display_name": "DeepSeek V4 Flash 0731 (High)",
+      "organization": "DeepSeek",
+      "license": "MIT",
+      "text_elo": 1436,
+      "text_ci_lower": 1432,
+      "text_ci_upper": 1440,
+      "coding_elo": 1484,
+      "vision_elo": null,
+      "votes": 51336,
       "first_seen": "2026-11-10"
     },
     {
@@ -1845,19 +2013,6 @@
       "coding_elo": 1462,
       "vision_elo": 1376,
       "votes": 68200,
-      "first_seen": "2026-11-10"
-    },
-    {
-      "arena_model_id": "anthropic-claude-opus-4-5-high-202610",
-      "display_name": "Claude Opus 4.5 (High)",
-      "organization": "Anthropic",
-      "license": "Proprietary",
-      "text_elo": 1451,
-      "text_ci_lower": 1445,
-      "text_ci_upper": 1457,
-      "coding_elo": 1458,
-      "vision_elo": 1370,
-      "votes": 81200,
       "first_seen": "2026-11-10"
     },
     {
@@ -2316,32 +2471,6 @@
       "first_seen": "2026-11-10"
     },
     {
-      "arena_model_id": "deepseek-v4-pro-0423-202610",
-      "display_name": "DeepSeek V4 Pro 0423",
-      "organization": "DeepSeek",
-      "license": "MIT",
-      "text_elo": 1451,
-      "text_ci_lower": 1445,
-      "text_ci_upper": 1457,
-      "coding_elo": 1468,
-      "vision_elo": 1352,
-      "votes": 46800,
-      "first_seen": "2026-11-10"
-    },
-    {
-      "arena_model_id": "deepseek-v4-flash-0423-202610",
-      "display_name": "DeepSeek V4 Flash 0423",
-      "organization": "DeepSeek",
-      "license": "MIT",
-      "text_elo": 1432,
-      "text_ci_lower": 1426,
-      "text_ci_upper": 1438,
-      "coding_elo": 1446,
-      "vision_elo": 1336,
-      "votes": 38900,
-      "first_seen": "2026-11-10"
-    },
-    {
       "arena_model_id": "qwen-3-8-flash-next-202610",
       "display_name": "Qwen3.8-Flash-Next",
       "organization": "Alibaba",
@@ -2352,19 +2481,6 @@
       "coding_elo": 1464,
       "vision_elo": 1372,
       "votes": 34200,
-      "first_seen": "2026-11-10"
-    },
-    {
-      "arena_model_id": "moonshot-kimi-k2-6-thinking-202610",
-      "display_name": "Kimi K2.6 Thinking",
-      "organization": "Moonshot AI",
-      "license": "MIT",
-      "text_elo": 1455,
-      "text_ci_lower": 1449,
-      "text_ci_upper": 1461,
-      "coding_elo": 1458,
-      "vision_elo": 1362,
-      "votes": 38900,
       "first_seen": "2026-11-10"
     },
     {

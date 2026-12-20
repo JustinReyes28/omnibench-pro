@@ -22,7 +22,8 @@
       "agentic_eci": 174.73,
       "knowledge_eci": 174.54,
       "benchmarks_evaluated": 15,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Claude Fable 5.2 (Max)",
@@ -124,7 +125,8 @@
       "agentic_eci": 171.05,
       "knowledge_eci": 170.94,
       "benchmarks_evaluated": 20,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Gemini 4 Neon (xHigh)",
@@ -141,7 +143,8 @@
       "agentic_eci": 171.35,
       "knowledge_eci": 170.73,
       "benchmarks_evaluated": 22,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Gemini 4 Neon (High)",
@@ -158,7 +161,8 @@
       "agentic_eci": 169.89,
       "knowledge_eci": 169.3,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GPT-6 Astra (Max)",
@@ -311,7 +315,8 @@
       "agentic_eci": 168.55,
       "knowledge_eci": 168.0,
       "benchmarks_evaluated": 19,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-6.1 Sol (Max)",
@@ -804,7 +809,8 @@
       "agentic_eci": 163.73,
       "knowledge_eci": 164.22,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Fable 5 (Max)",
@@ -821,7 +827,8 @@
       "agentic_eci": 161.92,
       "knowledge_eci": 165.17,
       "benchmarks_evaluated": 26,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Fable 5 (xHigh)",
@@ -855,7 +862,8 @@
       "agentic_eci": 162.62,
       "knowledge_eci": 162.73,
       "benchmarks_evaluated": 11,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "GPT-6 Sol (Max)",
@@ -889,7 +897,8 @@
       "agentic_eci": 162.56,
       "knowledge_eci": 163.6,
       "benchmarks_evaluated": 28,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.6 Sol (xHigh)",
@@ -923,7 +932,8 @@
       "agentic_eci": null,
       "knowledge_eci": 149.18,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.5 Pro (xHigh)",
@@ -940,7 +950,8 @@
       "agentic_eci": null,
       "knowledge_eci": 162.44,
       "benchmarks_evaluated": 10,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Muse Wonder (Max)",
@@ -991,7 +1002,8 @@
       "agentic_eci": 161.6,
       "knowledge_eci": 159.84,
       "benchmarks_evaluated": 21,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.6 Terra (xHigh)",
@@ -1025,7 +1037,8 @@
       "agentic_eci": null,
       "knowledge_eci": 145.96,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Tencent Hy4",
@@ -1059,7 +1072,8 @@
       "agentic_eci": 162.53,
       "knowledge_eci": 158.27,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Mistral 5 Flash Preview",
@@ -1076,7 +1090,8 @@
       "agentic_eci": null,
       "knowledge_eci": 158.12,
       "benchmarks_evaluated": 7,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GPT-5.4 Pro",
@@ -1093,7 +1108,8 @@
       "agentic_eci": null,
       "knowledge_eci": 159.6,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Claude Haiku 5.5 (Max)",
@@ -1246,7 +1262,8 @@
       "agentic_eci": 159.63,
       "knowledge_eci": 159.96,
       "benchmarks_evaluated": 14,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Opus 4.8 (Max)",
@@ -1263,7 +1280,8 @@
       "agentic_eci": 160.33,
       "knowledge_eci": 160.12,
       "benchmarks_evaluated": 26,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Opus 4.8 (xHigh)",
@@ -1297,7 +1315,8 @@
       "agentic_eci": 159.57,
       "knowledge_eci": 159.73,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Opus 4.8 (Non-Reasoning)",
@@ -1314,7 +1333,8 @@
       "agentic_eci": null,
       "knowledge_eci": null,
       "benchmarks_evaluated": 5,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -1467,7 +1487,8 @@
       "agentic_eci": 159.41,
       "knowledge_eci": 158.8,
       "benchmarks_evaluated": 16,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Muse Ember",
@@ -1535,7 +1556,8 @@
       "agentic_eci": 153.7,
       "knowledge_eci": 156.45,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.4 (Non-Reasoning)",
@@ -1552,7 +1574,8 @@
       "agentic_eci": null,
       "knowledge_eci": null,
       "benchmarks_evaluated": 5,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Grok 4.6 (xHigh)",
@@ -1569,7 +1592,8 @@
       "agentic_eci": 159.0,
       "knowledge_eci": 157.6,
       "benchmarks_evaluated": 21,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 500000
     },
     {
       "epoch_model_name": "Grok 4.6 (High)",
@@ -1620,7 +1644,8 @@
       "agentic_eci": 157.34,
       "knowledge_eci": 157.8,
       "benchmarks_evaluated": 24,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Opus 4.7 (xHigh)",
@@ -1654,7 +1679,8 @@
       "agentic_eci": 155.63,
       "knowledge_eci": null,
       "benchmarks_evaluated": 5,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Amazon Ergo",
@@ -1688,7 +1714,8 @@
       "agentic_eci": 156.47,
       "knowledge_eci": 156.16,
       "benchmarks_evaluated": 11,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GLM-5.3",
@@ -1722,7 +1749,9 @@
       "agentic_eci": 158.51,
       "knowledge_eci": 156.31,
       "benchmarks_evaluated": 20,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GPT-5.6 Luna (Max)",
@@ -1739,7 +1768,8 @@
       "agentic_eci": 156.71,
       "knowledge_eci": 156.26,
       "benchmarks_evaluated": 22,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.6 Luna (xHigh)",
@@ -1756,7 +1786,8 @@
       "agentic_eci": null,
       "knowledge_eci": 155.86,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "GPT-5.6 Luna (High)",
@@ -1790,7 +1821,8 @@
       "agentic_eci": null,
       "knowledge_eci": 142.99,
       "benchmarks_evaluated": 7,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1050000
     },
     {
       "epoch_model_name": "Claude Sonnet 5 (Max)",
@@ -1807,7 +1839,8 @@
       "agentic_eci": 159.73,
       "knowledge_eci": 155.6,
       "benchmarks_evaluated": 18,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Sonnet 5 (xHigh)",
@@ -1841,7 +1874,8 @@
       "agentic_eci": null,
       "knowledge_eci": 154.79,
       "benchmarks_evaluated": 4,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "GPT-6 Luna (Max)",
@@ -2028,7 +2062,8 @@
       "agentic_eci": 155.52,
       "knowledge_eci": 156.64,
       "benchmarks_evaluated": 27,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Opus 4.6 (High)",
@@ -2215,7 +2250,8 @@
       "agentic_eci": 153.38,
       "knowledge_eci": 156.26,
       "benchmarks_evaluated": 7,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GPT-5.2 (xHigh)",
@@ -2232,7 +2268,8 @@
       "agentic_eci": 155.82,
       "knowledge_eci": 153.73,
       "benchmarks_evaluated": 26,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 400000
     },
     {
       "epoch_model_name": "GPT-5.2 (High)",
@@ -2283,7 +2320,9 @@
       "agentic_eci": null,
       "knowledge_eci": 153.27,
       "benchmarks_evaluated": 15,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "DeepSeek V4 Flash 0731 (High)",
@@ -2317,7 +2356,9 @@
       "agentic_eci": null,
       "knowledge_eci": null,
       "benchmarks_evaluated": 2,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "GLM-5.3-Flash (Max)",
@@ -2351,7 +2392,9 @@
       "agentic_eci": 154.24,
       "knowledge_eci": 152.77,
       "benchmarks_evaluated": 20,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Muse Spark",
@@ -2402,7 +2445,8 @@
       "agentic_eci": 152.35,
       "knowledge_eci": 152.51,
       "benchmarks_evaluated": 21,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Claude Sonnet 4.6 (Medium)",
@@ -2436,7 +2480,8 @@
       "agentic_eci": 151.69,
       "knowledge_eci": 151.25,
       "benchmarks_evaluated": 15,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 2000000
     },
     {
       "epoch_model_name": "Kimi K2.6",
@@ -2487,7 +2532,9 @@
       "agentic_eci": 152.34,
       "knowledge_eci": 148.83,
       "benchmarks_evaluated": 12,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "Apache-2.0",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Qwen 3.8 27B (xHigh)",
@@ -2572,7 +2619,9 @@
       "agentic_eci": 151.0,
       "knowledge_eci": 149.04,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "Apache-2.0",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Kimi K2.7 Code",
@@ -2623,7 +2672,9 @@
       "agentic_eci": 151.09,
       "knowledge_eci": 150.51,
       "benchmarks_evaluated": 11,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 204800
     },
     {
       "epoch_model_name": "Inkling-Small (xHigh)",
@@ -2657,7 +2708,9 @@
       "agentic_eci": null,
       "knowledge_eci": null,
       "benchmarks_evaluated": 2,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "Apache-2.0",
+      "context_window": 524288
     },
     {
       "epoch_model_name": "DeepSeek-V4-Pro (Max)",
@@ -2691,7 +2744,9 @@
       "agentic_eci": null,
       "knowledge_eci": 149.92,
       "benchmarks_evaluated": 6,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Grok 4.3 Beta",
@@ -2712,7 +2767,7 @@
     },
     {
       "epoch_model_name": "Qwen 3.6 Max (Preview)",
-      "display_name": "Qwen 3.6 Max (Preview)",
+      "display_name": "Qwen 3.6 Max",
       "provider": "Alibaba",
       "release_date": "2026-04-20",
       "open_weights": false,
@@ -2759,7 +2814,8 @@
       "agentic_eci": null,
       "knowledge_eci": 148.07,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 400000
     },
     {
       "epoch_model_name": "Qwen 3.6 Plus",
@@ -2810,7 +2866,8 @@
       "agentic_eci": 148.84,
       "knowledge_eci": 149.15,
       "benchmarks_evaluated": 14,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 262144
     },
     {
       "epoch_model_name": "Inkling (xHigh)",
@@ -2844,7 +2901,8 @@
       "agentic_eci": 147.92,
       "knowledge_eci": 148.17,
       "benchmarks_evaluated": 8,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1000000
     },
     {
       "epoch_model_name": "Qwen3.5 397B-A17B",
@@ -2963,7 +3021,9 @@
       "agentic_eci": 148.22,
       "knowledge_eci": 146.75,
       "benchmarks_evaluated": 10,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "MIT",
+      "context_window": 204800
     },
     {
       "epoch_model_name": "GPT-5.4 Nano (High)",
@@ -2980,7 +3040,8 @@
       "agentic_eci": null,
       "knowledge_eci": 145.31,
       "benchmarks_evaluated": 13,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 400000
     },
     {
       "epoch_model_name": "GPT-5.4 Nano (xHigh)",
@@ -3099,7 +3160,8 @@
       "agentic_eci": 144.43,
       "knowledge_eci": 145.49,
       "benchmarks_evaluated": 9,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "context_window": 1048576
     },
     {
       "epoch_model_name": "Qwen 3.6 35B-A3B",
@@ -3133,7 +3195,9 @@
       "agentic_eci": null,
       "knowledge_eci": 144.0,
       "benchmarks_evaluated": 4,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "Apache-2.0",
+      "context_window": 262144
     },
     {
       "epoch_model_name": "Qwen 3.5 Flash (hosted 35B-A3B)",
@@ -3286,7 +3350,9 @@
       "agentic_eci": 138.48,
       "knowledge_eci": 139.62,
       "benchmarks_evaluated": 5,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "license": "Apache-2.0",
+      "context_window": 262144
     },
     {
       "epoch_model_name": "DeepSeek-R1",

@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-19T22:29:12Z",
+  "updated_at": "2026-12-20T02:38:50Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6287,7 +6287,7 @@
       "release_date": "2026-04-23",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 128000,
+      "context_window": 1050000,
       "reasoning_mode": "reasoning",
       "thinking_effort": "xhigh",
       "auto_promoted": true,
@@ -6350,7 +6350,7 @@
       "release_date": "2026-03-05",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 128000,
+      "context_window": 1050000,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6581,7 +6581,7 @@
       "release_date": "2026-07-31",
       "license": "MIT",
       "is_open_weights": true,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "max",
       "auto_promoted": true,
@@ -6602,7 +6602,7 @@
       "release_date": "2026-07-31",
       "license": "MIT",
       "is_open_weights": true,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "non_reasoning",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6644,7 +6644,7 @@
       "release_date": "2026-02-17",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 128000,
+      "context_window": 2000000,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6663,9 +6663,9 @@
       "display_name": "GLM-5.1",
       "provider": "Z.AI",
       "release_date": "2026-04-07",
-      "license": "Proprietary",
+      "license": "MIT",
       "is_open_weights": true,
-      "context_window": 128000,
+      "context_window": 204800,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6675,7 +6675,9 @@
         "epoch": [
           "GLM-5.1"
         ],
-        "arena": [],
+        "arena": [
+          "GLM-5.1"
+        ],
         "vals": []
       }
     },
@@ -6702,7 +6704,7 @@
     },
     {
       "canonical_id": "alibaba-qwen-3-6-max",
-      "display_name": "Qwen 3.6 Max",
+      "display_name": "Qwen3.6-Max-Preview",
       "provider": "Alibaba",
       "release_date": "2026-04-20",
       "license": "Proprietary",
@@ -6717,7 +6719,9 @@
         "epoch": [
           "Qwen 3.6 Max (Preview)"
         ],
-        "arena": [],
+        "arena": [
+          "Qwen3.6-Max-Preview"
+        ],
         "vals": []
       }
     },
@@ -6726,9 +6730,9 @@
       "display_name": "Kimi K2.5",
       "provider": "Moonshot AI",
       "release_date": "2026-01-27",
-      "license": "Proprietary",
+      "license": "Modified MIT",
       "is_open_weights": true,
-      "context_window": 128000,
+      "context_window": 262144,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6738,7 +6742,9 @@
         "epoch": [
           "Kimi K2.5"
         ],
-        "arena": [],
+        "arena": [
+          "Kimi K2.5 (Thinking)"
+        ],
         "vals": []
       }
     },
@@ -6749,7 +6755,7 @@
       "release_date": "2026-06-02",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 128000,
+      "context_window": 1000000,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6759,7 +6765,9 @@
         "epoch": [
           "Qwen3.7-Plus"
         ],
-        "arena": [],
+        "arena": [
+          "Qwen3.7-Plus"
+        ],
         "vals": []
       }
     },
@@ -6789,9 +6797,9 @@
       "display_name": "GLM-5",
       "provider": "Z.AI",
       "release_date": "2026-02-11",
-      "license": "Proprietary",
+      "license": "MIT",
       "is_open_weights": true,
-      "context_window": 128000,
+      "context_window": 204800,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6801,7 +6809,9 @@
         "epoch": [
           "GLM-5"
         ],
-        "arena": [],
+        "arena": [
+          "GLM-5"
+        ],
         "vals": []
       }
     },
@@ -6833,7 +6843,7 @@
       "release_date": "2026-03-03",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 128000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "high",
       "auto_promoted": true,
@@ -6873,9 +6883,9 @@
       "display_name": "Qwen3.5-35B-A3B",
       "provider": "Alibaba",
       "release_date": "2026-02-24",
-      "license": "Proprietary",
+      "license": "Apache-2.0",
       "is_open_weights": true,
-      "context_window": 128000,
+      "context_window": 262144,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6885,7 +6895,9 @@
         "epoch": [
           "Qwen3.5-35B-A3B"
         ],
-        "arena": [],
+        "arena": [
+          "Qwen3.5-35B-A3B"
+        ],
         "vals": []
       }
     },
@@ -6936,9 +6948,9 @@
       "display_name": "Qwen3.5-9B",
       "provider": "Alibaba",
       "release_date": "2026-02-24",
-      "license": "Proprietary",
+      "license": "Apache-2.0",
       "is_open_weights": true,
-      "context_window": 128000,
+      "context_window": 262144,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -6949,6 +6961,27 @@
           "Qwen3.5-9B"
         ],
         "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "alibaba-qwen3-8-27b",
+      "display_name": "Qwen3.8-27B",
+      "provider": "Alibaba",
+      "release_date": "2026-08-05",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 1024000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [],
+        "arena": [
+          "Qwen3.8-27B"
+        ],
         "vals": []
       }
     }

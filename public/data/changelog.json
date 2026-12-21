@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-20T02:38:50Z",
+  "updated_at": "2026-12-21T20:30:53Z",
   "entries": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "type": "methodology_upgrade",
-      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 198 corroborated models (121 full 4/4 coverage, 77 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
+      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 203 corroborated models (121 full 4/4 coverage, 82 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
       "highlights": [
         "Replaced the previous fourth pillar with Epoch AI's IRT-calibrated Capabilities Index (ECI) and Benchmarking Hub domain scores (Coding, Math, Reasoning, Agentic, Knowledge).",
         "Default composite weighting: 30% Artificial Analysis v5.0 / 30% Epoch AI ECI / 25% Vals Enterprise Index / 15% Arena.ai Elo.",
-        "Newly indexed verified releases include: Gemini Helium (xHigh), Mistral 5 Flash, DeepSeek V4.1 Flash 1214 (Max), GPT-6.3 Astra (Max), Muse Ember 1.1, MiniMax M4."
+        "Newly indexed verified releases include: Claude Opus 5.6 Max, Claude Sonnet 5.6 Max, Gemini Helium (xHigh), Muse Glimmer 1.5 (xHigh), Mistral 5 Flash, Mistral 5 Nano."
       ]
     },
     {

@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-20T02:38:38Z",
+  "fetched_at": "2026-12-21T20:30:41Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 154,
+  "model_count": 157,
   "models": [
     {
       "vals_model_name": "GPT-6.3 Astra",
@@ -32,6 +32,20 @@
       "vibe_code": 83.5,
       "cost_per_test_usd": 17.93,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "vals_index": 70.03,
+      "finance_agent": 67.9,
+      "legal_bench": 58.7,
+      "tax_agent": 38.3,
+      "vibe_code": 80.5,
+      "cost_per_test_usd": 10.98,
+      "first_seen": "2026-12-21",
+      "release_date": "2026-12-21",
+      "metadata_verified": true,
+      "context_window": 1000000
     },
     {
       "vals_model_name": "Gemini 4 Neon",
@@ -79,6 +93,20 @@
       "vibe_code": 78.5,
       "cost_per_test_usd": 24.93,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "vals_index": 68.28,
+      "finance_agent": 65.0,
+      "legal_bench": 51.9,
+      "tax_agent": 31.0,
+      "vibe_code": 83.3,
+      "cost_per_test_usd": 6.1,
+      "first_seen": "2026-12-21",
+      "release_date": "2026-12-21",
+      "metadata_verified": true,
+      "context_window": 1000000
     },
     {
       "vals_model_name": "Gemini 4 Hydrogen",
@@ -173,10 +201,10 @@
       "vals_model_name": "Muse Ember 1.1",
       "provider": "Meta",
       "vals_index": 61.72,
-      "finance_agent": 64.2,
-      "legal_bench": 50.0,
-      "tax_agent": 34.1,
-      "vibe_code": 70.9,
+      "finance_agent": 59.25,
+      "legal_bench": 48.14,
+      "tax_agent": 35.8,
+      "vibe_code": 79.0,
       "cost_per_test_usd": 0.14,
       "first_seen": "2026-12-08",
       "release_date": "2026-12-08",
@@ -187,10 +215,10 @@
       "vals_model_name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "vals_index": 61.46,
-      "finance_agent": 65.2,
-      "legal_bench": 44.2,
-      "tax_agent": 41.8,
-      "vibe_code": 72.9,
+      "finance_agent": 59.0,
+      "legal_bench": 47.94,
+      "tax_agent": 35.65,
+      "vibe_code": 78.67,
       "cost_per_test_usd": 0.87,
       "first_seen": "2026-12-18"
     },
@@ -262,6 +290,17 @@
       "vibe_code": 73.19,
       "cost_per_test_usd": 3.17,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Muse Glimmer 1.5 30B",
+      "provider": "Meta",
+      "vals_index": 56.78,
+      "finance_agent": 54.51,
+      "legal_bench": 44.29,
+      "tax_agent": 32.93,
+      "vibe_code": 72.68,
+      "cost_per_test_usd": 0.71,
+      "first_seen": "2026-12-21"
     },
     {
       "vals_model_name": "Ergo 1.0",

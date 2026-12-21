@@ -2,10 +2,10 @@
   "source_key": "arena",
   "source_name": "Arena.ai (LMSYS)",
   "source_url": "https://arena.ai/leaderboard",
-  "fetched_at": "2026-12-20T02:38:40Z",
+  "fetched_at": "2026-12-21T20:30:43Z",
   "status": "live",
   "fetch_status": "live",
-  "model_count": 195,
+  "model_count": 196,
   "models": [
     {
       "arena_model_id": "GPT-6.3 Astra (Max)",
@@ -1481,6 +1481,22 @@
       "votes": 3288,
       "first_seen": "2026-11-19",
       "release_date": "2026-08-07",
+      "metadata_verified": true,
+      "open_weights": true
+    },
+    {
+      "arena_model_id": "MiniMax-M2.5",
+      "display_name": "MiniMax-M2.5",
+      "organization": "minimax",
+      "license": "Modified MIT",
+      "text_elo": 1359,
+      "text_ci_lower": 1355,
+      "text_ci_upper": 1363,
+      "coding_elo": 1380,
+      "vision_elo": null,
+      "votes": 42233,
+      "first_seen": "2026-12-21",
+      "release_date": "2026-02-12",
       "metadata_verified": true,
       "open_weights": true
     },

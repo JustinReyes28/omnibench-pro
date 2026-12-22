@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-21T20:30:53Z",
+  "updated_at": "2026-12-22T04:39:29Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6143,7 +6143,9 @@
         "artificial_analysis": [
           "Mistral 5 Flash Max"
         ],
-        "arena": [],
+        "arena": [
+          "Mistral 5 Flash (max)"
+        ],
         "vals": [],
         "epoch": [
           "Mistral 5 Flash Preview"
@@ -6166,7 +6168,9 @@
         "artificial_analysis": [
           "Mistral 5 Nano Max"
         ],
-        "arena": [],
+        "arena": [
+          "Mistral 5 Nano (max)"
+        ],
         "vals": [],
         "epoch": [
           "Mistral 5 Nano Preview"
@@ -7203,6 +7207,27 @@
         "vals": [
           "Muse Glimmer 1.5 30B"
         ]
+      }
+    },
+    {
+      "canonical_id": "moonshot-kimi-k3-2-flash",
+      "display_name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "release_date": "2026-12-21",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Kimi K3.2 Flash"
+        ],
+        "epoch": [],
+        "arena": [],
+        "vals": []
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-23T03:51:53Z",
+  "updated_at": "2026-12-23T18:21:06Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -6129,7 +6129,7 @@
     },
     {
       "canonical_id": "mistral-5-flash-max",
-      "display_name": "Mistral 5 Flash",
+      "display_name": "Mistral 5 Flash (max)",
       "provider": "Mistral AI",
       "release_date": "2026-12-17",
       "license": "Mistral 5 Ecosystem Open Weight",
@@ -6156,7 +6156,7 @@
     },
     {
       "canonical_id": "mistral-5-nano-max",
-      "display_name": "Mistral 5 Nano",
+      "display_name": "Mistral 5 Nano (max)",
       "provider": "Mistral AI",
       "release_date": "2026-12-17",
       "license": "Mistral 5 Ecosystem Open Weight",
@@ -6203,7 +6203,9 @@
         "vals": [
           "Gemini Helium"
         ],
-        "epoch": []
+        "epoch": [
+          "Gemini Helium"
+        ]
       }
     },
     {
@@ -6999,7 +7001,7 @@
     },
     {
       "canonical_id": "anthropic-claude-opus-5-6-max",
-      "display_name": "Claude Opus 5.6 Max",
+      "display_name": "Claude Opus 5.6 (Max)",
       "provider": "Anthropic",
       "release_date": "2026-12-21",
       "license": "Proprietary",
@@ -7013,7 +7015,9 @@
         "artificial_analysis": [
           "Claude Opus 5.6 Max"
         ],
-        "epoch": [],
+        "epoch": [
+          "Claude Opus 5.6 (Max)"
+        ],
         "arena": [],
         "vals": [
           "Claude Opus 5.6"
@@ -7022,7 +7026,7 @@
     },
     {
       "canonical_id": "anthropic-claude-sonnet-5-6-max",
-      "display_name": "Claude Sonnet 5.6 Max",
+      "display_name": "Claude Sonnet 5.6 (Max)",
       "provider": "Anthropic",
       "release_date": "2026-12-21",
       "license": "Proprietary",
@@ -7036,7 +7040,9 @@
         "artificial_analysis": [
           "Claude Sonnet 5.6 Max"
         ],
-        "epoch": [],
+        "epoch": [
+          "Claude Sonnet 5.6 (Max)"
+        ],
         "arena": [],
         "vals": [
           "Claude Sonnet 5.6"

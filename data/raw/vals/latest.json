@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-22T04:39:16Z",
+  "fetched_at": "2026-12-23T03:51:43Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 157,
+  "model_count": 159,
   "models": [
     {
       "vals_model_name": "GPT-6.3 Astra",
@@ -234,6 +234,20 @@
       "first_seen": "2026-11-12"
     },
     {
+      "vals_model_name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "vals_index": 60.25,
+      "finance_agent": 57.84,
+      "legal_bench": 47.0,
+      "tax_agent": 34.95,
+      "vibe_code": 77.12,
+      "cost_per_test_usd": 0.88,
+      "first_seen": "2026-12-23",
+      "release_date": "2026-12-17",
+      "metadata_verified": true,
+      "context_window": 1048576
+    },
+    {
       "vals_model_name": "GPT-6.1 Terra (Max)",
       "provider": "OpenAI",
       "vals_index": 59.84,
@@ -254,6 +268,20 @@
       "vibe_code": 76.42,
       "cost_per_test_usd": 0.66,
       "first_seen": "2026-11-12"
+    },
+    {
+      "vals_model_name": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "vals_index": 58.87,
+      "finance_agent": 56.52,
+      "legal_bench": 45.92,
+      "tax_agent": 34.14,
+      "vibe_code": 75.35,
+      "cost_per_test_usd": 0.5,
+      "first_seen": "2026-12-23",
+      "release_date": "2026-12-17",
+      "metadata_verified": true,
+      "context_window": 1048576
     },
     {
       "vals_model_name": "Muse Ember (Max)",

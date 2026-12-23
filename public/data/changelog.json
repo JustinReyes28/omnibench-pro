@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-22T04:39:29Z",
+  "updated_at": "2026-12-23T03:51:54Z",
   "entries": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "type": "methodology_upgrade",
-      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 203 corroborated models (121 full 4/4 coverage, 82 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
+      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 203 corroborated models (123 full 4/4 coverage, 80 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
       "highlights": [
         "Replaced the previous fourth pillar with Epoch AI's IRT-calibrated Capabilities Index (ECI) and Benchmarking Hub domain scores (Coding, Math, Reasoning, Agentic, Knowledge).",
         "Default composite weighting: 30% Artificial Analysis v5.0 / 30% Epoch AI ECI / 25% Vals Enterprise Index / 15% Arena.ai Elo.",

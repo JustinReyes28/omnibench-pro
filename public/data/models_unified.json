@@ -1,28 +1,28 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-22T04:39:29Z",
+  "generated_at": "2026-12-23T03:51:54Z",
   "sources_metadata": {
     "artificial_analysis": {
-      "last_updated": "2026-12-22T04:39:15Z",
+      "last_updated": "2026-12-23T03:51:42Z",
       "status": "live",
       "url": "https://artificialanalysis.ai/",
       "methodology_url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
     },
     "epoch": {
-      "last_updated": "2026-12-22T04:39:16Z",
+      "last_updated": "2026-12-23T03:51:43Z",
       "release": "2026-12-21",
       "status": "live",
       "url": "https://epoch.ai/eci",
       "methodology_url": "https://epoch.ai/benchmarks/about"
     },
     "arena": {
-      "last_updated": "2026-12-22T04:39:18Z",
+      "last_updated": "2026-12-23T03:51:45Z",
       "status": "live",
       "url": "https://arena.ai/leaderboard",
       "hf_url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
     },
     "vals": {
-      "last_updated": "2026-12-22T04:39:16Z",
+      "last_updated": "2026-12-23T03:51:43Z",
       "status": "live",
       "url": "https://www.vals.ai/benchmarks",
       "methodology_url": "https://www.vals.ai/methodology"
@@ -91,7 +91,7 @@
       "capabilities": {
         "coding": 93.7,
         "reasoning": 97.2,
-        "agentic": 83.1,
+        "agentic": 83.0,
         "enterprise": 87.5,
         "chat": 98.7
       },
@@ -168,7 +168,7 @@
       "capabilities": {
         "coding": 97.6,
         "reasoning": 96.1,
-        "agentic": 84.4,
+        "agentic": 84.3,
         "enterprise": 85.8,
         "chat": 94.8
       },
@@ -317,12 +317,12 @@
         "aa": 95.2,
         "ep": 90.65,
         "ar": 88.64,
-        "va": 95.32
+        "va": 95.33
       },
       "capabilities": {
         "coding": 90.3,
         "reasoning": 90.0,
-        "agentic": 75.3,
+        "agentic": 75.2,
         "enterprise": 85.7,
         "chat": 88.4
       },
@@ -394,7 +394,7 @@
         "aa": 91.24,
         "ep": 92.39,
         "ar": 91.94,
-        "va": 94.53
+        "va": 94.54
       },
       "capabilities": {
         "coding": 90.5,
@@ -407,7 +407,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 92.51,
+        "unified_quality_score": 92.52,
         "coding_composite_score": 90.5,
         "enterprise_agent_score": 96.2,
         "value_efficiency_score": 48.58,
@@ -471,7 +471,7 @@
         "aa": 85.57,
         "ep": 90.13,
         "ar": 95.3,
-        "va": 93.44
+        "va": 93.45
       },
       "capabilities": {
         "coding": 91.0,
@@ -484,7 +484,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 90.36,
+        "unified_quality_score": 90.37,
         "coding_composite_score": 91.0,
         "enterprise_agent_score": 94.4,
         "value_efficiency_score": 44.13,
@@ -608,7 +608,7 @@
         "aa": 85.57,
         "ep": 87.06,
         "ar": 90.64,
-        "va": 92.24
+        "va": 92.25
       },
       "capabilities": {
         "coding": 90.9,
@@ -621,7 +621,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 88.44,
+        "unified_quality_score": 88.45,
         "coding_composite_score": 90.9,
         "enterprise_agent_score": 89.7,
         "value_efficiency_score": 34.82,
@@ -685,7 +685,7 @@
         "aa": 88.55,
         "ep": 85.8,
         "ar": 87.65,
-        "va": 90.95
+        "va": 90.96
       },
       "capabilities": {
         "coding": 88.3,
@@ -833,12 +833,12 @@
         "aa": 87.2,
         "ep": 87.81,
         "ar": 80.61,
-        "va": 87.07
+        "va": 87.1
       },
       "capabilities": {
         "coding": 83.0,
         "reasoning": 84.9,
-        "agentic": 69.1,
+        "agentic": 69.0,
         "enterprise": 78.9,
         "chat": 83.5
       },
@@ -846,10 +846,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 86.36,
+        "unified_quality_score": 86.37,
         "coding_composite_score": 83.0,
         "enterprise_agent_score": 78.9,
-        "value_efficiency_score": 36.82,
+        "value_efficiency_score": 36.83,
         "is_pareto_optimal": false
       }
     },
@@ -910,23 +910,23 @@
         "aa": 88.55,
         "ep": 89.48,
         "ar": 82.48,
-        "va": 81.69
+        "va": 81.73
       },
       "capabilities": {
         "coding": 88.8,
         "reasoning": 91.2,
         "agentic": 68.9,
-        "enterprise": 66.4,
+        "enterprise": 66.3,
         "chat": 77.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 86.2,
+        "unified_quality_score": 86.21,
         "coding_composite_score": 88.8,
-        "enterprise_agent_score": 66.4,
-        "value_efficiency_score": 35.29,
+        "enterprise_agent_score": 66.3,
+        "value_efficiency_score": 35.3,
         "is_pareto_optimal": false
       }
     },
@@ -987,7 +987,7 @@
         "aa": 95.2,
         "ep": 92.78,
         "ar": 43.65,
-        "va": 88.47
+        "va": 88.49
       },
       "capabilities": {
         "coding": 82.5,
@@ -1064,13 +1064,13 @@
         "aa": 79.34,
         "ep": 83.07,
         "ar": 92.38,
-        "va": 89.67
+        "va": 89.69
       },
       "capabilities": {
         "coding": 83.5,
         "reasoning": 83.2,
         "agentic": 88.7,
-        "enterprise": 88.8,
+        "enterprise": 88.9,
         "chat": 88.7
       },
       "composite": {
@@ -1079,7 +1079,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 85.0,
         "coding_composite_score": 83.5,
-        "enterprise_agent_score": 88.8,
+        "enterprise_agent_score": 88.9,
         "value_efficiency_score": 43.74,
         "is_pareto_optimal": false
       }
@@ -1141,23 +1141,23 @@
         "aa": 82.84,
         "ep": 82.55,
         "ar": 85.72,
-        "va": 88.91
+        "va": 88.94
       },
       "capabilities": {
         "coding": 89.3,
         "reasoning": 84.1,
-        "agentic": 86.2,
-        "enterprise": 86.3,
+        "agentic": 86.3,
+        "enterprise": 86.4,
         "chat": 83.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 84.7,
+        "unified_quality_score": 84.71,
         "coding_composite_score": 89.3,
-        "enterprise_agent_score": 86.3,
-        "value_efficiency_score": 33.08,
+        "enterprise_agent_score": 86.4,
+        "value_efficiency_score": 33.09,
         "is_pareto_optimal": false
       }
     },
@@ -1201,7 +1201,7 @@
         "aa": 91.24,
         "ep": null,
         "ar": null,
-        "va": 91.58
+        "va": 91.59
       },
       "capabilities": {
         "coding": 85.8,
@@ -1278,13 +1278,13 @@
         "aa": 80.9,
         "ep": 81.78,
         "ar": 81.2,
-        "va": 94.23
+        "va": 94.24
       },
       "capabilities": {
         "coding": 87.7,
         "reasoning": 83.2,
         "agentic": 85.5,
-        "enterprise": 87.8,
+        "enterprise": 87.9,
         "chat": 78.5
       },
       "composite": {
@@ -1293,7 +1293,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 84.54,
         "coding_composite_score": 87.7,
-        "enterprise_agent_score": 87.8,
+        "enterprise_agent_score": 87.9,
         "value_efficiency_score": 41.42,
         "is_pareto_optimal": false
       }
@@ -1355,7 +1355,7 @@
         "aa": 85.57,
         "ep": 88.73,
         "ar": 79.33,
-        "va": 79.56
+        "va": 79.61
       },
       "capabilities": {
         "coding": 86.8,
@@ -1368,10 +1368,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 84.08,
+        "unified_quality_score": 84.09,
         "coding_composite_score": 86.8,
         "enterprise_agent_score": 64.5,
-        "value_efficiency_score": 35.43,
+        "value_efficiency_score": 35.44,
         "is_pareto_optimal": false
       }
     },
@@ -1432,7 +1432,7 @@
         "aa": 85.57,
         "ep": 86.51,
         "ar": 82.68,
-        "va": 79.24
+        "va": 79.3
       },
       "capabilities": {
         "coding": 85.9,
@@ -1445,10 +1445,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 83.84,
+        "unified_quality_score": 83.85,
         "coding_composite_score": 85.9,
         "enterprise_agent_score": 68.9,
-        "value_efficiency_score": 43.14,
+        "value_efficiency_score": 43.15,
         "is_pareto_optimal": false
       }
     },
@@ -1509,7 +1509,7 @@
         "aa": 80.9,
         "ep": 79.06,
         "ar": 89.07,
-        "va": 87.53
+        "va": 87.56
       },
       "capabilities": {
         "coding": 84.6,
@@ -1522,10 +1522,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 83.23,
+        "unified_quality_score": 83.24,
         "coding_composite_score": 84.6,
         "enterprise_agent_score": 82.4,
-        "value_efficiency_score": 34.47,
+        "value_efficiency_score": 34.48,
         "is_pareto_optimal": false
       }
     },
@@ -1586,22 +1586,22 @@
         "aa": 77.79,
         "ep": 82.03,
         "ar": 86.35,
-        "va": 86.44
+        "va": 86.47
       },
       "capabilities": {
         "coding": 86.0,
         "reasoning": 79.4,
         "agentic": 82.2,
-        "enterprise": 83.8,
+        "enterprise": 83.9,
         "chat": 84.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 82.51,
+        "unified_quality_score": 82.52,
         "coding_composite_score": 86.0,
-        "enterprise_agent_score": 83.8,
+        "enterprise_agent_score": 83.9,
         "value_efficiency_score": 32.76,
         "is_pareto_optimal": false
       }
@@ -1663,7 +1663,7 @@
         "aa": 77.79,
         "ep": 81.07,
         "ar": 83.27,
-        "va": 89.4
+        "va": 89.42
       },
       "capabilities": {
         "coding": 79.7,
@@ -1806,7 +1806,7 @@
         "aa": 85.57,
         "ep": 86.16,
         "ar": 73.89,
-        "va": 77.54
+        "va": 77.6
       },
       "capabilities": {
         "coding": 81.5,
@@ -1819,10 +1819,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 81.99,
+        "unified_quality_score": 82.0,
         "coding_composite_score": 81.5,
         "enterprise_agent_score": 62.5,
-        "value_efficiency_score": 34.55,
+        "value_efficiency_score": 34.56,
         "is_pareto_optimal": false
       }
     },
@@ -1883,12 +1883,12 @@
         "aa": 77.79,
         "ep": 81.3,
         "ar": 75.68,
-        "va": 90.4
+        "va": 90.41
       },
       "capabilities": {
         "coding": 82.8,
         "reasoning": 78.2,
-        "agentic": 79.3,
+        "agentic": 79.4,
         "enterprise": 82.3,
         "chat": 74.5
       },
@@ -1960,7 +1960,7 @@
         "aa": 83.8,
         "ep": 83.75,
         "ar": 70.02,
-        "va": 79.77
+        "va": 79.82
       },
       "capabilities": {
         "coding": 77.0,
@@ -1973,10 +1973,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 80.71,
+        "unified_quality_score": 80.72,
         "coding_composite_score": 77.0,
         "enterprise_agent_score": 72.1,
-        "value_efficiency_score": 34.41,
+        "value_efficiency_score": 34.42,
         "is_pareto_optimal": false
       }
     },
@@ -2027,22 +2027,22 @@
         "aa": 85.57,
         "ep": null,
         "ar": 87.0,
-        "va": 81.69
+        "va": 81.73
       },
       "capabilities": {
         "coding": 80.5,
         "reasoning": 78.5,
         "agentic": 81.3,
-        "enterprise": 85.2,
+        "enterprise": 85.3,
         "chat": 81.6
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 80.66,
+        "unified_quality_score": 80.67,
         "coding_composite_score": 80.5,
-        "enterprise_agent_score": 85.2,
+        "enterprise_agent_score": 85.3,
         "value_efficiency_score": 46.34,
         "is_pareto_optimal": false
       }
@@ -2104,7 +2104,7 @@
         "aa": 80.9,
         "ep": 85.33,
         "ar": 75.25,
-        "va": 75.84
+        "va": 75.91
       },
       "capabilities": {
         "coding": 82.7,
@@ -2117,7 +2117,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 80.12,
+        "unified_quality_score": 80.13,
         "coding_composite_score": 82.7,
         "enterprise_agent_score": 60.4,
         "value_efficiency_score": 41.23,
@@ -2181,7 +2181,7 @@
         "aa": 83.8,
         "ep": 89.24,
         "ar": 45.89,
-        "va": 84.84
+        "va": 84.88
       },
       "capabilities": {
         "coding": 79.3,
@@ -2194,10 +2194,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 80.01,
+        "unified_quality_score": 80.02,
         "coding_composite_score": 79.3,
         "enterprise_agent_score": 70.0,
-        "value_efficiency_score": 60.17,
+        "value_efficiency_score": 60.18,
         "is_pareto_optimal": true
       }
     },
@@ -2258,23 +2258,23 @@
         "aa": 80.9,
         "ep": 87.42,
         "ar": 64.63,
-        "va": 72.11
+        "va": 72.03
       },
       "capabilities": {
         "coding": 73.1,
         "reasoning": 86.0,
-        "agentic": 47.9,
-        "enterprise": 58.2,
+        "agentic": 47.7,
+        "enterprise": 58.1,
         "chat": 70.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 78.22,
+        "unified_quality_score": 78.2,
         "coding_composite_score": 73.1,
-        "enterprise_agent_score": 58.2,
-        "value_efficiency_score": 32.96,
+        "enterprise_agent_score": 58.1,
+        "value_efficiency_score": 32.95,
         "is_pareto_optimal": false
       }
     },
@@ -2335,7 +2335,7 @@
         "aa": 72.97,
         "ep": 77.98,
         "ar": 82.01,
-        "va": 80.29
+        "va": 80.34
       },
       "capabilities": {
         "coding": 82.1,
@@ -2348,10 +2348,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.66,
+        "unified_quality_score": 77.67,
         "coding_composite_score": 82.1,
         "enterprise_agent_score": 77.6,
-        "value_efficiency_score": 30.57,
+        "value_efficiency_score": 30.58,
         "is_pareto_optimal": false
       }
     },
@@ -2412,7 +2412,7 @@
         "aa": 75.17,
         "ep": 78.28,
         "ar": 73.16,
-        "va": 81.97
+        "va": 82.01
       },
       "capabilities": {
         "coding": 76.3,
@@ -2425,7 +2425,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.5,
+        "unified_quality_score": 77.51,
         "coding_composite_score": 76.3,
         "enterprise_agent_score": 77.2,
         "value_efficiency_score": 33.05,
@@ -2489,23 +2489,23 @@
         "aa": 77.79,
         "ep": 84.21,
         "ar": 69.54,
-        "va": 73.3
+        "va": 73.21
       },
       "capabilities": {
         "coding": 74.6,
         "reasoning": 80.9,
         "agentic": 53.8,
-        "enterprise": 58.3,
+        "enterprise": 58.2,
         "chat": 65.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.36,
+        "unified_quality_score": 77.33,
         "coding_composite_score": 74.6,
-        "enterprise_agent_score": 58.3,
-        "value_efficiency_score": 39.81,
+        "enterprise_agent_score": 58.2,
+        "value_efficiency_score": 39.79,
         "is_pareto_optimal": false
       }
     },
@@ -2566,7 +2566,7 @@
         "aa": 73.82,
         "ep": 75.75,
         "ar": 78.8,
-        "va": 82.32
+        "va": 82.35
       },
       "capabilities": {
         "coding": 81.2,
@@ -2579,7 +2579,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.27,
+        "unified_quality_score": 77.28,
         "coding_composite_score": 81.2,
         "enterprise_agent_score": 79.4,
         "value_efficiency_score": 31.62,
@@ -2713,23 +2713,23 @@
         "aa": 73.82,
         "ep": 85.16,
         "ar": 73.57,
-        "va": 73.07
+        "va": 72.99
       },
       "capabilities": {
         "coding": 81.6,
         "reasoning": 83.5,
         "agentic": 74.5,
-        "enterprise": 70.4,
+        "enterprise": 70.3,
         "chat": 75.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.0,
+        "unified_quality_score": 76.98,
         "coding_composite_score": 81.6,
-        "enterprise_agent_score": 70.4,
-        "value_efficiency_score": 44.89,
+        "enterprise_agent_score": 70.3,
+        "value_efficiency_score": 44.88,
         "is_pareto_optimal": false
       }
     },
@@ -2861,12 +2861,12 @@
         "aa": 72.05,
         "ep": 76.14,
         "ar": 77.64,
-        "va": 78.74
+        "va": 78.79
       },
       "capabilities": {
         "coding": 78.1,
         "reasoning": 74.1,
-        "agentic": 75.3,
+        "agentic": 75.4,
         "enterprise": 76.3,
         "chat": 78.9
       },
@@ -2874,7 +2874,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 75.79,
+        "unified_quality_score": 75.8,
         "coding_composite_score": 78.1,
         "enterprise_agent_score": 76.3,
         "value_efficiency_score": 29.84,
@@ -2928,7 +2928,7 @@
         "aa": 72.05,
         "ep": null,
         "ar": 84.11,
-        "va": 84.0
+        "va": 84.04
       },
       "capabilities": {
         "coding": 74.6,
@@ -2941,10 +2941,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 75.66,
+        "unified_quality_score": 75.67,
         "coding_composite_score": 74.6,
         "enterprise_agent_score": 83.6,
-        "value_efficiency_score": 34.16,
+        "value_efficiency_score": 34.17,
         "is_pareto_optimal": false
       }
     },
@@ -3005,12 +3005,12 @@
         "aa": 63.7,
         "ep": 72.85,
         "ar": 88.92,
-        "va": 81.01
+        "va": 81.06
       },
       "capabilities": {
         "coding": 73.4,
         "reasoning": 72.6,
-        "agentic": 75.7,
+        "agentic": 75.8,
         "enterprise": 80.1,
         "chat": 82.0
       },
@@ -3018,10 +3018,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 74.56,
+        "unified_quality_score": 74.57,
         "coding_composite_score": 73.4,
         "enterprise_agent_score": 80.1,
-        "value_efficiency_score": 34.55,
+        "value_efficiency_score": 34.56,
         "is_pareto_optimal": false
       }
     },
@@ -3148,12 +3148,12 @@
         "aa": 68.02,
         "ep": 78.67,
         "ar": 70.21,
-        "va": 75.32
+        "va": 75.39
       },
       "capabilities": {
         "coding": 75.3,
         "reasoning": 72.7,
-        "agentic": 73.1,
+        "agentic": 73.2,
         "enterprise": 74.0,
         "chat": 74.1
       },
@@ -3161,7 +3161,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 73.37,
+        "unified_quality_score": 73.39,
         "coding_composite_score": 75.3,
         "enterprise_agent_score": 74.0,
         "value_efficiency_score": 31.04,
@@ -3225,100 +3225,23 @@
         "aa": 70.64,
         "ep": 84.21,
         "ar": 65.35,
-        "va": 68.27
+        "va": 68.04
       },
       "capabilities": {
         "coding": 77.9,
         "reasoning": 77.6,
-        "agentic": 40.7,
-        "enterprise": 45.2,
+        "agentic": 40.6,
+        "enterprise": 45.0,
         "chat": 62.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 73.33,
+        "unified_quality_score": 73.27,
         "coding_composite_score": 77.9,
-        "enterprise_agent_score": 45.2,
-        "value_efficiency_score": 42.75,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "openai-gpt-6-sol-max",
-      "display_name": "GPT-6 Sol (Max)",
-      "provider": "OpenAI",
-      "release_date": "2026-08-22",
-      "license": "Proprietary",
-      "is_open_weights": false,
-      "context_window": 1050000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 2.5,
-        "output_per_1m_usd": 10.0,
-        "blended_per_1m_usd": 4.38
-      },
-      "performance": {
-        "output_tokens_per_sec": 79.0,
-        "ttft_seconds": 0.98
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 46.5,
-          "coding_index": 56.8,
-          "math_index": 65.4
-        },
-        "epoch": {
-          "eci": 163.79,
-          "eci_ci_low": 161.42,
-          "eci_ci_high": 166.43,
-          "coding_eci": 162.2,
-          "math_eci": 164.55,
-          "reasoning_eci": 163.65,
-          "agentic_eci": 163.52,
-          "knowledge_eci": 163.87,
-          "benchmarks_evaluated": 22
-        },
-        "arena": {
-          "text_elo": 1457,
-          "text_ci_lower": 1452,
-          "text_ci_upper": 1463,
-          "coding_elo": 1521,
-          "vision_elo": 1233,
-          "votes": 20430
-        },
-        "vals": {
-          "vals_index": 57.67,
-          "finance_agent": 57.2,
-          "legal_bench": 35.8,
-          "tax_agent": 19.8,
-          "vibe_code": 80.67,
-          "cost_per_test_usd": 4.1
-        }
-      },
-      "normalized_pillars": {
-        "aa": 72.97,
-        "ep": 77.16,
-        "ar": 72.48,
-        "va": 68.63
-      },
-      "capabilities": {
-        "coding": 78.9,
-        "reasoning": 77.5,
-        "agentic": 60.8,
-        "enterprise": 56.6,
-        "chat": 67.5
-      },
-      "composite": {
-        "sources_present": 4,
-        "coverage_ratio": 1.0,
-        "provisional_ranking": false,
-        "unified_quality_score": 73.07,
-        "coding_composite_score": 78.9,
-        "enterprise_agent_score": 56.6,
-        "value_efficiency_score": 37.6,
+        "enterprise_agent_score": 45.0,
+        "value_efficiency_score": 42.72,
         "is_pareto_optimal": false
       }
     },
@@ -3379,12 +3302,12 @@
         "aa": 66.32,
         "ep": 73.15,
         "ar": 67.06,
-        "va": 84.51
+        "va": 84.55
       },
       "capabilities": {
         "coding": 71.3,
         "reasoning": 68.7,
-        "agentic": 74.9,
+        "agentic": 75.0,
         "enterprise": 76.6,
         "chat": 68.4
       },
@@ -3392,10 +3315,87 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 73.03,
+        "unified_quality_score": 73.04,
         "coding_composite_score": 71.3,
         "enterprise_agent_score": 76.6,
-        "value_efficiency_score": 35.78,
+        "value_efficiency_score": 35.79,
+        "is_pareto_optimal": false
+      }
+    },
+    {
+      "id": "openai-gpt-6-sol-max",
+      "display_name": "GPT-6 Sol (Max)",
+      "provider": "OpenAI",
+      "release_date": "2026-08-22",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1050000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 2.5,
+        "output_per_1m_usd": 10.0,
+        "blended_per_1m_usd": 4.38
+      },
+      "performance": {
+        "output_tokens_per_sec": 79.0,
+        "ttft_seconds": 0.98
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 46.5,
+          "coding_index": 56.8,
+          "math_index": 65.4
+        },
+        "epoch": {
+          "eci": 163.79,
+          "eci_ci_low": 161.42,
+          "eci_ci_high": 166.43,
+          "coding_eci": 162.2,
+          "math_eci": 164.55,
+          "reasoning_eci": 163.65,
+          "agentic_eci": 163.52,
+          "knowledge_eci": 163.87,
+          "benchmarks_evaluated": 22
+        },
+        "arena": {
+          "text_elo": 1457,
+          "text_ci_lower": 1452,
+          "text_ci_upper": 1463,
+          "coding_elo": 1521,
+          "vision_elo": 1233,
+          "votes": 20430
+        },
+        "vals": {
+          "vals_index": 57.67,
+          "finance_agent": 57.2,
+          "legal_bench": 35.8,
+          "tax_agent": 19.8,
+          "vibe_code": 80.67,
+          "cost_per_test_usd": 4.1
+        }
+      },
+      "normalized_pillars": {
+        "aa": 72.97,
+        "ep": 77.16,
+        "ar": 72.48,
+        "va": 68.4
+      },
+      "capabilities": {
+        "coding": 78.9,
+        "reasoning": 77.5,
+        "agentic": 60.7,
+        "enterprise": 56.5,
+        "chat": 67.5
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 73.01,
+        "coding_composite_score": 78.9,
+        "enterprise_agent_score": 56.5,
+        "value_efficiency_score": 37.57,
         "is_pareto_optimal": false
       }
     },
@@ -3456,23 +3456,23 @@
         "aa": 68.02,
         "ep": 71.52,
         "ar": 80.87,
-        "va": 75.84
+        "va": 75.91
       },
       "capabilities": {
         "coding": 77.7,
         "reasoning": 73.8,
         "agentic": 69.8,
-        "enterprise": 71.6,
+        "enterprise": 71.7,
         "chat": 75.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 72.95,
+        "unified_quality_score": 72.97,
         "coding_composite_score": 77.7,
-        "enterprise_agent_score": 71.6,
-        "value_efficiency_score": 39.62,
+        "enterprise_agent_score": 71.7,
+        "value_efficiency_score": 39.63,
         "is_pareto_optimal": false
       }
     },
@@ -3533,23 +3533,23 @@
         "aa": 72.05,
         "ep": 80.59,
         "ar": 57.84,
-        "va": 67.4
+        "va": 67.18
       },
       "capabilities": {
         "coding": 72.1,
         "reasoning": 76.2,
         "agentic": 49.0,
-        "enterprise": 53.0,
+        "enterprise": 52.9,
         "chat": 55.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 71.32,
+        "unified_quality_score": 71.26,
         "coding_composite_score": 72.1,
-        "enterprise_agent_score": 53.0,
-        "value_efficiency_score": 36.7,
+        "enterprise_agent_score": 52.9,
+        "value_efficiency_score": 36.67,
         "is_pareto_optimal": false
       }
     },
@@ -3681,23 +3681,23 @@
         "aa": 66.65,
         "ep": 74.0,
         "ar": 82.16,
-        "va": 64.49
+        "va": 64.28
       },
       "capabilities": {
         "coding": 77.3,
         "reasoning": 71.2,
-        "agentic": 48.2,
-        "enterprise": 53.8,
+        "agentic": 48.0,
+        "enterprise": 53.7,
         "chat": 75.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 70.64,
+        "unified_quality_score": 70.59,
         "coding_composite_score": 77.3,
-        "enterprise_agent_score": 53.8,
-        "value_efficiency_score": 32.73,
+        "enterprise_agent_score": 53.7,
+        "value_efficiency_score": 32.71,
         "is_pareto_optimal": false
       }
     },
@@ -3824,23 +3824,23 @@
         "aa": 68.02,
         "ep": 79.41,
         "ar": 54.64,
-        "va": 61.5
+        "va": 61.3
       },
       "capabilities": {
         "coding": 62.8,
         "reasoning": 76.3,
-        "agentic": 39.6,
-        "enterprise": 49.7,
+        "agentic": 39.5,
+        "enterprise": 49.6,
         "chat": 62.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 67.8,
+        "unified_quality_score": 67.75,
         "coding_composite_score": 62.8,
-        "enterprise_agent_score": 49.7,
-        "value_efficiency_score": 28.57,
+        "enterprise_agent_score": 49.6,
+        "value_efficiency_score": 28.55,
         "is_pareto_optimal": false
       }
     },
@@ -3894,7 +3894,7 @@
         "aa": 62.43,
         "ep": 68.24,
         "ar": null,
-        "va": 77.04
+        "va": 77.11
       },
       "capabilities": {
         "coding": 66.9,
@@ -3907,10 +3907,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 67.69,
+        "unified_quality_score": 67.71,
         "coding_composite_score": 66.9,
         "enterprise_agent_score": 73.5,
-        "value_efficiency_score": 39.95,
+        "value_efficiency_score": 39.97,
         "is_pareto_optimal": false
       }
     },
@@ -3961,7 +3961,7 @@
         "aa": 68.02,
         "ep": null,
         "ar": 59.31,
-        "va": 77.9
+        "va": 77.96
       },
       "capabilities": {
         "coding": 68.4,
@@ -3974,7 +3974,7 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 67.41,
+        "unified_quality_score": 67.42,
         "coding_composite_score": 68.4,
         "enterprise_agent_score": 79.5,
         "value_efficiency_score": 44.99,
@@ -4031,12 +4031,12 @@
         "aa": 59.03,
         "ep": 69.99,
         "ar": null,
-        "va": 77.3
+        "va": 77.36
       },
       "capabilities": {
         "coding": 65.6,
         "reasoning": 67.0,
-        "agentic": 71.2,
+        "agentic": 71.3,
         "enterprise": 72.0,
         "chat": 61.1
       },
@@ -4044,7 +4044,7 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 67.21,
+        "unified_quality_score": 67.22,
         "coding_composite_score": 65.6,
         "enterprise_agent_score": 72.0,
         "value_efficiency_score": 99.5,
@@ -4108,23 +4108,23 @@
         "aa": 60.87,
         "ep": 72.04,
         "ar": 58.92,
-        "va": 66.99
+        "va": 66.77
       },
       "capabilities": {
         "coding": 64.6,
         "reasoning": 66.4,
         "agentic": 66.1,
-        "enterprise": 66.0,
+        "enterprise": 65.8,
         "chat": 65.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 65.46,
+        "unified_quality_score": 65.4,
         "coding_composite_score": 64.6,
-        "enterprise_agent_score": 66.0,
-        "value_efficiency_score": 29.02,
+        "enterprise_agent_score": 65.8,
+        "value_efficiency_score": 28.99,
         "is_pareto_optimal": false
       }
     },
@@ -4234,7 +4234,7 @@
         "aa": 60.87,
         "ep": null,
         "ar": null,
-        "va": 76.57
+        "va": 76.64
       },
       "capabilities": {
         "coding": 65.4,
@@ -4247,10 +4247,10 @@
         "sources_present": 2,
         "coverage_ratio": 0.5,
         "provisional_ranking": false,
-        "unified_quality_score": 64.86,
+        "unified_quality_score": 64.88,
         "coding_composite_score": 65.4,
         "enterprise_agent_score": 71.7,
-        "value_efficiency_score": 50.68,
+        "value_efficiency_score": 50.69,
         "is_pareto_optimal": false
       }
     },
@@ -4443,23 +4443,23 @@
         "aa": 53.65,
         "ep": 62.38,
         "ar": 79.08,
-        "va": 67.92
+        "va": 67.69
       },
       "capabilities": {
         "coding": 67.8,
         "reasoning": 62.4,
-        "agentic": 62.3,
-        "enterprise": 63.5,
+        "agentic": 62.1,
+        "enterprise": 63.3,
         "chat": 70.5
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 63.65,
+        "unified_quality_score": 63.59,
         "coding_composite_score": 67.8,
-        "enterprise_agent_score": 63.5,
-        "value_efficiency_score": 34.86,
+        "enterprise_agent_score": 63.3,
+        "value_efficiency_score": 34.83,
         "is_pareto_optimal": false
       }
     },
@@ -4510,23 +4510,100 @@
         "aa": 60.02,
         "ep": null,
         "ar": 75.52,
-        "va": 65.9
+        "va": 65.69
       },
       "capabilities": {
         "coding": 69.3,
         "reasoning": 61.5,
-        "agentic": 60.4,
-        "enterprise": 61.9,
+        "agentic": 60.3,
+        "enterprise": 61.8,
         "chat": 76.4
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 63.61,
+        "unified_quality_score": 63.54,
         "coding_composite_score": 69.3,
-        "enterprise_agent_score": 61.9,
-        "value_efficiency_score": 37.8,
+        "enterprise_agent_score": 61.8,
+        "value_efficiency_score": 37.76,
+        "is_pareto_optimal": false
+      }
+    },
+    {
+      "id": "mistral-5-flash-max",
+      "display_name": "Mistral 5 Flash",
+      "provider": "Mistral AI",
+      "release_date": "2026-12-17",
+      "license": "Mistral 5 Ecosystem Open Weight",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 0.249,
+        "output_per_1m_usd": 1.245,
+        "blended_per_1m_usd": 0.498
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 31.37
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 37.0,
+          "coding_index": 44.8,
+          "math_index": 49.6
+        },
+        "epoch": {
+          "eci": 160.2,
+          "eci_ci_low": 157.77,
+          "eci_ci_high": 162.98,
+          "coding_eci": null,
+          "math_eci": 159.97,
+          "reasoning_eci": 159.95,
+          "agentic_eci": null,
+          "knowledge_eci": 158.12,
+          "benchmarks_evaluated": 7
+        },
+        "arena": {
+          "text_elo": 1403,
+          "text_ci_lower": 1392,
+          "text_ci_upper": 1415,
+          "coding_elo": 1443,
+          "vision_elo": 1232,
+          "votes": 3501
+        },
+        "vals": {
+          "vals_index": 60.25,
+          "finance_agent": 57.84,
+          "legal_bench": 47.0,
+          "tax_agent": 34.95,
+          "vibe_code": 77.12,
+          "cost_per_test_usd": 0.88
+        }
+      },
+      "normalized_pillars": {
+        "aa": 59.03,
+        "ep": 69.79,
+        "ar": 42.25,
+        "va": 74.11
+      },
+      "capabilities": {
+        "coding": 59.3,
+        "reasoning": 65.8,
+        "agentic": 64.9,
+        "enterprise": 69.3,
+        "chat": 47.0
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 63.51,
+        "coding_composite_score": 59.3,
+        "enterprise_agent_score": 69.3,
+        "value_efficiency_score": 50.05,
         "is_pareto_optimal": false
       }
     },
@@ -4587,23 +4664,23 @@
         "aa": 59.54,
         "ep": 65.76,
         "ar": 63.88,
-        "va": 65.12
+        "va": 64.91
       },
       "capabilities": {
         "coding": 67.7,
         "reasoning": 62.9,
         "agentic": 65.5,
-        "enterprise": 63.6,
+        "enterprise": 63.5,
         "chat": 63.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 63.45,
+        "unified_quality_score": 63.4,
         "coding_composite_score": 67.7,
-        "enterprise_agent_score": 63.6,
-        "value_efficiency_score": 24.98,
+        "enterprise_agent_score": 63.5,
+        "value_efficiency_score": 24.96,
         "is_pareto_optimal": false
       }
     },
@@ -4664,12 +4741,12 @@
         "aa": 50.53,
         "ep": 66.17,
         "ar": 67.82,
-        "va": 72.69
+        "va": 72.61
       },
       "capabilities": {
         "coding": 67.8,
         "reasoning": 63.3,
-        "agentic": 65.8,
+        "agentic": 65.7,
         "enterprise": 68.0,
         "chat": 65.5
       },
@@ -4677,10 +4754,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 63.36,
+        "unified_quality_score": 63.34,
         "coding_composite_score": 67.8,
         "enterprise_agent_score": 68.0,
-        "value_efficiency_score": 64.27,
+        "value_efficiency_score": 64.25,
         "is_pareto_optimal": false
       }
     },
@@ -4741,23 +4818,23 @@
         "aa": 58.18,
         "ep": 68.6,
         "ar": 74.28,
-        "va": 56.26
+        "va": 56.09
       },
       "capabilities": {
-        "coding": 70.9,
+        "coding": 70.8,
         "reasoning": 66.1,
-        "agentic": 41.7,
-        "enterprise": 46.9,
+        "agentic": 41.6,
+        "enterprise": 46.8,
         "chat": 67.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 63.24,
-        "coding_composite_score": 70.9,
-        "enterprise_agent_score": 46.9,
-        "value_efficiency_score": 31.63,
+        "unified_quality_score": 63.2,
+        "coding_composite_score": 70.8,
+        "enterprise_agent_score": 46.8,
+        "value_efficiency_score": 31.61,
         "is_pareto_optimal": false
       }
     },
@@ -4818,23 +4895,23 @@
         "aa": 50.53,
         "ep": 60.8,
         "ar": 78.26,
-        "va": 70.18
+        "va": 69.94
       },
       "capabilities": {
-        "coding": 67.6,
+        "coding": 67.5,
         "reasoning": 58.7,
-        "agentic": 63.2,
-        "enterprise": 65.4,
+        "agentic": 63.1,
+        "enterprise": 65.2,
         "chat": 69.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 62.68,
-        "coding_composite_score": 67.6,
-        "enterprise_agent_score": 65.4,
-        "value_efficiency_score": 47.06,
+        "unified_quality_score": 62.62,
+        "coding_composite_score": 67.5,
+        "enterprise_agent_score": 65.2,
+        "value_efficiency_score": 47.02,
         "is_pareto_optimal": false
       }
     },
@@ -4895,23 +4972,23 @@
         "aa": 55.7,
         "ep": 67.46,
         "ar": 56.95,
-        "va": 67.65
+        "va": 67.42
       },
       "capabilities": {
         "coding": 58.4,
         "reasoning": 61.8,
         "agentic": 65.2,
-        "enterprise": 64.6,
+        "enterprise": 64.5,
         "chat": 63.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 62.4,
+        "unified_quality_score": 62.35,
         "coding_composite_score": 58.4,
-        "enterprise_agent_score": 64.6,
-        "value_efficiency_score": 28.37,
+        "enterprise_agent_score": 64.5,
+        "value_efficiency_score": 28.35,
         "is_pareto_optimal": false
       }
     },
@@ -4972,23 +5049,23 @@
         "aa": 53.65,
         "ep": 69.27,
         "ar": 58.51,
-        "va": 66.81
+        "va": 66.6
       },
       "capabilities": {
         "coding": 67.7,
         "reasoning": 65.2,
-        "agentic": 65.4,
-        "enterprise": 62.9,
+        "agentic": 65.3,
+        "enterprise": 62.8,
         "chat": 59.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 62.35,
+        "unified_quality_score": 62.3,
         "coding_composite_score": 67.7,
-        "enterprise_agent_score": 62.9,
-        "value_efficiency_score": 38.23,
+        "enterprise_agent_score": 62.8,
+        "value_efficiency_score": 38.2,
         "is_pareto_optimal": false
       }
     },
@@ -5049,23 +5126,23 @@
         "aa": 54.98,
         "ep": 58.54,
         "ar": 88.08,
-        "va": 59.91
+        "va": 59.73
       },
       "capabilities": {
-        "coding": 69.2,
+        "coding": 69.1,
         "reasoning": 57.1,
         "agentic": 60.7,
-        "enterprise": 58.7,
+        "enterprise": 58.6,
         "chat": 74.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 62.25,
-        "coding_composite_score": 69.2,
-        "enterprise_agent_score": 58.7,
-        "value_efficiency_score": 24.51,
+        "unified_quality_score": 62.2,
+        "coding_composite_score": 69.1,
+        "enterprise_agent_score": 58.6,
+        "value_efficiency_score": 24.49,
         "is_pareto_optimal": false
       }
     },
@@ -5116,23 +5193,23 @@
         "aa": 66.32,
         "ep": null,
         "ar": 59.78,
-        "va": 63.31
+        "va": 63.11
       },
       "capabilities": {
         "coding": 69.2,
         "reasoning": 66.4,
-        "agentic": 37.4,
-        "enterprise": 41.6,
+        "agentic": 37.3,
+        "enterprise": 41.5,
         "chat": 57.9
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 62.18,
+        "unified_quality_score": 62.12,
         "coding_composite_score": 69.2,
-        "enterprise_agent_score": 41.6,
-        "value_efficiency_score": 36.25,
+        "enterprise_agent_score": 41.5,
+        "value_efficiency_score": 36.22,
         "is_pareto_optimal": false
       }
     },
@@ -5193,23 +5270,23 @@
         "aa": 57.93,
         "ep": 58.98,
         "ar": 75.01,
-        "va": 63.31
+        "va": 63.11
       },
       "capabilities": {
         "coding": 66.2,
         "reasoning": 59.2,
-        "agentic": 64.1,
-        "enterprise": 62.1,
+        "agentic": 64.0,
+        "enterprise": 62.0,
         "chat": 72.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 62.15,
+        "unified_quality_score": 62.1,
         "coding_composite_score": 66.2,
-        "enterprise_agent_score": 62.1,
-        "value_efficiency_score": 24.47,
+        "enterprise_agent_score": 62.0,
+        "value_efficiency_score": 24.45,
         "is_pareto_optimal": false
       }
     },
@@ -5336,23 +5413,23 @@
         "aa": 55.7,
         "ep": 69.57,
         "ar": 65.66,
-        "va": 57.97
+        "va": 57.8
       },
       "capabilities": {
         "coding": 65.2,
         "reasoning": 66.9,
-        "agentic": 52.6,
-        "enterprise": 48.7,
+        "agentic": 52.5,
+        "enterprise": 48.6,
         "chat": 69.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 61.92,
+        "unified_quality_score": 61.88,
         "coding_composite_score": 65.2,
-        "enterprise_agent_score": 48.7,
-        "value_efficiency_score": 27.11,
+        "enterprise_agent_score": 48.6,
+        "value_efficiency_score": 27.09,
         "is_pareto_optimal": false
       }
     },
@@ -5413,23 +5490,23 @@
         "aa": 57.33,
         "ep": 64.13,
         "ar": 50.22,
-        "va": 70.36
+        "va": 70.12
       },
       "capabilities": {
         "coding": 59.9,
         "reasoning": 63.2,
-        "agentic": 64.2,
-        "enterprise": 65.7,
+        "agentic": 64.1,
+        "enterprise": 65.5,
         "chat": 51.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 61.56,
+        "unified_quality_score": 61.5,
         "coding_composite_score": 59.9,
-        "enterprise_agent_score": 65.7,
-        "value_efficiency_score": 62.44,
+        "enterprise_agent_score": 65.5,
+        "value_efficiency_score": 62.38,
         "is_pareto_optimal": false
       }
     },
@@ -5483,23 +5560,23 @@
         "aa": 59.03,
         "ep": 62.75,
         "ar": null,
-        "va": 64.14
+        "va": 63.94
       },
       "capabilities": {
         "coding": 63.4,
         "reasoning": 62.4,
-        "agentic": 58.1,
-        "enterprise": 60.4,
+        "agentic": 58.0,
+        "enterprise": 60.3,
         "chat": 57.1
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 61.12,
+        "unified_quality_score": 61.06,
         "coding_composite_score": 63.4,
-        "enterprise_agent_score": 60.4,
-        "value_efficiency_score": 33.38,
+        "enterprise_agent_score": 60.3,
+        "value_efficiency_score": 33.35,
         "is_pareto_optimal": false
       }
     },
@@ -5560,23 +5637,23 @@
         "aa": 48.41,
         "ep": 64.62,
         "ar": 84.48,
-        "va": 57.73
+        "va": 57.56
       },
       "capabilities": {
         "coding": 64.3,
         "reasoning": 60.5,
-        "agentic": 55.1,
-        "enterprise": 56.0,
+        "agentic": 55.0,
+        "enterprise": 55.8,
         "chat": 77.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 61.01,
+        "unified_quality_score": 60.97,
         "coding_composite_score": 64.3,
-        "enterprise_agent_score": 56.0,
-        "value_efficiency_score": 36.66,
+        "enterprise_agent_score": 55.8,
+        "value_efficiency_score": 36.64,
         "is_pareto_optimal": false
       }
     },
@@ -5637,23 +5714,23 @@
         "aa": 50.53,
         "ep": 70.25,
         "ar": 48.74,
-        "va": 69.19
+        "va": 68.95
       },
       "capabilities": {
         "coding": 60.5,
         "reasoning": 64.5,
-        "agentic": 64.7,
-        "enterprise": 65.5,
+        "agentic": 64.5,
+        "enterprise": 65.3,
         "chat": 57.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 60.84,
+        "unified_quality_score": 60.78,
         "coding_composite_score": 60.5,
-        "enterprise_agent_score": 65.5,
-        "value_efficiency_score": 39.15,
+        "enterprise_agent_score": 65.3,
+        "value_efficiency_score": 39.12,
         "is_pareto_optimal": false
       }
     },
@@ -5714,23 +5791,23 @@
         "aa": 55.7,
         "ep": 67.74,
         "ar": 53.68,
-        "va": 62.8
+        "va": 62.6
       },
       "capabilities": {
         "coding": 68.5,
         "reasoning": 63.1,
-        "agentic": 67.3,
-        "enterprise": 63.9,
+        "agentic": 67.2,
+        "enterprise": 63.8,
         "chat": 57.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 60.78,
+        "unified_quality_score": 60.73,
         "coding_composite_score": 68.5,
-        "enterprise_agent_score": 63.9,
-        "value_efficiency_score": 37.27,
+        "enterprise_agent_score": 63.8,
+        "value_efficiency_score": 37.24,
         "is_pareto_optimal": false
       }
     },
@@ -5857,23 +5934,23 @@
         "aa": 61.72,
         "ep": 55.19,
         "ar": 55.9,
-        "va": 68.63
+        "va": 68.4
       },
       "capabilities": {
         "coding": 66.5,
         "reasoning": 59.1,
-        "agentic": 67.8,
-        "enterprise": 65.3,
+        "agentic": 67.9,
+        "enterprise": 65.2,
         "chat": 53.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 60.62,
+        "unified_quality_score": 60.56,
         "coding_composite_score": 66.5,
-        "enterprise_agent_score": 65.3,
-        "value_efficiency_score": 29.7,
+        "enterprise_agent_score": 65.2,
+        "value_efficiency_score": 29.67,
         "is_pareto_optimal": false
       }
     },
@@ -5993,23 +6070,23 @@
         "aa": 55.7,
         "ep": 61.82,
         "ar": null,
-        "va": 65.57
+        "va": 65.36
       },
       "capabilities": {
-        "coding": 53.6,
+        "coding": 53.5,
         "reasoning": 58.7,
-        "agentic": 60.2,
-        "enterprise": 61.6,
+        "agentic": 60.1,
+        "enterprise": 61.4,
         "chat": 56.8
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 60.09,
-        "coding_composite_score": 53.6,
-        "enterprise_agent_score": 61.6,
-        "value_efficiency_score": 40.44,
+        "unified_quality_score": 60.03,
+        "coding_composite_score": 53.5,
+        "enterprise_agent_score": 61.4,
+        "value_efficiency_score": 40.4,
         "is_pareto_optimal": false
       }
     },
@@ -6070,23 +6147,23 @@
         "aa": 51.39,
         "ep": 62.1,
         "ar": 69.85,
-        "va": 60.77
+        "va": 60.58
       },
       "capabilities": {
         "coding": 66.9,
         "reasoning": 59.8,
-        "agentic": 63.1,
-        "enterprise": 62.7,
+        "agentic": 63.0,
+        "enterprise": 62.5,
         "chat": 62.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.72,
+        "unified_quality_score": 59.67,
         "coding_composite_score": 66.9,
-        "enterprise_agent_score": 62.7,
-        "value_efficiency_score": 33.45,
+        "enterprise_agent_score": 62.5,
+        "value_efficiency_score": 33.43,
         "is_pareto_optimal": false
       }
     },
@@ -6147,23 +6224,23 @@
         "aa": 49.47,
         "ep": 65.16,
         "ar": 83.59,
-        "va": 50.6
+        "va": 50.47
       },
       "capabilities": {
-        "coding": 65.5,
+        "coding": 65.4,
         "reasoning": 60.7,
-        "agentic": 53.1,
-        "enterprise": 50.2,
+        "agentic": 53.0,
+        "enterprise": 50.1,
         "chat": 73.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.58,
-        "coding_composite_score": 65.5,
-        "enterprise_agent_score": 50.2,
-        "value_efficiency_score": 30.54,
+        "unified_quality_score": 59.55,
+        "coding_composite_score": 65.4,
+        "enterprise_agent_score": 50.1,
+        "value_efficiency_score": 30.52,
         "is_pareto_optimal": false
       }
     },
@@ -6224,23 +6301,23 @@
         "aa": 53.65,
         "ep": 59.19,
         "ar": 62.52,
-        "va": 65.31
+        "va": 65.1
       },
       "capabilities": {
-        "coding": 65.3,
+        "coding": 65.2,
         "reasoning": 58.0,
-        "agentic": 60.5,
-        "enterprise": 61.3,
+        "agentic": 60.4,
+        "enterprise": 61.1,
         "chat": 56.5
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.56,
-        "coding_composite_score": 65.3,
-        "enterprise_agent_score": 61.3,
-        "value_efficiency_score": 31.79,
+        "unified_quality_score": 59.51,
+        "coding_composite_score": 65.2,
+        "enterprise_agent_score": 61.1,
+        "value_efficiency_score": 31.76,
         "is_pareto_optimal": false
       }
     },
@@ -6301,23 +6378,23 @@
         "aa": 45.99,
         "ep": 65.0,
         "ar": 79.72,
-        "va": 56.88
+        "va": 56.71
       },
       "capabilities": {
         "coding": 64.2,
         "reasoning": 59.9,
-        "agentic": 59.6,
-        "enterprise": 57.3,
+        "agentic": 59.5,
+        "enterprise": 57.1,
         "chat": 74.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.48,
+        "unified_quality_score": 59.43,
         "coding_composite_score": 64.2,
-        "enterprise_agent_score": 57.3,
-        "value_efficiency_score": 36.43,
+        "enterprise_agent_score": 57.1,
+        "value_efficiency_score": 36.4,
         "is_pareto_optimal": false
       }
     },
@@ -6378,93 +6455,23 @@
         "aa": 55.7,
         "ep": 57.01,
         "ar": 64.04,
-        "va": 63.89
+        "va": 63.68
       },
       "capabilities": {
         "coding": 67.1,
         "reasoning": 58.8,
         "agentic": 66.7,
-        "enterprise": 66.0,
+        "enterprise": 65.8,
         "chat": 63.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.39,
+        "unified_quality_score": 59.34,
         "coding_composite_score": 67.1,
-        "enterprise_agent_score": 66.0,
-        "value_efficiency_score": 33.27,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "mistral-5-flash-max",
-      "display_name": "Mistral 5 Flash",
-      "provider": "Mistral AI",
-      "release_date": "2026-12-17",
-      "license": "Mistral 5 Ecosystem Open Weight",
-      "is_open_weights": true,
-      "context_window": 1048576,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 0.249,
-        "output_per_1m_usd": 1.245,
-        "blended_per_1m_usd": 0.498
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 31.37
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 37.0,
-          "coding_index": 44.8,
-          "math_index": 49.6
-        },
-        "epoch": {
-          "eci": 160.2,
-          "eci_ci_low": 157.77,
-          "eci_ci_high": 162.98,
-          "coding_eci": null,
-          "math_eci": 159.97,
-          "reasoning_eci": 159.95,
-          "agentic_eci": null,
-          "knowledge_eci": 158.12,
-          "benchmarks_evaluated": 7
-        },
-        "arena": {
-          "text_elo": 1403,
-          "text_ci_lower": 1392,
-          "text_ci_upper": 1415,
-          "coding_elo": 1443,
-          "vision_elo": 1232,
-          "votes": 3501
-        },
-        "vals": null
-      },
-      "normalized_pillars": {
-        "aa": 59.03,
-        "ep": 69.79,
-        "ar": 42.25,
-        "va": null
-      },
-      "capabilities": {
-        "coding": 54.5,
-        "reasoning": 65.8,
-        "agentic": null,
-        "enterprise": null,
-        "chat": 47.0
-      },
-      "composite": {
-        "sources_present": 3,
-        "coverage_ratio": 0.75,
-        "provisional_ranking": false,
-        "unified_quality_score": 58.93,
-        "coding_composite_score": 54.5,
-        "enterprise_agent_score": 59.27,
-        "value_efficiency_score": 46.44,
+        "enterprise_agent_score": 65.8,
+        "value_efficiency_score": 33.24,
         "is_pareto_optimal": false
       }
     },
@@ -6525,23 +6532,23 @@
         "aa": 55.7,
         "ep": 73.63,
         "ar": 45.26,
-        "va": 52.43
+        "va": 52.28
       },
       "capabilities": {
         "coding": 54.1,
         "reasoning": 65.5,
-        "agentic": 38.0,
-        "enterprise": 41.2,
+        "agentic": 37.9,
+        "enterprise": 41.1,
         "chat": 44.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 58.7,
+        "unified_quality_score": 58.66,
         "coding_composite_score": 54.1,
-        "enterprise_agent_score": 41.2,
-        "value_efficiency_score": 30.21,
+        "enterprise_agent_score": 41.1,
+        "value_efficiency_score": 30.19,
         "is_pareto_optimal": false
       }
     },
@@ -6602,23 +6609,23 @@
         "aa": 54.16,
         "ep": 54.53,
         "ar": 71.57,
-        "va": 59.91
+        "va": 59.73
       },
       "capabilities": {
         "coding": 61.4,
         "reasoning": 57.5,
-        "agentic": 55.0,
-        "enterprise": 57.0,
+        "agentic": 54.9,
+        "enterprise": 56.8,
         "chat": 68.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 58.32,
+        "unified_quality_score": 58.27,
         "coding_composite_score": 61.4,
-        "enterprise_agent_score": 57.0,
-        "value_efficiency_score": 34.66,
+        "enterprise_agent_score": 56.8,
+        "value_efficiency_score": 34.63,
         "is_pareto_optimal": false
       }
     },
@@ -6679,12 +6686,12 @@
         "aa": 48.41,
         "ep": 55.65,
         "ar": 56.75,
-        "va": 73.94
+        "va": 73.85
       },
       "capabilities": {
         "coding": 58.3,
         "reasoning": 52.1,
-        "agentic": 63.4,
+        "agentic": 63.5,
         "enterprise": 66.4,
         "chat": 57.9
       },
@@ -6692,10 +6699,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 58.22,
+        "unified_quality_score": 58.19,
         "coding_composite_score": 58.3,
         "enterprise_agent_score": 66.4,
-        "value_efficiency_score": 28.53,
+        "value_efficiency_score": 28.51,
         "is_pareto_optimal": false
       }
     },
@@ -6822,23 +6829,23 @@
         "aa": 52.46,
         "ep": 63.11,
         "ar": 64.24,
-        "va": 53.99
+        "va": 53.83
       },
       "capabilities": {
-        "coding": 60.8,
+        "coding": 60.7,
         "reasoning": 62.0,
-        "agentic": 48.1,
-        "enterprise": 45.1,
+        "agentic": 48.0,
+        "enterprise": 45.0,
         "chat": 66.5
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 57.8,
-        "coding_composite_score": 60.8,
-        "enterprise_agent_score": 45.1,
-        "value_efficiency_score": 27.94,
+        "unified_quality_score": 57.76,
+        "coding_composite_score": 60.7,
+        "enterprise_agent_score": 45.0,
+        "value_efficiency_score": 27.92,
         "is_pareto_optimal": false
       }
     },
@@ -6914,6 +6921,83 @@
       }
     },
     {
+      "id": "mistral-5-nano-max",
+      "display_name": "Mistral 5 Nano",
+      "provider": "Mistral AI",
+      "release_date": "2026-12-17",
+      "license": "Mistral 5 Ecosystem Open Weight",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 0.144,
+        "output_per_1m_usd": 0.72,
+        "blended_per_1m_usd": 0.288
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 21.1
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 33.0,
+          "coding_index": 40.32,
+          "math_index": 44.64
+        },
+        "epoch": {
+          "eci": 157.19,
+          "eci_ci_low": 154.69,
+          "eci_ci_high": 159.89,
+          "coding_eci": null,
+          "math_eci": 158.22,
+          "reasoning_eci": 156.59,
+          "agentic_eci": null,
+          "knowledge_eci": 154.28,
+          "benchmarks_evaluated": 6
+        },
+        "arena": {
+          "text_elo": 1364,
+          "text_ci_lower": 1352,
+          "text_ci_upper": 1376,
+          "coding_elo": 1432,
+          "vision_elo": 1200,
+          "votes": 3479
+        },
+        "vals": {
+          "vals_index": 58.87,
+          "finance_agent": 56.52,
+          "legal_bench": 45.92,
+          "tax_agent": 34.14,
+          "vibe_code": 75.35,
+          "cost_per_test_usd": 0.5
+        }
+      },
+      "normalized_pillars": {
+        "aa": 52.09,
+        "ep": 61.64,
+        "ar": 32.81,
+        "va": 71.0
+      },
+      "capabilities": {
+        "coding": 53.5,
+        "reasoning": 58.4,
+        "agentic": 62.3,
+        "enterprise": 65.4,
+        "chat": 34.7
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 56.79,
+        "coding_composite_score": 53.5,
+        "enterprise_agent_score": 65.4,
+        "value_efficiency_score": 51.68,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "openai-gpt-6-1-terra-medium",
       "display_name": "GPT-6.1 Terra (Medium)",
       "provider": "OpenAI",
@@ -6960,23 +7044,23 @@
         "aa": 60.87,
         "ep": null,
         "ar": 50.73,
-        "va": 56.67
+        "va": 56.5
       },
       "capabilities": {
         "coding": 63.0,
         "reasoning": 62.0,
-        "agentic": 32.8,
-        "enterprise": 36.7,
+        "agentic": 32.7,
+        "enterprise": 36.6,
         "chat": 50.0
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 56.23,
+        "unified_quality_score": 56.18,
         "coding_composite_score": 63.0,
-        "enterprise_agent_score": 36.7,
-        "value_efficiency_score": 32.78,
+        "enterprise_agent_score": 36.6,
+        "value_efficiency_score": 32.75,
         "is_pareto_optimal": false
       }
     },
@@ -7027,23 +7111,23 @@
         "aa": 41.04,
         "ep": null,
         "ar": 81.36,
-        "va": 61.97
+        "va": 61.78
       },
       "capabilities": {
-        "coding": 65.3,
+        "coding": 65.2,
         "reasoning": 49.5,
-        "agentic": 55.0,
-        "enterprise": 58.5,
+        "agentic": 54.8,
+        "enterprise": 58.3,
         "chat": 71.9
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 56.19,
-        "coding_composite_score": 65.3,
-        "enterprise_agent_score": 58.5,
-        "value_efficiency_score": 47.42,
+        "unified_quality_score": 56.13,
+        "coding_composite_score": 65.2,
+        "enterprise_agent_score": 58.3,
+        "value_efficiency_score": 47.37,
         "is_pareto_optimal": false
       }
     },
@@ -7104,23 +7188,23 @@
         "aa": 46.57,
         "ep": 61.48,
         "ar": 69.37,
-        "va": 52.7
+        "va": 52.55
       },
       "capabilities": {
         "coding": 59.5,
         "reasoning": 58.0,
-        "agentic": 56.2,
-        "enterprise": 54.3,
+        "agentic": 56.1,
+        "enterprise": 54.1,
         "chat": 71.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 56.0,
+        "unified_quality_score": 55.96,
         "coding_composite_score": 59.5,
-        "enterprise_agent_score": 54.3,
-        "value_efficiency_score": 33.65,
+        "enterprise_agent_score": 54.1,
+        "value_efficiency_score": 33.63,
         "is_pareto_optimal": false
       }
     },
@@ -7252,23 +7336,23 @@
         "aa": 45.66,
         "ep": 57.74,
         "ar": 68.34,
-        "va": 55.94
+        "va": 55.77
       },
       "capabilities": {
         "coding": 57.3,
         "reasoning": 55.9,
-        "agentic": 55.6,
-        "enterprise": 56.2,
+        "agentic": 55.5,
+        "enterprise": 56.0,
         "chat": 70.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 55.26,
+        "unified_quality_score": 55.21,
         "coding_composite_score": 57.3,
-        "enterprise_agent_score": 56.2,
-        "value_efficiency_score": 27.64,
+        "enterprise_agent_score": 56.0,
+        "value_efficiency_score": 27.61,
         "is_pareto_optimal": false
       }
     },
@@ -7329,23 +7413,23 @@
         "aa": 42.67,
         "ep": 65.43,
         "ar": 52.08,
-        "va": 59.55
+        "va": 59.36
       },
       "capabilities": {
         "coding": 57.7,
         "reasoning": 57.1,
-        "agentic": 56.9,
-        "enterprise": 56.1,
+        "agentic": 56.8,
+        "enterprise": 55.9,
         "chat": 41.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 55.13,
+        "unified_quality_score": 55.08,
         "coding_composite_score": 57.7,
-        "enterprise_agent_score": 56.1,
-        "value_efficiency_score": 43.96,
+        "enterprise_agent_score": 55.9,
+        "value_efficiency_score": 43.92,
         "is_pareto_optimal": false
       }
     },
@@ -7462,23 +7546,23 @@
         "aa": 50.02,
         "ep": null,
         "ar": 68.15,
-        "va": 55.16
+        "va": 55.0
       },
       "capabilities": {
         "coding": 59.7,
         "reasoning": 52.9,
-        "agentic": 51.8,
-        "enterprise": 52.2,
+        "agentic": 51.7,
+        "enterprise": 52.1,
         "chat": 71.0
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 54.93,
+        "unified_quality_score": 54.88,
         "coding_composite_score": 59.7,
-        "enterprise_agent_score": 52.2,
-        "value_efficiency_score": 32.65,
+        "enterprise_agent_score": 52.1,
+        "value_efficiency_score": 32.62,
         "is_pareto_optimal": false
       }
     },
@@ -7549,83 +7633,6 @@
       }
     },
     {
-      "id": "anthropic-claude-haiku-5-5-high",
-      "display_name": "Claude Haiku 5.5 (High)",
-      "provider": "Anthropic",
-      "release_date": "2026-10-12",
-      "license": "Proprietary",
-      "is_open_weights": false,
-      "context_window": 1000000,
-      "reasoning_mode": "hybrid",
-      "thinking_effort": "high",
-      "pricing": {
-        "input_per_1m_usd": 0.8,
-        "output_per_1m_usd": 4.0,
-        "blended_per_1m_usd": 1.6
-      },
-      "performance": {
-        "output_tokens_per_sec": 192.0,
-        "ttft_seconds": 0.32
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 30.0,
-          "coding_index": 42.1,
-          "math_index": 46.5
-        },
-        "epoch": {
-          "eci": 155.87,
-          "eci_ci_low": 153.79,
-          "eci_ci_high": 158.14,
-          "coding_eci": null,
-          "math_eci": 155.81,
-          "reasoning_eci": 153.17,
-          "agentic_eci": null,
-          "knowledge_eci": 155.56,
-          "benchmarks_evaluated": 6
-        },
-        "arena": {
-          "text_elo": 1421,
-          "text_ci_lower": 1415,
-          "text_ci_upper": 1427,
-          "coding_elo": 1489,
-          "vision_elo": null,
-          "votes": 13894
-        },
-        "vals": {
-          "vals_index": 54.0,
-          "finance_agent": 61.5,
-          "legal_bench": 40.9,
-          "tax_agent": 29.4,
-          "vibe_code": 83.72,
-          "cost_per_test_usd": 1.48
-        }
-      },
-      "normalized_pillars": {
-        "aa": 46.57,
-        "ep": 58.21,
-        "ar": 55.08,
-        "va": 58.78
-      },
-      "capabilities": {
-        "coding": 65.0,
-        "reasoning": 54.4,
-        "agentic": 63.2,
-        "enterprise": 59.0,
-        "chat": 49.0
-      },
-      "composite": {
-        "sources_present": 4,
-        "coverage_ratio": 1.0,
-        "provisional_ranking": false,
-        "unified_quality_score": 54.39,
-        "coding_composite_score": 65.0,
-        "enterprise_agent_score": 59.0,
-        "value_efficiency_score": 33.35,
-        "is_pareto_optimal": false
-      }
-    },
-    {
       "id": "openai-gpt-5-6-luna-xhigh",
       "display_name": "GPT-5.6 Luna (xHigh)",
       "provider": "OpenAI",
@@ -7692,6 +7699,83 @@
       }
     },
     {
+      "id": "anthropic-claude-haiku-5-5-high",
+      "display_name": "Claude Haiku 5.5 (High)",
+      "provider": "Anthropic",
+      "release_date": "2026-10-12",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "hybrid",
+      "thinking_effort": "high",
+      "pricing": {
+        "input_per_1m_usd": 0.8,
+        "output_per_1m_usd": 4.0,
+        "blended_per_1m_usd": 1.6
+      },
+      "performance": {
+        "output_tokens_per_sec": 192.0,
+        "ttft_seconds": 0.32
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 30.0,
+          "coding_index": 42.1,
+          "math_index": 46.5
+        },
+        "epoch": {
+          "eci": 155.87,
+          "eci_ci_low": 153.79,
+          "eci_ci_high": 158.14,
+          "coding_eci": null,
+          "math_eci": 155.81,
+          "reasoning_eci": 153.17,
+          "agentic_eci": null,
+          "knowledge_eci": 155.56,
+          "benchmarks_evaluated": 6
+        },
+        "arena": {
+          "text_elo": 1421,
+          "text_ci_lower": 1415,
+          "text_ci_upper": 1427,
+          "coding_elo": 1489,
+          "vision_elo": null,
+          "votes": 13894
+        },
+        "vals": {
+          "vals_index": 54.0,
+          "finance_agent": 61.5,
+          "legal_bench": 40.9,
+          "tax_agent": 29.4,
+          "vibe_code": 83.72,
+          "cost_per_test_usd": 1.48
+        }
+      },
+      "normalized_pillars": {
+        "aa": 46.57,
+        "ep": 58.21,
+        "ar": 55.08,
+        "va": 58.6
+      },
+      "capabilities": {
+        "coding": 65.0,
+        "reasoning": 54.4,
+        "agentic": 63.2,
+        "enterprise": 58.9,
+        "chat": 49.0
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 54.35,
+        "coding_composite_score": 65.0,
+        "enterprise_agent_score": 58.9,
+        "value_efficiency_score": 33.32,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "google-gemini-3-6-flash-high",
       "display_name": "Gemini 3.6 Flash (High)",
       "provider": "Google",
@@ -7748,23 +7832,23 @@
         "aa": 43.34,
         "ep": 55.37,
         "ar": 77.8,
-        "va": 51.79
+        "va": 51.65
       },
       "capabilities": {
         "coding": 59.4,
         "reasoning": 53.0,
-        "agentic": 52.8,
-        "enterprise": 52.2,
+        "agentic": 52.7,
+        "enterprise": 52.0,
         "chat": 69.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 54.23,
+        "unified_quality_score": 54.2,
         "coding_composite_score": 59.4,
-        "enterprise_agent_score": 52.2,
-        "value_efficiency_score": 33.21,
+        "enterprise_agent_score": 52.0,
+        "value_efficiency_score": 33.19,
         "is_pareto_optimal": false
       }
     },
@@ -7845,13 +7929,13 @@
       "reasoning_mode": "reasoning",
       "thinking_effort": "xhigh",
       "pricing": {
-        "input_per_1m_usd": null,
-        "output_per_1m_usd": null,
-        "blended_per_1m_usd": null
+        "input_per_1m_usd": 0.831,
+        "output_per_1m_usd": 4.155,
+        "blended_per_1m_usd": 1.662
       },
       "performance": {
         "output_tokens_per_sec": null,
-        "ttft_seconds": null
+        "ttft_seconds": 240.25
       },
       "benchmarks": {
         "artificial_analysis": {
@@ -7893,7 +7977,7 @@
         "unified_quality_score": 53.19,
         "coding_composite_score": 42.7,
         "enterprise_agent_score": 52.36,
-        "value_efficiency_score": 39.89,
+        "value_efficiency_score": 32.38,
         "is_pareto_optimal": false
       }
     },
@@ -7944,23 +8028,23 @@
         "aa": 44.37,
         "ep": null,
         "ar": 66.31,
-        "va": 57.17
+        "va": 56.99
       },
       "capabilities": {
-        "coding": 59.1,
+        "coding": 59.0,
         "reasoning": 49.9,
-        "agentic": 50.6,
-        "enterprise": 53.8,
+        "agentic": 50.4,
+        "enterprise": 53.7,
         "chat": 58.4
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 53.05,
-        "coding_composite_score": 59.1,
-        "enterprise_agent_score": 53.8,
-        "value_efficiency_score": 34.65,
+        "unified_quality_score": 52.99,
+        "coding_composite_score": 59.0,
+        "enterprise_agent_score": 53.7,
+        "value_efficiency_score": 34.61,
         "is_pareto_optimal": false
       }
     },
@@ -8021,23 +8105,23 @@
         "aa": 38.67,
         "ep": 53.62,
         "ar": 76.92,
-        "va": 51.79
+        "va": 51.65
       },
       "capabilities": {
         "coding": 56.3,
         "reasoning": 50.9,
         "agentic": 59.1,
-        "enterprise": 57.7,
+        "enterprise": 57.6,
         "chat": 65.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 52.17,
+        "unified_quality_score": 52.14,
         "coding_composite_score": 56.3,
-        "enterprise_agent_score": 57.7,
-        "value_efficiency_score": 29.7,
+        "enterprise_agent_score": 57.6,
+        "value_efficiency_score": 29.68,
         "is_pareto_optimal": false
       }
     },
@@ -8098,93 +8182,23 @@
         "aa": 45.29,
         "ep": 54.75,
         "ar": 56.33,
-        "va": 53.99
+        "va": 53.83
       },
       "capabilities": {
         "coding": 58.4,
         "reasoning": 53.4,
-        "agentic": 57.3,
-        "enterprise": 56.3,
+        "agentic": 57.2,
+        "enterprise": 56.1,
         "chat": 57.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 51.96,
+        "unified_quality_score": 51.92,
         "coding_composite_score": 58.4,
-        "enterprise_agent_score": 56.3,
-        "value_efficiency_score": 29.11,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "mistral-5-nano-max",
-      "display_name": "Mistral 5 Nano",
-      "provider": "Mistral AI",
-      "release_date": "2026-12-17",
-      "license": "Mistral 5 Ecosystem Open Weight",
-      "is_open_weights": true,
-      "context_window": 1048576,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 0.144,
-        "output_per_1m_usd": 0.72,
-        "blended_per_1m_usd": 0.288
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 21.1
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 33.0,
-          "coding_index": 40.32,
-          "math_index": 44.64
-        },
-        "epoch": {
-          "eci": 157.19,
-          "eci_ci_low": 154.69,
-          "eci_ci_high": 159.89,
-          "coding_eci": null,
-          "math_eci": 158.22,
-          "reasoning_eci": 156.59,
-          "agentic_eci": null,
-          "knowledge_eci": 154.28,
-          "benchmarks_evaluated": 6
-        },
-        "arena": {
-          "text_elo": 1364,
-          "text_ci_lower": 1352,
-          "text_ci_upper": 1376,
-          "coding_elo": 1432,
-          "vision_elo": 1200,
-          "votes": 3479
-        },
-        "vals": null
-      },
-      "normalized_pillars": {
-        "aa": 52.09,
-        "ep": 61.64,
-        "ar": 32.81,
-        "va": null
-      },
-      "capabilities": {
-        "coding": 48.8,
-        "reasoning": 58.4,
-        "agentic": null,
-        "enterprise": null,
-        "chat": 34.7
-      },
-      "composite": {
-        "sources_present": 3,
-        "coverage_ratio": 0.75,
-        "provisional_ranking": false,
-        "unified_quality_score": 51.7,
-        "coding_composite_score": 48.8,
-        "enterprise_agent_score": 52.94,
-        "value_efficiency_score": 47.04,
+        "enterprise_agent_score": 56.1,
+        "value_efficiency_score": 29.09,
         "is_pareto_optimal": false
       }
     },
@@ -8377,23 +8391,23 @@
         "aa": 39.56,
         "ep": 53.24,
         "ar": 48.14,
-        "va": 63.63
+        "va": 63.43
       },
       "capabilities": {
-        "coding": 49.7,
+        "coding": 49.6,
         "reasoning": 46.8,
-        "agentic": 58.7,
-        "enterprise": 57.5,
+        "agentic": 58.5,
+        "enterprise": 57.4,
         "chat": 51.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.97,
-        "coding_composite_score": 49.7,
-        "enterprise_agent_score": 57.5,
-        "value_efficiency_score": 24.97,
+        "unified_quality_score": 50.92,
+        "coding_composite_score": 49.6,
+        "enterprise_agent_score": 57.4,
+        "value_efficiency_score": 24.95,
         "is_pareto_optimal": false
       }
     },
@@ -8444,23 +8458,23 @@
         "aa": 41.04,
         "ep": null,
         "ar": 67.55,
-        "va": 53.36
+        "va": 53.21
       },
       "capabilities": {
         "coding": 57.5,
         "reasoning": 46.7,
-        "agentic": 48.4,
-        "enterprise": 50.9,
+        "agentic": 48.3,
+        "enterprise": 50.7,
         "chat": 57.9
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 50.79,
+        "unified_quality_score": 50.75,
         "coding_composite_score": 57.5,
-        "enterprise_agent_score": 50.9,
-        "value_efficiency_score": 61.38,
+        "enterprise_agent_score": 50.7,
+        "value_efficiency_score": 61.34,
         "is_pareto_optimal": false
       }
     },
@@ -8521,23 +8535,23 @@
         "aa": 36.16,
         "ep": 60.64,
         "ar": 63.46,
-        "va": 48.84
+        "va": 48.71
       },
       "capabilities": {
         "coding": 56.5,
         "reasoning": 55.1,
-        "agentic": 51.4,
-        "enterprise": 47.7,
+        "agentic": 51.3,
+        "enterprise": 47.6,
         "chat": 54.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.77,
+        "unified_quality_score": 50.74,
         "coding_composite_score": 56.5,
-        "enterprise_agent_score": 47.7,
-        "value_efficiency_score": 47.57,
+        "enterprise_agent_score": 47.6,
+        "value_efficiency_score": 47.54,
         "is_pareto_optimal": false
       }
     },
@@ -8598,90 +8612,23 @@
         "aa": 49.47,
         "ep": 43.82,
         "ar": 59.94,
-        "va": 55.16
+        "va": 55.0
       },
       "capabilities": {
         "coding": 55.0,
         "reasoning": 46.0,
-        "agentic": 53.2,
-        "enterprise": 54.4,
+        "agentic": 53.1,
+        "enterprise": 54.3,
         "chat": 62.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.77,
+        "unified_quality_score": 50.73,
         "coding_composite_score": 55.0,
-        "enterprise_agent_score": 54.4,
-        "value_efficiency_score": 24.88,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "qwen-3-8-flash-next",
-      "display_name": "Qwen3.8-Flash-Next",
-      "provider": "Alibaba",
-      "release_date": "2026-09-18",
-      "license": "Apache-2.0",
-      "is_open_weights": true,
-      "context_window": 262000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "high",
-      "pricing": {
-        "input_per_1m_usd": 0.25,
-        "output_per_1m_usd": 0.8,
-        "blended_per_1m_usd": 0.39
-      },
-      "performance": {
-        "output_tokens_per_sec": 118.0,
-        "ttft_seconds": 0.68
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 28.0,
-          "coding_index": 38.4,
-          "math_index": 44.8
-        },
-        "epoch": null,
-        "arena": {
-          "text_elo": 1458,
-          "text_ci_lower": 1452,
-          "text_ci_upper": 1464,
-          "coding_elo": 1464,
-          "vision_elo": 1372,
-          "votes": 34200
-        },
-        "vals": {
-          "vals_index": 52.62,
-          "finance_agent": 53.8,
-          "legal_bench": 42.1,
-          "tax_agent": 45.2,
-          "vibe_code": 70.32,
-          "cost_per_test_usd": 1.45
-        }
-      },
-      "normalized_pillars": {
-        "aa": 42.67,
-        "ep": null,
-        "ar": 60.58,
-        "va": 55.16
-      },
-      "capabilities": {
-        "coding": 52.7,
-        "reasoning": 46.6,
-        "agentic": 67.7,
-        "enterprise": 60.7,
-        "chat": 62.2
-      },
-      "composite": {
-        "sources_present": 3,
-        "coverage_ratio": 0.75,
-        "provisional_ranking": false,
-        "unified_quality_score": 50.66,
-        "coding_composite_score": 52.7,
-        "enterprise_agent_score": 60.7,
-        "value_efficiency_score": 42.46,
+        "enterprise_agent_score": 54.3,
+        "value_efficiency_score": 24.86,
         "is_pareto_optimal": false
       }
     },
@@ -8742,23 +8689,90 @@
         "aa": 39.56,
         "ep": 51.67,
         "ar": 77.32,
-        "va": 46.68
+        "va": 46.56
       },
       "capabilities": {
         "coding": 56.7,
         "reasoning": 49.8,
-        "agentic": 47.7,
-        "enterprise": 45.1,
+        "agentic": 47.6,
+        "enterprise": 45.0,
         "chat": 69.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.64,
+        "unified_quality_score": 50.61,
         "coding_composite_score": 56.7,
-        "enterprise_agent_score": 45.1,
-        "value_efficiency_score": 54.13,
+        "enterprise_agent_score": 45.0,
+        "value_efficiency_score": 54.1,
+        "is_pareto_optimal": false
+      }
+    },
+    {
+      "id": "qwen-3-8-flash-next",
+      "display_name": "Qwen3.8-Flash-Next",
+      "provider": "Alibaba",
+      "release_date": "2026-09-18",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 262000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "high",
+      "pricing": {
+        "input_per_1m_usd": 0.25,
+        "output_per_1m_usd": 0.8,
+        "blended_per_1m_usd": 0.39
+      },
+      "performance": {
+        "output_tokens_per_sec": 118.0,
+        "ttft_seconds": 0.68
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 28.0,
+          "coding_index": 38.4,
+          "math_index": 44.8
+        },
+        "epoch": null,
+        "arena": {
+          "text_elo": 1458,
+          "text_ci_lower": 1452,
+          "text_ci_upper": 1464,
+          "coding_elo": 1464,
+          "vision_elo": 1372,
+          "votes": 34200
+        },
+        "vals": {
+          "vals_index": 52.62,
+          "finance_agent": 53.8,
+          "legal_bench": 42.1,
+          "tax_agent": 45.2,
+          "vibe_code": 70.32,
+          "cost_per_test_usd": 1.45
+        }
+      },
+      "normalized_pillars": {
+        "aa": 42.67,
+        "ep": null,
+        "ar": 60.58,
+        "va": 55.0
+      },
+      "capabilities": {
+        "coding": 52.6,
+        "reasoning": 46.6,
+        "agentic": 67.6,
+        "enterprise": 60.6,
+        "chat": 62.2
+      },
+      "composite": {
+        "sources_present": 3,
+        "coverage_ratio": 0.75,
+        "provisional_ranking": false,
+        "unified_quality_score": 50.61,
+        "coding_composite_score": 52.6,
+        "enterprise_agent_score": 60.6,
+        "value_efficiency_score": 42.42,
         "is_pareto_optimal": false
       }
     },
@@ -8819,23 +8833,23 @@
         "aa": 34.46,
         "ep": 57.49,
         "ar": 68.49,
-        "va": 49.75
+        "va": 49.62
       },
       "capabilities": {
         "coding": 55.5,
         "reasoning": 52.7,
         "agentic": 50.1,
-        "enterprise": 48.7,
+        "enterprise": 48.5,
         "chat": 61.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.3,
+        "unified_quality_score": 50.26,
         "coding_composite_score": 55.5,
-        "enterprise_agent_score": 48.7,
-        "value_efficiency_score": 34.71,
+        "enterprise_agent_score": 48.5,
+        "value_efficiency_score": 34.69,
         "is_pareto_optimal": false
       }
     },
@@ -8896,23 +8910,23 @@
         "aa": 45.99,
         "ep": 51.26,
         "ar": 60.23,
-        "va": 47.76
+        "va": 47.64
       },
       "capabilities": {
         "coding": 57.8,
         "reasoning": 51.2,
-        "agentic": 41.6,
-        "enterprise": 39.3,
+        "agentic": 41.5,
+        "enterprise": 39.2,
         "chat": 51.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 50.15,
+        "unified_quality_score": 50.12,
         "coding_composite_score": 57.8,
-        "enterprise_agent_score": 39.3,
-        "value_efficiency_score": 24.49,
+        "enterprise_agent_score": 39.2,
+        "value_efficiency_score": 24.48,
         "is_pareto_optimal": false
       }
     },
@@ -8973,90 +8987,23 @@
         "aa": 36.16,
         "ep": 52.56,
         "ar": 53.93,
-        "va": 60.33
+        "va": 60.14
       },
       "capabilities": {
         "coding": 54.0,
         "reasoning": 49.6,
-        "agentic": 53.8,
-        "enterprise": 56.1,
+        "agentic": 53.7,
+        "enterprise": 55.9,
         "chat": 46.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 49.79,
+        "unified_quality_score": 49.74,
         "coding_composite_score": 54.0,
-        "enterprise_agent_score": 56.1,
-        "value_efficiency_score": 29.42,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "minimax-m3-1-flash",
-      "display_name": "MiniMax-M3.1-Flash",
-      "provider": "MiniMax",
-      "release_date": "2026-10-15",
-      "license": "Apache-2.0",
-      "is_open_weights": true,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "high",
-      "pricing": {
-        "input_per_1m_usd": 0.15,
-        "output_per_1m_usd": 0.6,
-        "blended_per_1m_usd": 0.26
-      },
-      "performance": {
-        "output_tokens_per_sec": 119.0,
-        "ttft_seconds": 0.68
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 29.0,
-          "coding_index": 41.8,
-          "math_index": 48.2
-        },
-        "epoch": null,
-        "arena": {
-          "text_elo": 1446,
-          "text_ci_lower": 1440,
-          "text_ci_upper": 1452,
-          "coding_elo": 1454,
-          "vision_elo": 1354,
-          "votes": 34800
-        },
-        "vals": {
-          "vals_index": 51.88,
-          "finance_agent": 49.8,
-          "legal_bench": 40.47,
-          "tax_agent": 30.09,
-          "vibe_code": 66.41,
-          "cost_per_test_usd": 0.66
-        }
-      },
-      "normalized_pillars": {
-        "aa": 44.37,
-        "ep": null,
-        "ar": 54.28,
-        "va": 52.88
-      },
-      "capabilities": {
-        "coding": 52.6,
-        "reasoning": 50.0,
-        "agentic": 48.0,
-        "enterprise": 50.4,
-        "chat": 56.9
-      },
-      "composite": {
-        "sources_present": 3,
-        "coverage_ratio": 0.75,
-        "provisional_ranking": false,
-        "unified_quality_score": 49.37,
-        "coding_composite_score": 52.6,
-        "enterprise_agent_score": 50.4,
-        "value_efficiency_score": 46.26,
+        "enterprise_agent_score": 55.9,
+        "value_efficiency_score": 29.39,
         "is_pareto_optimal": false
       }
     },
@@ -9117,23 +9064,90 @@
         "aa": 47.08,
         "ep": 46.94,
         "ar": 56.16,
-        "va": 50.94
+        "va": 50.8
       },
       "capabilities": {
         "coding": 54.3,
         "reasoning": 47.9,
-        "agentic": 51.7,
-        "enterprise": 50.5,
+        "agentic": 51.6,
+        "enterprise": 50.3,
         "chat": 55.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 49.37,
+        "unified_quality_score": 49.33,
         "coding_composite_score": 54.3,
-        "enterprise_agent_score": 50.5,
-        "value_efficiency_score": 19.44,
+        "enterprise_agent_score": 50.3,
+        "value_efficiency_score": 19.42,
+        "is_pareto_optimal": false
+      }
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "display_name": "MiniMax-M3.1-Flash",
+      "provider": "MiniMax",
+      "release_date": "2026-10-15",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "high",
+      "pricing": {
+        "input_per_1m_usd": 0.15,
+        "output_per_1m_usd": 0.6,
+        "blended_per_1m_usd": 0.26
+      },
+      "performance": {
+        "output_tokens_per_sec": 119.0,
+        "ttft_seconds": 0.68
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 29.0,
+          "coding_index": 41.8,
+          "math_index": 48.2
+        },
+        "epoch": null,
+        "arena": {
+          "text_elo": 1446,
+          "text_ci_lower": 1440,
+          "text_ci_upper": 1452,
+          "coding_elo": 1454,
+          "vision_elo": 1354,
+          "votes": 34800
+        },
+        "vals": {
+          "vals_index": 51.88,
+          "finance_agent": 49.8,
+          "legal_bench": 40.47,
+          "tax_agent": 30.09,
+          "vibe_code": 66.41,
+          "cost_per_test_usd": 0.66
+        }
+      },
+      "normalized_pillars": {
+        "aa": 44.37,
+        "ep": null,
+        "ar": 54.28,
+        "va": 52.73
+      },
+      "capabilities": {
+        "coding": 52.6,
+        "reasoning": 50.0,
+        "agentic": 47.9,
+        "enterprise": 50.3,
+        "chat": 56.9
+      },
+      "composite": {
+        "sources_present": 3,
+        "coverage_ratio": 0.75,
+        "provisional_ranking": false,
+        "unified_quality_score": 49.32,
+        "coding_composite_score": 52.6,
+        "enterprise_agent_score": 50.3,
+        "value_efficiency_score": 46.21,
         "is_pareto_optimal": false
       }
     },
@@ -9194,23 +9208,23 @@
         "aa": 32.92,
         "ep": 55.86,
         "ar": 74.8,
-        "va": 44.9
+        "va": 44.79
       },
       "capabilities": {
         "coding": 53.7,
         "reasoning": 50.3,
-        "agentic": 47.8,
-        "enterprise": 46.5,
+        "agentic": 47.7,
+        "enterprise": 46.4,
         "chat": 68.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 49.08,
+        "unified_quality_score": 49.05,
         "coding_composite_score": 53.7,
-        "enterprise_agent_score": 46.5,
-        "value_efficiency_score": 31.28,
+        "enterprise_agent_score": 46.4,
+        "value_efficiency_score": 31.26,
         "is_pareto_optimal": false
       }
     },
@@ -9261,23 +9275,23 @@
         "aa": 41.89,
         "ep": null,
         "ar": 52.7,
-        "va": 51.13
+        "va": 50.99
       },
       "capabilities": {
         "coding": 50.1,
         "reasoning": 47.3,
-        "agentic": 46.9,
-        "enterprise": 49.1,
+        "agentic": 46.8,
+        "enterprise": 48.9,
         "chat": 55.7
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 47.51,
+        "unified_quality_score": 47.46,
         "coding_composite_score": 50.1,
-        "enterprise_agent_score": 49.1,
-        "value_efficiency_score": 34.57,
+        "enterprise_agent_score": 48.9,
+        "value_efficiency_score": 34.53,
         "is_pareto_optimal": false
       }
     },
@@ -9404,23 +9418,23 @@
         "aa": 48.41,
         "ep": 43.21,
         "ar": 38.05,
-        "va": 54.29
+        "va": 54.14
       },
       "capabilities": {
         "coding": 55.9,
         "reasoning": 48.3,
-        "agentic": 58.5,
-        "enterprise": 57.2,
+        "agentic": 58.4,
+        "enterprise": 57.0,
         "chat": 36.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 46.77,
+        "unified_quality_score": 46.73,
         "coding_composite_score": 55.9,
-        "enterprise_agent_score": 57.2,
-        "value_efficiency_score": 26.2,
+        "enterprise_agent_score": 57.0,
+        "value_efficiency_score": 26.18,
         "is_pareto_optimal": false
       }
     },
@@ -9481,23 +9495,23 @@
         "aa": 34.46,
         "ep": 54.94,
         "ar": 57.11,
-        "va": 43.62
+        "va": 43.51
       },
       "capabilities": {
         "coding": 45.9,
         "reasoning": 48.8,
-        "agentic": 48.1,
-        "enterprise": 45.5,
+        "agentic": 47.9,
+        "enterprise": 45.4,
         "chat": 61.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 46.29,
+        "unified_quality_score": 46.26,
         "coding_composite_score": 45.9,
-        "enterprise_agent_score": 45.5,
-        "value_efficiency_score": 27.82,
+        "enterprise_agent_score": 45.4,
+        "value_efficiency_score": 27.8,
         "is_pareto_optimal": false
       }
     },
@@ -9614,23 +9628,23 @@
         "aa": 46.57,
         "ep": null,
         "ar": 44.09,
-        "va": 47.14
+        "va": 47.02
       },
       "capabilities": {
         "coding": 52.4,
         "reasoning": 50.6,
-        "agentic": 53.8,
-        "enterprise": 50.1,
+        "agentic": 53.7,
+        "enterprise": 49.9,
         "chat": 45.4
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 46.24,
+        "unified_quality_score": 46.2,
         "coding_composite_score": 52.4,
-        "enterprise_agent_score": 50.1,
-        "value_efficiency_score": 32.75,
+        "enterprise_agent_score": 49.9,
+        "value_efficiency_score": 32.72,
         "is_pareto_optimal": false
       }
     },
@@ -9681,23 +9695,23 @@
         "aa": 48.41,
         "ep": null,
         "ar": 43.2,
-        "va": 45.37
+        "va": 45.26
       },
       "capabilities": {
         "coding": 51.9,
         "reasoning": 50.6,
-        "agentic": 25.9,
-        "enterprise": 28.7,
+        "agentic": 25.8,
+        "enterprise": 28.6,
         "chat": 43.3
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 46.21,
+        "unified_quality_score": 46.17,
         "coding_composite_score": 51.9,
-        "enterprise_agent_score": 28.7,
-        "value_efficiency_score": 26.94,
+        "enterprise_agent_score": 28.6,
+        "value_efficiency_score": 26.92,
         "is_pareto_optimal": false
       }
     },
@@ -9814,23 +9828,23 @@
         "aa": 34.46,
         "ep": null,
         "ar": 51.77,
-        "va": 53.56
+        "va": 53.41
       },
       "capabilities": {
         "coding": 48.5,
         "reasoning": 40.1,
-        "agentic": 65.5,
-        "enterprise": 60.1,
+        "agentic": 65.6,
+        "enterprise": 60.0,
         "chat": 54.5
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 44.99,
+        "unified_quality_score": 44.94,
         "coding_composite_score": 48.5,
-        "enterprise_agent_score": 60.1,
-        "value_efficiency_score": 33.78,
+        "enterprise_agent_score": 60.0,
+        "value_efficiency_score": 33.74,
         "is_pareto_optimal": false
       }
     },
@@ -9891,23 +9905,23 @@
         "aa": 38.0,
         "ep": 56.36,
         "ar": 47.1,
-        "va": 37.38
+        "va": 37.3
       },
       "capabilities": {
         "coding": 43.0,
         "reasoning": 51.9,
-        "agentic": 42.3,
-        "enterprise": 38.9,
+        "agentic": 42.2,
+        "enterprise": 38.8,
         "chat": 53.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 44.72,
+        "unified_quality_score": 44.7,
         "coding_composite_score": 43.0,
-        "enterprise_agent_score": 38.9,
-        "value_efficiency_score": 30.94,
+        "enterprise_agent_score": 38.8,
+        "value_efficiency_score": 30.92,
         "is_pareto_optimal": false
       }
     },
@@ -9968,23 +9982,23 @@
         "aa": 38.0,
         "ep": 47.88,
         "ar": 41.76,
-        "va": 50.03
+        "va": 49.9
       },
       "capabilities": {
         "coding": 52.6,
         "reasoning": 43.3,
         "agentic": 57.5,
-        "enterprise": 51.5,
+        "enterprise": 51.4,
         "chat": 43.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 44.54,
+        "unified_quality_score": 44.5,
         "coding_composite_score": 52.6,
-        "enterprise_agent_score": 51.5,
-        "value_efficiency_score": 27.31,
+        "enterprise_agent_score": 51.4,
+        "value_efficiency_score": 27.29,
         "is_pareto_optimal": false
       }
     },
@@ -10045,23 +10059,23 @@
         "aa": 29.52,
         "ep": 50.85,
         "ar": 58.28,
-        "va": 44.13
+        "va": 44.02
       },
       "capabilities": {
         "coding": 52.4,
         "reasoning": 45.2,
-        "agentic": 55.8,
-        "enterprise": 48.0,
+        "agentic": 55.7,
+        "enterprise": 47.9,
         "chat": 51.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.89,
+        "unified_quality_score": 43.86,
         "coding_composite_score": 52.4,
-        "enterprise_agent_score": 48.0,
-        "value_efficiency_score": 46.92,
+        "enterprise_agent_score": 47.9,
+        "value_efficiency_score": 46.89,
         "is_pareto_optimal": false
       }
     },
@@ -10122,23 +10136,23 @@
         "aa": 37.22,
         "ep": 49.83,
         "ar": 47.97,
-        "va": 41.8
+        "va": 41.7
       },
       "capabilities": {
         "coding": 48.2,
         "reasoning": 45.2,
         "agentic": 31.0,
-        "enterprise": 34.9,
+        "enterprise": 34.8,
         "chat": 49.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.76,
+        "unified_quality_score": 43.74,
         "coding_composite_score": 48.2,
-        "enterprise_agent_score": 34.9,
-        "value_efficiency_score": 33.97,
+        "enterprise_agent_score": 34.8,
+        "value_efficiency_score": 33.95,
         "is_pareto_optimal": false
       }
     },
@@ -10199,23 +10213,23 @@
         "aa": 36.74,
         "ep": 38.36,
         "ar": 61.6,
-        "va": 47.76
+        "va": 47.64
       },
       "capabilities": {
         "coding": 52.6,
         "reasoning": 40.5,
         "agentic": 51.9,
-        "enterprise": 52.3,
+        "enterprise": 52.2,
         "chat": 48.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.71,
+        "unified_quality_score": 43.68,
         "coding_composite_score": 52.6,
-        "enterprise_agent_score": 52.3,
-        "value_efficiency_score": 26.86,
+        "enterprise_agent_score": 52.2,
+        "value_efficiency_score": 26.85,
         "is_pareto_optimal": false
       }
     },
@@ -10266,23 +10280,23 @@
         "aa": 44.37,
         "ep": null,
         "ar": 40.94,
-        "va": 43.83
+        "va": 43.72
       },
       "capabilities": {
         "coding": 49.8,
         "reasoning": 48.0,
-        "agentic": 24.8,
-        "enterprise": 27.5,
+        "agentic": 24.7,
+        "enterprise": 27.4,
         "chat": 40.8
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 43.44,
+        "unified_quality_score": 43.4,
         "coding_composite_score": 49.8,
-        "enterprise_agent_score": 27.5,
-        "value_efficiency_score": 25.33,
+        "enterprise_agent_score": 27.4,
+        "value_efficiency_score": 25.3,
         "is_pareto_optimal": false
       }
     },
@@ -10343,23 +10357,23 @@
         "aa": 31.44,
         "ep": 44.14,
         "ar": 59.09,
-        "va": 47.14
+        "va": 47.02
       },
       "capabilities": {
         "coding": 50.2,
         "reasoning": 42.6,
         "agentic": 58.9,
-        "enterprise": 50.6,
+        "enterprise": 50.5,
         "chat": 55.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.32,
+        "unified_quality_score": 43.29,
         "coding_composite_score": 50.2,
-        "enterprise_agent_score": 50.6,
-        "value_efficiency_score": 29.9,
+        "enterprise_agent_score": 50.5,
+        "value_efficiency_score": 29.88,
         "is_pareto_optimal": false
       }
     },
@@ -10420,23 +10434,23 @@
         "aa": 33.28,
         "ep": 47.63,
         "ar": 57.41,
-        "va": 41.18
+        "va": 41.09
       },
       "capabilities": {
         "coding": 47.5,
         "reasoning": 44.7,
-        "agentic": 38.6,
-        "enterprise": 35.9,
+        "agentic": 38.5,
+        "enterprise": 35.8,
         "chat": 56.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.18,
+        "unified_quality_score": 43.16,
         "coding_composite_score": 47.5,
-        "enterprise_agent_score": 35.9,
-        "value_efficiency_score": 26.84,
+        "enterprise_agent_score": 35.8,
+        "value_efficiency_score": 26.83,
         "is_pareto_optimal": false
       }
     },
@@ -10497,23 +10511,23 @@
         "aa": 34.46,
         "ep": 52.56,
         "ar": 41.39,
-        "va": 43.39
+        "va": 43.29
       },
       "capabilities": {
         "coding": 48.9,
         "reasoning": 45.8,
-        "agentic": 32.3,
-        "enterprise": 34.6,
+        "agentic": 32.2,
+        "enterprise": 34.5,
         "chat": 40.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 43.16,
+        "unified_quality_score": 43.14,
         "coding_composite_score": 48.9,
-        "enterprise_agent_score": 34.6,
-        "value_efficiency_score": 40.44,
+        "enterprise_agent_score": 34.5,
+        "value_efficiency_score": 40.42,
         "is_pareto_optimal": false
       }
     },
@@ -10574,23 +10588,23 @@
         "aa": 29.15,
         "ep": 45.75,
         "ar": 53.04,
-        "va": 48.61
+        "va": 48.49
       },
       "capabilities": {
         "coding": 47.0,
         "reasoning": 42.8,
         "agentic": 56.3,
-        "enterprise": 53.2,
+        "enterprise": 53.1,
         "chat": 47.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 42.58,
+        "unified_quality_score": 42.55,
         "coding_composite_score": 47.0,
-        "enterprise_agent_score": 53.2,
-        "value_efficiency_score": 32.1,
+        "enterprise_agent_score": 53.1,
+        "value_efficiency_score": 32.07,
         "is_pareto_optimal": false
       }
     },
@@ -10717,23 +10731,23 @@
         "aa": 32.18,
         "ep": 40.58,
         "ar": 63.02,
-        "va": 43.03
+        "va": 42.93
       },
       "capabilities": {
         "coding": 50.4,
         "reasoning": 39.6,
         "agentic": 57.9,
-        "enterprise": 49.0,
+        "enterprise": 48.9,
         "chat": 51.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 42.04,
+        "unified_quality_score": 42.01,
         "coding_composite_score": 50.4,
-        "enterprise_agent_score": 49.0,
-        "value_efficiency_score": 28.43,
+        "enterprise_agent_score": 48.9,
+        "value_efficiency_score": 28.41,
         "is_pareto_optimal": false
       }
     },
@@ -10989,23 +11003,23 @@
         "aa": 36.16,
         "ep": 42.2,
         "ar": 40.62,
-        "va": 40.33
+        "va": 40.24
       },
       "capabilities": {
         "coding": 45.1,
         "reasoning": 42.1,
-        "agentic": 33.8,
-        "enterprise": 33.0,
+        "agentic": 33.7,
+        "enterprise": 32.9,
         "chat": 41.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 39.68,
+        "unified_quality_score": 39.66,
         "coding_composite_score": 45.1,
-        "enterprise_agent_score": 33.0,
-        "value_efficiency_score": 23.45,
+        "enterprise_agent_score": 32.9,
+        "value_efficiency_score": 23.44,
         "is_pareto_optimal": false
       }
     },
@@ -11066,12 +11080,12 @@
         "aa": 30.78,
         "ep": 49.03,
         "ar": 37.15,
-        "va": 40.01
+        "va": 39.92
       },
       "capabilities": {
         "coding": 42.8,
         "reasoning": 42.3,
-        "agentic": 29.6,
+        "agentic": 29.5,
         "enterprise": 31.7,
         "chat": 36.3
       },
@@ -11079,10 +11093,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 39.52,
+        "unified_quality_score": 39.5,
         "coding_composite_score": 42.8,
         "enterprise_agent_score": 31.7,
-        "value_efficiency_score": 37.03,
+        "value_efficiency_score": 37.01,
         "is_pareto_optimal": false
       }
     },
@@ -11143,83 +11157,23 @@
         "aa": 27.38,
         "ep": 41.1,
         "ar": 60.96,
-        "va": 38.68
+        "va": 38.6
       },
       "capabilities": {
         "coding": 47.6,
         "reasoning": 37.5,
-        "agentic": 44.3,
-        "enterprise": 41.7,
+        "agentic": 44.2,
+        "enterprise": 41.6,
         "chat": 47.3
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 39.36,
+        "unified_quality_score": 39.34,
         "coding_composite_score": 47.6,
-        "enterprise_agent_score": 41.7,
-        "value_efficiency_score": 30.55,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "tencent-hy4-flash",
-      "display_name": "Hy4 Flash",
-      "provider": "Tencent",
-      "release_date": "2026-11-16",
-      "license": "Tencent Hy",
-      "is_open_weights": true,
-      "context_window": 1048576,
-      "reasoning_mode": "standard",
-      "thinking_effort": "standard",
-      "pricing": {
-        "input_per_1m_usd": 0.025,
-        "output_per_1m_usd": 0.125,
-        "blended_per_1m_usd": 0.05
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 23.31
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 22.0,
-          "coding_index": 26.88,
-          "math_index": 29.76
-        },
-        "epoch": null,
-        "arena": null,
-        "vals": {
-          "vals_index": 49.16,
-          "finance_agent": 47.19,
-          "legal_bench": 38.34,
-          "tax_agent": 28.51,
-          "vibe_code": 62.92,
-          "cost_per_test_usd": 0.07
-        }
-      },
-      "normalized_pillars": {
-        "aa": 32.55,
-        "ep": null,
-        "ar": null,
-        "va": 45.88
-      },
-      "capabilities": {
-        "coding": 34.2,
-        "reasoning": 31.3,
-        "agentic": 42.4,
-        "enterprise": 44.2,
-        "chat": null
-      },
-      "composite": {
-        "sources_present": 2,
-        "coverage_ratio": 0.5,
-        "provisional_ranking": false,
-        "unified_quality_score": 38.61,
-        "coding_composite_score": 34.2,
-        "enterprise_agent_score": 44.2,
-        "value_efficiency_score": 69.46,
+        "enterprise_agent_score": 41.6,
+        "value_efficiency_score": 30.54,
         "is_pareto_optimal": false
       }
     },
@@ -11290,6 +11244,66 @@
       }
     },
     {
+      "id": "tencent-hy4-flash",
+      "display_name": "Hy4 Flash",
+      "provider": "Tencent",
+      "release_date": "2026-11-16",
+      "license": "Tencent Hy",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "pricing": {
+        "input_per_1m_usd": 0.025,
+        "output_per_1m_usd": 0.125,
+        "blended_per_1m_usd": 0.05
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 23.31
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 22.0,
+          "coding_index": 26.88,
+          "math_index": 29.76
+        },
+        "epoch": null,
+        "arena": null,
+        "vals": {
+          "vals_index": 49.16,
+          "finance_agent": 47.19,
+          "legal_bench": 38.34,
+          "tax_agent": 28.51,
+          "vibe_code": 62.92,
+          "cost_per_test_usd": 0.07
+        }
+      },
+      "normalized_pillars": {
+        "aa": 32.55,
+        "ep": null,
+        "ar": null,
+        "va": 45.76
+      },
+      "capabilities": {
+        "coding": 34.2,
+        "reasoning": 31.3,
+        "agentic": 42.3,
+        "enterprise": 44.0,
+        "chat": null
+      },
+      "composite": {
+        "sources_present": 2,
+        "coverage_ratio": 0.5,
+        "provisional_ranking": false,
+        "unified_quality_score": 38.55,
+        "coding_composite_score": 34.2,
+        "enterprise_agent_score": 44.0,
+        "value_efficiency_score": 69.36,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "openai-o3-high",
       "display_name": "o3 (High)",
       "provider": "OpenAI",
@@ -11346,7 +11360,7 @@
         "aa": 33.88,
         "ep": 37.12,
         "ar": 39.69,
-        "va": 38.38
+        "va": 38.3
       },
       "capabilities": {
         "coding": 42.2,
@@ -11359,10 +11373,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 36.85,
+        "unified_quality_score": 36.83,
         "coding_composite_score": 42.2,
         "enterprise_agent_score": 31.6,
-        "value_efficiency_score": 19.67,
+        "value_efficiency_score": 19.66,
         "is_pareto_optimal": false
       }
     },
@@ -11423,23 +11437,23 @@
         "aa": 27.38,
         "ep": 41.77,
         "ar": 35.55,
-        "va": 41.98
+        "va": 41.88
       },
       "capabilities": {
         "coding": 43.5,
         "reasoning": 35.4,
-        "agentic": 49.9,
-        "enterprise": 44.0,
+        "agentic": 49.8,
+        "enterprise": 43.8,
         "chat": 38.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 36.57,
+        "unified_quality_score": 36.55,
         "coding_composite_score": 43.5,
-        "enterprise_agent_score": 44.0,
-        "value_efficiency_score": 22.42,
+        "enterprise_agent_score": 43.8,
+        "value_efficiency_score": 22.41,
         "is_pareto_optimal": false
       }
     },
@@ -11490,23 +11504,23 @@
         "aa": 27.96,
         "ep": null,
         "ar": 47.42,
-        "va": 39.16
+        "va": 39.07
       },
       "capabilities": {
         "coding": 43.0,
         "reasoning": 33.3,
-        "agentic": 54.3,
-        "enterprise": 45.9,
+        "agentic": 54.2,
+        "enterprise": 45.8,
         "chat": 43.8
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 36.13,
+        "unified_quality_score": 36.1,
         "coding_composite_score": 43.0,
-        "enterprise_agent_score": 45.9,
-        "value_efficiency_score": 22.73,
+        "enterprise_agent_score": 45.8,
+        "value_efficiency_score": 22.71,
         "is_pareto_optimal": false
       }
     },
@@ -11567,23 +11581,23 @@
         "aa": 26.31,
         "ep": 36.53,
         "ar": 49.0,
-        "va": 39.48
+        "va": 39.39
       },
       "capabilities": {
         "coding": 43.2,
         "reasoning": 35.3,
-        "agentic": 51.9,
-        "enterprise": 42.9,
+        "agentic": 51.8,
+        "enterprise": 42.8,
         "chat": 45.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 36.07,
+        "unified_quality_score": 36.05,
         "coding_composite_score": 43.2,
-        "enterprise_agent_score": 42.9,
-        "value_efficiency_score": 45.06,
+        "enterprise_agent_score": 42.8,
+        "value_efficiency_score": 45.04,
         "is_pareto_optimal": false
       }
     },
@@ -11715,12 +11729,12 @@
         "aa": 27.38,
         "ep": 46.61,
         "ar": 27.49,
-        "va": 34.26
+        "va": 34.19
       },
       "capabilities": {
-        "coding": 29.5,
+        "coding": 29.4,
         "reasoning": 39.3,
-        "agentic": 38.6,
+        "agentic": 38.5,
         "enterprise": 34.5,
         "chat": 26.9
       },
@@ -11728,10 +11742,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.89,
-        "coding_composite_score": 29.5,
+        "unified_quality_score": 34.87,
+        "coding_composite_score": 29.4,
         "enterprise_agent_score": 34.5,
-        "value_efficiency_score": 30.0,
+        "value_efficiency_score": 29.98,
         "is_pareto_optimal": false
       }
     },
@@ -11792,23 +11806,23 @@
         "aa": 25.1,
         "ep": 34.68,
         "ar": 51.93,
-        "va": 36.39
+        "va": 36.31
       },
       "capabilities": {
         "coding": 43.7,
         "reasoning": 34.6,
-        "agentic": 42.6,
-        "enterprise": 39.8,
+        "agentic": 42.5,
+        "enterprise": 39.7,
         "chat": 42.2
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.82,
+        "unified_quality_score": 34.8,
         "coding_composite_score": 43.7,
-        "enterprise_agent_score": 39.8,
-        "value_efficiency_score": 34.79,
+        "enterprise_agent_score": 39.7,
+        "value_efficiency_score": 34.77,
         "is_pareto_optimal": false
       }
     },
@@ -11869,12 +11883,12 @@
         "aa": 25.54,
         "ep": 43.64,
         "ar": 33.73,
-        "va": 35.57
+        "va": 35.49
       },
       "capabilities": {
         "coding": 37.7,
         "reasoning": 36.7,
-        "agentic": 26.2,
+        "agentic": 26.1,
         "enterprise": 28.0,
         "chat": 33.1
       },
@@ -11882,10 +11896,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.71,
+        "unified_quality_score": 34.69,
         "coding_composite_score": 37.7,
         "enterprise_agent_score": 28.0,
-        "value_efficiency_score": 32.52,
+        "value_efficiency_score": 32.5,
         "is_pareto_optimal": false
       }
     },
@@ -11936,7 +11950,7 @@
         "aa": 26.57,
         "ep": null,
         "ar": 41.18,
-        "va": 40.33
+        "va": 40.24
       },
       "capabilities": {
         "coding": 50.2,
@@ -11949,10 +11963,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 34.62,
+        "unified_quality_score": 34.58,
         "coding_composite_score": 50.2,
         "enterprise_agent_score": 43.8,
-        "value_efficiency_score": 18.73,
+        "value_efficiency_score": 18.7,
         "is_pareto_optimal": false
       }
     },
@@ -12013,23 +12027,23 @@
         "aa": 31.7,
         "ep": 27.71,
         "ar": 51.61,
-        "va": 35.93
+        "va": 35.85
       },
       "capabilities": {
         "coding": 43.2,
         "reasoning": 30.8,
         "agentic": 35.2,
-        "enterprise": 35.2,
+        "enterprise": 35.1,
         "chat": 36.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.55,
+        "unified_quality_score": 34.53,
         "coding_composite_score": 43.2,
-        "enterprise_agent_score": 35.2,
-        "value_efficiency_score": 20.32,
+        "enterprise_agent_score": 35.1,
+        "value_efficiency_score": 20.31,
         "is_pareto_optimal": false
       }
     },
@@ -12227,23 +12241,23 @@
         "aa": 20.51,
         "ep": 46.3,
         "ar": 44.71,
-        "va": 29.31
+        "va": 29.25
       },
       "capabilities": {
         "coding": 35.9,
         "reasoning": 39.6,
         "agentic": 36.3,
-        "enterprise": 29.4,
+        "enterprise": 29.3,
         "chat": 47.5
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.08,
+        "unified_quality_score": 34.06,
         "coding_composite_score": 35.9,
-        "enterprise_agent_score": 29.4,
-        "value_efficiency_score": 27.7,
+        "enterprise_agent_score": 29.3,
+        "value_efficiency_score": 27.68,
         "is_pareto_optimal": false
       }
     },
@@ -12304,23 +12318,23 @@
         "aa": 30.0,
         "ep": 34.24,
         "ar": 31.45,
-        "va": 35.0
+        "va": 34.93
       },
       "capabilities": {
         "coding": 37.3,
         "reasoning": 35.6,
-        "agentic": 28.4,
-        "enterprise": 28.0,
+        "agentic": 28.3,
+        "enterprise": 27.9,
         "chat": 32.4
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 32.74,
+        "unified_quality_score": 32.72,
         "coding_composite_score": 37.3,
-        "enterprise_agent_score": 28.0,
-        "value_efficiency_score": 22.65,
+        "enterprise_agent_score": 27.9,
+        "value_efficiency_score": 22.64,
         "is_pareto_optimal": false
       }
     },
@@ -12447,23 +12461,23 @@
         "aa": 15.84,
         "ep": 33.53,
         "ar": 67.37,
-        "va": 28.75
+        "va": 28.69
       },
       "capabilities": {
         "coding": 39.2,
         "reasoning": 29.2,
-        "agentic": 33.0,
-        "enterprise": 30.4,
+        "agentic": 32.9,
+        "enterprise": 30.3,
         "chat": 52.1
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 32.1,
+        "unified_quality_score": 32.09,
         "coding_composite_score": 39.2,
-        "enterprise_agent_score": 30.4,
-        "value_efficiency_score": 30.08,
+        "enterprise_agent_score": 30.3,
+        "value_efficiency_score": 30.07,
         "is_pareto_optimal": false
       }
     },
@@ -12514,7 +12528,7 @@
         "aa": 30.78,
         "ep": null,
         "ar": 38.34,
-        "va": 29.02
+        "va": 28.96
       },
       "capabilities": {
         "coding": 37.9,
@@ -12527,10 +12541,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 31.77,
+        "unified_quality_score": 31.75,
         "coding_composite_score": 37.9,
         "enterprise_agent_score": 29.1,
-        "value_efficiency_score": 27.4,
+        "value_efficiency_score": 27.38,
         "is_pareto_optimal": false
       }
     },
@@ -12591,12 +12605,12 @@
         "aa": 28.44,
         "ep": 36.15,
         "ar": 27.93,
-        "va": 32.13
+        "va": 32.07
       },
       "capabilities": {
         "coding": 35.7,
         "reasoning": 34.5,
-        "agentic": 23.6,
+        "agentic": 23.5,
         "enterprise": 26.4,
         "chat": 30.5
       },
@@ -12604,10 +12618,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 31.6,
+        "unified_quality_score": 31.58,
         "coding_composite_score": 35.7,
         "enterprise_agent_score": 26.4,
-        "value_efficiency_score": 24.42,
+        "value_efficiency_score": 24.41,
         "is_pareto_optimal": false
       }
     },
@@ -12668,23 +12682,23 @@
         "aa": 15.84,
         "ep": 36.87,
         "ar": 51.09,
-        "va": 30.37
+        "va": 30.31
       },
       "capabilities": {
         "coding": 35.4,
         "reasoning": 31.5,
-        "agentic": 36.1,
-        "enterprise": 33.9,
+        "agentic": 36.0,
+        "enterprise": 33.8,
         "chat": 49.7
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 31.07,
+        "unified_quality_score": 31.05,
         "coding_composite_score": 35.4,
-        "enterprise_agent_score": 33.9,
-        "value_efficiency_score": 20.71,
+        "enterprise_agent_score": 33.8,
+        "value_efficiency_score": 20.7,
         "is_pareto_optimal": false
       }
     },
@@ -12735,12 +12749,12 @@
         "aa": 22.84,
         "ep": null,
         "ar": 42.78,
-        "va": 33.76
+        "va": 33.69
       },
       "capabilities": {
         "coding": 38.3,
         "reasoning": 28.5,
-        "agentic": 40.8,
+        "agentic": 40.7,
         "enterprise": 36.8,
         "chat": 44.6
       },
@@ -12748,10 +12762,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 31.01,
+        "unified_quality_score": 30.99,
         "coding_composite_score": 38.3,
         "enterprise_agent_score": 36.8,
-        "value_efficiency_score": 29.06,
+        "value_efficiency_score": 29.04,
         "is_pareto_optimal": false
       }
     },
@@ -12878,12 +12892,12 @@
         "aa": 24.13,
         "ep": 26.4,
         "ar": 58.51,
-        "va": 27.36
+        "va": 27.31
       },
       "capabilities": {
         "coding": 37.9,
         "reasoning": 28.2,
-        "agentic": 31.6,
+        "agentic": 31.5,
         "enterprise": 28.3,
         "chat": 43.0
       },
@@ -12891,10 +12905,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 30.78,
+        "unified_quality_score": 30.76,
         "coding_composite_score": 37.9,
         "enterprise_agent_score": 28.3,
-        "value_efficiency_score": 35.17,
+        "value_efficiency_score": 35.15,
         "is_pareto_optimal": false
       }
     },
@@ -12955,23 +12969,23 @@
         "aa": 23.7,
         "ep": 25.68,
         "ar": 49.96,
-        "va": 33.45
+        "va": 33.38
       },
       "capabilities": {
         "coding": 40.0,
         "reasoning": 27.9,
-        "agentic": 36.8,
-        "enterprise": 36.5,
+        "agentic": 36.7,
+        "enterprise": 36.4,
         "chat": 39.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 30.67,
+        "unified_quality_score": 30.65,
         "coding_composite_score": 40.0,
-        "enterprise_agent_score": 36.5,
-        "value_efficiency_score": 20.83,
+        "enterprise_agent_score": 36.4,
+        "value_efficiency_score": 20.82,
         "is_pareto_optimal": false
       }
     },
@@ -13032,12 +13046,12 @@
         "aa": 5.01,
         "ep": 34.45,
         "ar": 66.53,
-        "va": 32.53
+        "va": 32.46
       },
       "capabilities": {
         "coding": 44.4,
         "reasoning": 29.6,
-        "agentic": 35.9,
+        "agentic": 35.8,
         "enterprise": 32.9,
         "chat": 50.5
       },
@@ -13045,10 +13059,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 29.95,
+        "unified_quality_score": 29.93,
         "coding_composite_score": 44.4,
         "enterprise_agent_score": 32.9,
-        "value_efficiency_score": 31.42,
+        "value_efficiency_score": 31.4,
         "is_pareto_optimal": false
       }
     },
@@ -13099,23 +13113,23 @@
         "aa": 25.54,
         "ep": null,
         "ar": 36.41,
-        "va": 28.75
+        "va": 28.69
       },
       "capabilities": {
         "coding": 36.8,
         "reasoning": 30.9,
-        "agentic": 36.4,
-        "enterprise": 32.3,
+        "agentic": 36.3,
+        "enterprise": 32.2,
         "chat": 37.7
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 29.02,
+        "unified_quality_score": 28.99,
         "coding_composite_score": 36.8,
-        "enterprise_agent_score": 32.3,
-        "value_efficiency_score": 39.31,
+        "enterprise_agent_score": 32.2,
+        "value_efficiency_score": 39.27,
         "is_pareto_optimal": false
       }
     },
@@ -13176,23 +13190,23 @@
         "aa": 22.52,
         "ep": 20.85,
         "ar": 51.45,
-        "va": 32.13
+        "va": 32.07
       },
       "capabilities": {
         "coding": 36.6,
         "reasoning": 24.4,
-        "agentic": 48.4,
-        "enterprise": 37.1,
+        "agentic": 48.3,
+        "enterprise": 37.0,
         "chat": 36.6
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 28.76,
+        "unified_quality_score": 28.75,
         "coding_composite_score": 36.6,
-        "enterprise_agent_score": 37.1,
-        "value_efficiency_score": 26.66,
+        "enterprise_agent_score": 37.0,
+        "value_efficiency_score": 26.65,
         "is_pareto_optimal": false
       }
     },
@@ -13253,23 +13267,23 @@
         "aa": 17.47,
         "ep": 39.29,
         "ar": 62.36,
-        "va": 5.93
+        "va": 5.89
       },
       "capabilities": {
         "coding": 34.6,
         "reasoning": 33.8,
         "agentic": 20.7,
-        "enterprise": 11.2,
+        "enterprise": 11.1,
         "chat": 49.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 27.86,
+        "unified_quality_score": 27.85,
         "coding_composite_score": 34.6,
-        "enterprise_agent_score": 11.2,
-        "value_efficiency_score": 16.78,
+        "enterprise_agent_score": 11.1,
+        "value_efficiency_score": 16.77,
         "is_pareto_optimal": false
       }
     },
@@ -13330,22 +13344,22 @@
         "aa": 22.84,
         "ep": 26.64,
         "ar": 40.33,
-        "va": 25.76
+        "va": 25.72
       },
       "capabilities": {
         "coding": 34.3,
         "reasoning": 26.5,
-        "agentic": 28.8,
-        "enterprise": 27.4,
+        "agentic": 28.7,
+        "enterprise": 27.3,
         "chat": 30.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 27.33,
+        "unified_quality_score": 27.32,
         "coding_composite_score": 34.3,
-        "enterprise_agent_score": 27.4,
+        "enterprise_agent_score": 27.3,
         "value_efficiency_score": 13.39,
         "is_pareto_optimal": false
       }
@@ -13413,7 +13427,7 @@
         "coding": 31.5,
         "reasoning": 37.3,
         "agentic": 7.5,
-        "enterprise": 9.1,
+        "enterprise": 9.0,
         "chat": 39.7
       },
       "composite": {
@@ -13422,7 +13436,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 26.77,
         "coding_composite_score": 31.5,
-        "enterprise_agent_score": 9.1,
+        "enterprise_agent_score": 9.0,
         "value_efficiency_score": 20.78,
         "is_pareto_optimal": false
       }
@@ -13484,7 +13498,7 @@
         "aa": 24.62,
         "ep": 17.63,
         "ar": 46.77,
-        "va": 27.36
+        "va": 27.31
       },
       "capabilities": {
         "coding": 34.7,
@@ -13497,10 +13511,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 26.53,
+        "unified_quality_score": 26.52,
         "coding_composite_score": 34.7,
         "enterprise_agent_score": 21.5,
-        "value_efficiency_score": 14.16,
+        "value_efficiency_score": 14.15,
         "is_pareto_optimal": false
       }
     },
@@ -13684,23 +13698,23 @@
         "aa": 13.08,
         "ep": 32.13,
         "ar": 26.03,
-        "va": 25.02
+        "va": 24.98
       },
       "capabilities": {
         "coding": 27.4,
         "reasoning": 25.1,
-        "agentic": 18.3,
-        "enterprise": 19.4,
+        "agentic": 18.2,
+        "enterprise": 19.3,
         "chat": 25.8
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 23.72,
+        "unified_quality_score": 23.71,
         "coding_composite_score": 27.4,
-        "enterprise_agent_score": 19.4,
-        "value_efficiency_score": 22.23,
+        "enterprise_agent_score": 19.3,
+        "value_efficiency_score": 22.22,
         "is_pareto_optimal": false
       }
     },
@@ -13751,23 +13765,23 @@
         "aa": 18.53,
         "ep": null,
         "ar": 30.04,
-        "va": 20.88
+        "va": 20.83
       },
       "capabilities": {
         "coding": 27.5,
         "reasoning": 23.1,
         "agentic": 25.6,
-        "enterprise": 22.5,
+        "enterprise": 22.4,
         "chat": 34.2
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 21.84,
+        "unified_quality_score": 21.82,
         "coding_composite_score": 27.5,
-        "enterprise_agent_score": 22.5,
-        "value_efficiency_score": 29.59,
+        "enterprise_agent_score": 22.4,
+        "value_efficiency_score": 29.56,
         "is_pareto_optimal": false
       }
     },
@@ -13951,23 +13965,23 @@
         "aa": 17.47,
         "ep": null,
         "ar": 40.11,
-        "va": 8.22
+        "va": 8.19
       },
       "capabilities": {
         "coding": 27.6,
         "reasoning": 24.2,
         "agentic": 11.7,
-        "enterprise": 10.1,
+        "enterprise": 10.0,
         "chat": 41.8
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 19.02,
+        "unified_quality_score": 19.01,
         "coding_composite_score": 27.6,
-        "enterprise_agent_score": 10.1,
-        "value_efficiency_score": 16.81,
+        "enterprise_agent_score": 10.0,
+        "value_efficiency_score": 16.8,
         "is_pareto_optimal": false
       }
     },
@@ -14091,12 +14105,12 @@
         "aa": 21.56,
         "ep": 11.56,
         "ar": 13.2,
-        "va": 24.38
+        "va": 24.33
       },
       "capabilities": {
         "coding": 22.0,
         "reasoning": 17.7,
-        "agentic": 26.6,
+        "agentic": 26.5,
         "enterprise": 23.3,
         "chat": 12.9
       },
@@ -14104,10 +14118,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 18.01,
+        "unified_quality_score": 18.0,
         "coding_composite_score": 22.0,
         "enterprise_agent_score": 23.3,
-        "value_efficiency_score": 14.64,
+        "value_efficiency_score": 14.63,
         "is_pareto_optimal": false
       }
     },
@@ -14221,23 +14235,23 @@
         "aa": 8.06,
         "ep": null,
         "ar": 20.98,
-        "va": 22.55
+        "va": 22.51
       },
       "capabilities": {
         "coding": 22.4,
         "reasoning": 14.2,
-        "agentic": 33.8,
-        "enterprise": 29.5,
+        "agentic": 33.7,
+        "enterprise": 29.4,
         "chat": 21.7
       },
       "composite": {
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 16.0,
+        "unified_quality_score": 15.99,
         "coding_composite_score": 22.4,
-        "enterprise_agent_score": 29.5,
-        "value_efficiency_score": 10.07,
+        "enterprise_agent_score": 29.4,
+        "value_efficiency_score": 10.06,
         "is_pareto_optimal": false
       }
     },
@@ -14421,23 +14435,23 @@
         "aa": 18.27,
         "ep": 5.5,
         "ar": 11.71,
-        "va": 20.42
+        "va": 20.38
       },
       "capabilities": {
         "coding": 23.1,
         "reasoning": 12.6,
-        "agentic": 23.3,
-        "enterprise": 19.5,
+        "agentic": 23.2,
+        "enterprise": 19.4,
         "chat": 10.0
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 13.99,
+        "unified_quality_score": 13.98,
         "coding_composite_score": 23.1,
-        "enterprise_agent_score": 19.5,
-        "value_efficiency_score": 13.11,
+        "enterprise_agent_score": 19.4,
+        "value_efficiency_score": 13.1,
         "is_pareto_optimal": false
       }
     },
@@ -14488,12 +14502,12 @@
         "aa": 8.06,
         "ep": null,
         "ar": 17.77,
-        "va": 16.46
+        "va": 16.43
       },
       "capabilities": {
         "coding": 19.6,
         "reasoning": 13.7,
-        "agentic": 19.5,
+        "agentic": 19.4,
         "enterprise": 17.4,
         "chat": 19.5
       },
@@ -14501,10 +14515,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 13.14,
+        "unified_quality_score": 13.13,
         "coding_composite_score": 19.6,
         "enterprise_agent_score": 17.4,
-        "value_efficiency_score": 13.79,
+        "value_efficiency_score": 13.77,
         "is_pareto_optimal": false
       }
     },
@@ -14565,22 +14579,22 @@
         "aa": 15.84,
         "ep": 5.68,
         "ar": 3.25,
-        "va": 18.13
+        "va": 18.1
       },
       "capabilities": {
         "coding": 16.1,
         "reasoning": 11.6,
         "agentic": 14.9,
-        "enterprise": 17.6,
+        "enterprise": 17.5,
         "chat": 3.9
       },
       "composite": {
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 11.48,
+        "unified_quality_score": 11.47,
         "coding_composite_score": 16.1,
-        "enterprise_agent_score": 17.6,
+        "enterprise_agent_score": 17.5,
         "value_efficiency_score": 10.0,
         "is_pareto_optimal": false
       }
@@ -14642,7 +14656,7 @@
         "aa": 14.65,
         "ep": 3.25,
         "ar": 10.66,
-        "va": 15.69
+        "va": 15.66
       },
       "capabilities": {
         "coding": 15.7,
@@ -14655,10 +14669,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 10.89,
+        "unified_quality_score": 10.88,
         "coding_composite_score": 15.7,
         "enterprise_agent_score": 15.3,
-        "value_efficiency_score": 11.64,
+        "value_efficiency_score": 11.63,
         "is_pareto_optimal": false
       }
     },

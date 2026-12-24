@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-24T03:55:20Z",
+  "updated_at": "2026-12-24T18:00:04Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -7242,7 +7242,7 @@
     },
     {
       "canonical_id": "moonshot-kimi-k3-2-flash-max",
-      "display_name": "Kimi K3.2 Flash Max",
+      "display_name": "Kimi K3.2 Flash (Max)",
       "provider": "Moonshot AI",
       "release_date": "2026-12-21",
       "license": "Proprietary",
@@ -7257,7 +7257,9 @@
           "Kimi K3.2 Flash Max"
         ],
         "epoch": [],
-        "arena": [],
+        "arena": [
+          "Kimi K3.2 Flash (Max)"
+        ],
         "vals": []
       }
     }

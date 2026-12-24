@@ -1,28 +1,28 @@
 {
   "schema_version": "1.2.0",
-  "generated_at": "2026-12-23T18:21:06Z",
+  "generated_at": "2026-12-24T03:55:20Z",
   "sources_metadata": {
     "artificial_analysis": {
-      "last_updated": "2026-12-23T18:20:53Z",
+      "last_updated": "2026-12-24T03:55:07Z",
       "status": "live",
       "url": "https://artificialanalysis.ai/",
       "methodology_url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
     },
     "epoch": {
-      "last_updated": "2026-12-23T18:20:54Z",
+      "last_updated": "2026-12-24T03:55:08Z",
       "release": "2026-12-21",
       "status": "live",
       "url": "https://epoch.ai/eci",
       "methodology_url": "https://epoch.ai/benchmarks/about"
     },
     "arena": {
-      "last_updated": "2026-12-23T18:20:57Z",
+      "last_updated": "2026-12-24T03:55:10Z",
       "status": "live",
       "url": "https://arena.ai/leaderboard",
       "hf_url": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard"
     },
     "vals": {
-      "last_updated": "2026-12-23T18:20:54Z",
+      "last_updated": "2026-12-24T03:55:08Z",
       "status": "live",
       "url": "https://www.vals.ai/benchmarks",
       "methodology_url": "https://www.vals.ai/methodology"
@@ -83,7 +83,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 93.71,
+        "aa": 93.7,
         "ep": 98.34,
         "ar": 98.54,
         "va": 98.43
@@ -160,7 +160,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 95.2,
+        "aa": 95.19,
         "ep": 94.42,
         "ar": 95.86,
         "va": 96.1
@@ -307,7 +307,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 95.2,
+        "aa": 95.19,
         "ep": 93.98,
         "ar": 93.73,
         "va": 95.86
@@ -384,7 +384,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 95.2,
+        "aa": 95.19,
         "ep": 90.45,
         "ar": 88.64,
         "va": 95.33
@@ -461,7 +461,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 91.24,
+        "aa": 91.23,
         "ep": 92.22,
         "ar": 91.94,
         "va": 94.54
@@ -692,7 +692,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 88.55,
+        "aa": 88.54,
         "ep": 85.52,
         "ar": 87.65,
         "va": 90.96
@@ -762,7 +762,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 91.24,
+        "aa": 91.23,
         "ep": 88.18,
         "ar": null,
         "va": 91.59
@@ -833,7 +833,7 @@
         "vals": null
       },
       "normalized_pillars": {
-        "aa": 89.89,
+        "aa": 89.88,
         "ep": 89.97,
         "ar": 95.3,
         "va": null
@@ -987,7 +987,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 88.55,
+        "aa": 88.54,
         "ep": 89.41,
         "ar": 82.48,
         "va": 81.73
@@ -1064,7 +1064,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 95.2,
+        "aa": 95.19,
         "ep": 92.58,
         "ar": 43.65,
         "va": 88.49
@@ -1141,7 +1141,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 79.34,
+        "aa": 79.27,
         "ep": 82.7,
         "ar": 92.38,
         "va": 89.69
@@ -1157,10 +1157,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 84.89,
+        "unified_quality_score": 84.87,
         "coding_composite_score": 83.5,
         "enterprise_agent_score": 88.7,
-        "value_efficiency_score": 43.68,
+        "value_efficiency_score": 43.67,
         "is_pareto_optimal": false
       }
     },
@@ -1627,6 +1627,83 @@
       }
     },
     {
+      "id": "google-gemini-4-hydrogen-xhigh",
+      "display_name": "Gemini 4 Hydrogen (xhigh)",
+      "provider": "Google",
+      "release_date": "2026-11-12",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "xhigh",
+      "pricing": {
+        "input_per_1m_usd": 0.948,
+        "output_per_1m_usd": 4.74,
+        "blended_per_1m_usd": 1.896
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 40.55
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 51.0,
+          "coding_index": 60.48,
+          "math_index": 66.96
+        },
+        "epoch": {
+          "eci": 165.63,
+          "eci_ci_low": 162.99,
+          "eci_ci_high": 168.51,
+          "coding_eci": 164.69,
+          "math_eci": 165.87,
+          "reasoning_eci": 165.11,
+          "agentic_eci": 165.47,
+          "knowledge_eci": 166.06,
+          "benchmarks_evaluated": 21
+        },
+        "arena": {
+          "text_elo": 1507,
+          "text_ci_lower": 1500,
+          "text_ci_upper": 1513,
+          "coding_elo": 1512,
+          "vision_elo": null,
+          "votes": 13898
+        },
+        "vals": {
+          "vals_index": 67.3,
+          "finance_agent": 65.1,
+          "legal_bench": 61.1,
+          "tax_agent": 52.3,
+          "vibe_code": 76.2,
+          "cost_per_test_usd": 7.69
+        }
+      },
+      "normalized_pillars": {
+        "aa": 79.27,
+        "ep": 80.69,
+        "ar": 83.27,
+        "va": 89.42
+      },
+      "capabilities": {
+        "coding": 79.6,
+        "reasoning": 80.6,
+        "agentic": 86.4,
+        "enterprise": 90.0,
+        "chat": 83.7
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 82.83,
+        "coding_composite_score": 79.6,
+        "enterprise_agent_score": 90.0,
+        "value_efficiency_score": 49.2,
+        "is_pareto_optimal": true
+      }
+    },
+    {
       "id": "anthropic-claude-fable-5-1-xhigh",
       "display_name": "Claude Fable 5.1 (xHigh)",
       "provider": "Anthropic",
@@ -1680,7 +1757,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 77.79,
+        "aa": 77.71,
         "ep": 81.68,
         "ar": 86.35,
         "va": 86.47
@@ -1696,88 +1773,11 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 82.41,
+        "unified_quality_score": 82.39,
         "coding_composite_score": 86.0,
         "enterprise_agent_score": 83.7,
-        "value_efficiency_score": 32.72,
+        "value_efficiency_score": 32.71,
         "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "google-gemini-4-hydrogen-xhigh",
-      "display_name": "Gemini 4 Hydrogen (xhigh)",
-      "provider": "Google",
-      "release_date": "2026-11-12",
-      "license": "Proprietary",
-      "is_open_weights": false,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "xhigh",
-      "pricing": {
-        "input_per_1m_usd": 0.948,
-        "output_per_1m_usd": 4.74,
-        "blended_per_1m_usd": 1.896
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 40.55
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 50.0,
-          "coding_index": 60.48,
-          "math_index": 66.96
-        },
-        "epoch": {
-          "eci": 165.63,
-          "eci_ci_low": 162.99,
-          "eci_ci_high": 168.51,
-          "coding_eci": 164.69,
-          "math_eci": 165.87,
-          "reasoning_eci": 165.11,
-          "agentic_eci": 165.47,
-          "knowledge_eci": 166.06,
-          "benchmarks_evaluated": 21
-        },
-        "arena": {
-          "text_elo": 1507,
-          "text_ci_lower": 1500,
-          "text_ci_upper": 1513,
-          "coding_elo": 1512,
-          "vision_elo": null,
-          "votes": 13898
-        },
-        "vals": {
-          "vals_index": 67.3,
-          "finance_agent": 65.1,
-          "legal_bench": 61.1,
-          "tax_agent": 52.3,
-          "vibe_code": 76.2,
-          "cost_per_test_usd": 7.69
-        }
-      },
-      "normalized_pillars": {
-        "aa": 77.79,
-        "ep": 80.69,
-        "ar": 83.27,
-        "va": 89.42
-      },
-      "capabilities": {
-        "coding": 79.6,
-        "reasoning": 80.3,
-        "agentic": 86.4,
-        "enterprise": 90.0,
-        "chat": 83.7
-      },
-      "composite": {
-        "sources_present": 4,
-        "coverage_ratio": 1.0,
-        "provisional_ranking": false,
-        "unified_quality_score": 82.39,
-        "coding_composite_score": 79.6,
-        "enterprise_agent_score": 90.0,
-        "value_efficiency_score": 48.94,
-        "is_pareto_optimal": true
       }
     },
     {
@@ -1977,7 +1977,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 77.79,
+        "aa": 77.71,
         "ep": 80.95,
         "ar": 75.68,
         "va": 90.41
@@ -1993,10 +1993,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 81.58,
+        "unified_quality_score": 81.55,
         "coding_composite_score": 82.8,
         "enterprise_agent_score": 82.1,
-        "value_efficiency_score": 39.97,
+        "value_efficiency_score": 39.96,
         "is_pareto_optimal": false
       }
     },
@@ -2516,7 +2516,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 77.79,
+        "aa": 77.71,
         "ep": 83.82,
         "ar": 69.54,
         "va": 73.21
@@ -2532,10 +2532,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 77.22,
+        "unified_quality_score": 77.19,
         "coding_composite_score": 74.6,
         "enterprise_agent_score": 58.2,
-        "value_efficiency_score": 39.74,
+        "value_efficiency_score": 39.72,
         "is_pareto_optimal": false
       }
     },
@@ -2663,14 +2663,14 @@
         "vals": null
       },
       "normalized_pillars": {
-        "aa": 79.34,
+        "aa": 79.27,
         "ep": 79.45,
         "ar": 81.73,
         "va": null
       },
       "capabilities": {
         "coding": 77.8,
-        "reasoning": 77.4,
+        "reasoning": 77.3,
         "agentic": 75.2,
         "enterprise": null,
         "chat": 81.3
@@ -2679,10 +2679,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 77.07,
+        "unified_quality_score": 77.05,
         "coding_composite_score": 77.8,
-        "enterprise_agent_score": 74.09,
-        "value_efficiency_score": 50.68,
+        "enterprise_agent_score": 74.06,
+        "value_efficiency_score": 50.66,
         "is_pareto_optimal": false
       }
     },
@@ -3032,7 +3032,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 63.7,
+        "aa": 63.63,
         "ep": 72.51,
         "ar": 88.92,
         "va": 81.06
@@ -3048,10 +3048,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 74.47,
+        "unified_quality_score": 74.44,
         "coding_composite_score": 73.4,
         "enterprise_agent_score": 80.0,
-        "value_efficiency_score": 34.51,
+        "value_efficiency_score": 34.5,
         "is_pareto_optimal": false
       }
     },
@@ -3252,7 +3252,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 70.64,
+        "aa": 70.63,
         "ep": 84.06,
         "ar": 65.35,
         "va": 68.04
@@ -3631,7 +3631,7 @@
         "vals": null
       },
       "normalized_pillars": {
-        "aa": 64.98,
+        "aa": 64.97,
         "ep": 76.49,
         "ar": 81.73,
         "va": null
@@ -3649,7 +3649,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 70.75,
         "coding_composite_score": 65.2,
-        "enterprise_agent_score": 67.19,
+        "enterprise_agent_score": 67.18,
         "value_efficiency_score": 56.26,
         "is_pareto_optimal": true
       }
@@ -3708,7 +3708,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 66.65,
+        "aa": 66.64,
         "ep": 73.72,
         "ar": 82.16,
         "va": 64.28
@@ -3921,7 +3921,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 62.43,
+        "aa": 62.29,
         "ep": 67.95,
         "ar": null,
         "va": 77.11
@@ -3937,10 +3937,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 67.61,
+        "unified_quality_score": 67.56,
         "coding_composite_score": 66.9,
         "enterprise_agent_score": 73.4,
-        "value_efficiency_score": 39.91,
+        "value_efficiency_score": 39.88,
         "is_pareto_optimal": false
       }
     },
@@ -4082,6 +4082,66 @@
       }
     },
     {
+      "id": "deepseek-v4-1-flash-1214-max",
+      "display_name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "provider": "DeepSeek",
+      "release_date": "2026-12-14",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 0.258,
+        "output_per_1m_usd": 1.29,
+        "blended_per_1m_usd": 0.516
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 27.58
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 40.0,
+          "coding_index": 45.92,
+          "math_index": 50.84
+        },
+        "epoch": null,
+        "arena": null,
+        "vals": {
+          "vals_index": 61.46,
+          "finance_agent": 59.0,
+          "legal_bench": 47.94,
+          "tax_agent": 35.65,
+          "vibe_code": 78.67,
+          "cost_per_test_usd": 0.87
+        }
+      },
+      "normalized_pillars": {
+        "aa": 63.63,
+        "ep": null,
+        "ar": null,
+        "va": 76.64
+      },
+      "capabilities": {
+        "coding": 65.4,
+        "reasoning": 59.9,
+        "agentic": 67.2,
+        "enterprise": 71.7,
+        "chat": null
+      },
+      "composite": {
+        "sources_present": 2,
+        "coverage_ratio": 0.5,
+        "provisional_ranking": false,
+        "unified_quality_score": 66.15,
+        "coding_composite_score": 65.4,
+        "enterprise_agent_score": 71.7,
+        "value_efficiency_score": 51.68,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "anthropic-claude-fable-5-1-low",
       "display_name": "Claude Fable 5.1 (Low)",
       "provider": "Anthropic",
@@ -4135,7 +4195,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 60.87,
+        "aa": 60.8,
         "ep": 71.66,
         "ar": 58.92,
         "va": 66.77
@@ -4151,10 +4211,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 65.29,
+        "unified_quality_score": 65.27,
         "coding_composite_score": 64.6,
         "enterprise_agent_score": 65.7,
-        "value_efficiency_score": 28.94,
+        "value_efficiency_score": 28.93,
         "is_pareto_optimal": false
       }
     },
@@ -4225,66 +4285,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-max",
-      "display_name": "DeepSeek V4.1 Flash 1214 (Max)",
-      "provider": "DeepSeek",
-      "release_date": "2026-12-14",
-      "license": "MIT",
-      "is_open_weights": true,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 0.258,
-        "output_per_1m_usd": 1.29,
-        "blended_per_1m_usd": 0.516
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 27.58
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 38.0,
-          "coding_index": 45.92,
-          "math_index": 50.84
-        },
-        "epoch": null,
-        "arena": null,
-        "vals": {
-          "vals_index": 61.46,
-          "finance_agent": 59.0,
-          "legal_bench": 47.94,
-          "tax_agent": 35.65,
-          "vibe_code": 78.67,
-          "cost_per_test_usd": 0.87
-        }
-      },
-      "normalized_pillars": {
-        "aa": 60.87,
-        "ep": null,
-        "ar": null,
-        "va": 76.64
-      },
-      "capabilities": {
-        "coding": 65.4,
-        "reasoning": 58.7,
-        "agentic": 67.2,
-        "enterprise": 71.7,
-        "chat": null
-      },
-      "composite": {
-        "sources_present": 2,
-        "coverage_ratio": 0.5,
-        "provisional_ranking": false,
-        "unified_quality_score": 64.88,
-        "coding_composite_score": 65.4,
-        "enterprise_agent_score": 71.7,
-        "value_efficiency_score": 50.69,
-        "is_pareto_optimal": false
-      }
-    },
-    {
       "id": "openai-gpt-5-5-high",
       "display_name": "GPT-5.5 (High)",
       "provider": "OpenAI",
@@ -4334,7 +4334,7 @@
       },
       "capabilities": {
         "coding": 63.2,
-        "reasoning": 65.8,
+        "reasoning": 65.9,
         "agentic": 53.4,
         "enterprise": null,
         "chat": 67.9
@@ -4537,7 +4537,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 53.65,
+        "aa": 53.58,
         "ep": 62.01,
         "ar": 79.08,
         "va": 67.69
@@ -4553,10 +4553,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 63.48,
+        "unified_quality_score": 63.46,
         "coding_composite_score": 67.8,
         "enterprise_agent_score": 63.2,
-        "value_efficiency_score": 34.77,
+        "value_efficiency_score": 34.75,
         "is_pareto_optimal": false
       }
     },
@@ -4946,83 +4946,6 @@
       }
     },
     {
-      "id": "anthropic-claude-haiku-5-5-max",
-      "display_name": "Claude Haiku 5.5 (Max)",
-      "provider": "Anthropic",
-      "release_date": "2026-10-12",
-      "license": "Proprietary",
-      "is_open_weights": false,
-      "context_window": 1000000,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 0.8,
-        "output_per_1m_usd": 4.0,
-        "blended_per_1m_usd": 1.6
-      },
-      "performance": {
-        "output_tokens_per_sec": 241.0,
-        "ttft_seconds": 0.42
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 34.0,
-          "coding_index": 48.6,
-          "math_index": 53.2
-        },
-        "epoch": {
-          "eci": 160.05,
-          "eci_ci_low": 157.88,
-          "eci_ci_high": 162.42,
-          "coding_eci": 162.96,
-          "math_eci": 160.05,
-          "reasoning_eci": 158.45,
-          "agentic_eci": 162.36,
-          "knowledge_eci": 157.46,
-          "benchmarks_evaluated": 22
-        },
-        "arena": {
-          "text_elo": 1446,
-          "text_ci_lower": 1440,
-          "text_ci_upper": 1452,
-          "coding_elo": 1472,
-          "vision_elo": 1375,
-          "votes": 42800
-        },
-        "vals": {
-          "vals_index": 57.18,
-          "finance_agent": 54.89,
-          "legal_bench": 44.6,
-          "tax_agent": 33.16,
-          "vibe_code": 73.19,
-          "cost_per_test_usd": 3.17
-        }
-      },
-      "normalized_pillars": {
-        "aa": 53.65,
-        "ep": 68.98,
-        "ar": 58.51,
-        "va": 66.6
-      },
-      "capabilities": {
-        "coding": 67.7,
-        "reasoning": 64.7,
-        "agentic": 65.1,
-        "enterprise": 62.6,
-        "chat": 58.7
-      },
-      "composite": {
-        "sources_present": 4,
-        "coverage_ratio": 1.0,
-        "provisional_ranking": false,
-        "unified_quality_score": 62.22,
-        "coding_composite_score": 67.7,
-        "enterprise_agent_score": 62.6,
-        "value_efficiency_score": 38.15,
-        "is_pareto_optimal": false
-      }
-    },
-    {
       "id": "anthropic-claude-opus-5-5-low",
       "display_name": "Claude Opus 5.5 (Low)",
       "provider": "Anthropic",
@@ -5100,6 +5023,83 @@
       }
     },
     {
+      "id": "anthropic-claude-haiku-5-5-max",
+      "display_name": "Claude Haiku 5.5 (Max)",
+      "provider": "Anthropic",
+      "release_date": "2026-10-12",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 0.8,
+        "output_per_1m_usd": 4.0,
+        "blended_per_1m_usd": 1.6
+      },
+      "performance": {
+        "output_tokens_per_sec": 241.0,
+        "ttft_seconds": 0.42
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 34.0,
+          "coding_index": 48.6,
+          "math_index": 53.2
+        },
+        "epoch": {
+          "eci": 160.05,
+          "eci_ci_low": 157.88,
+          "eci_ci_high": 162.42,
+          "coding_eci": 162.96,
+          "math_eci": 160.05,
+          "reasoning_eci": 158.45,
+          "agentic_eci": 162.36,
+          "knowledge_eci": 157.46,
+          "benchmarks_evaluated": 22
+        },
+        "arena": {
+          "text_elo": 1446,
+          "text_ci_lower": 1440,
+          "text_ci_upper": 1452,
+          "coding_elo": 1472,
+          "vision_elo": 1375,
+          "votes": 42800
+        },
+        "vals": {
+          "vals_index": 57.18,
+          "finance_agent": 54.89,
+          "legal_bench": 44.6,
+          "tax_agent": 33.16,
+          "vibe_code": 73.19,
+          "cost_per_test_usd": 3.17
+        }
+      },
+      "normalized_pillars": {
+        "aa": 53.58,
+        "ep": 68.98,
+        "ar": 58.51,
+        "va": 66.6
+      },
+      "capabilities": {
+        "coding": 67.7,
+        "reasoning": 64.7,
+        "agentic": 65.1,
+        "enterprise": 62.6,
+        "chat": 58.7
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 62.19,
+        "coding_composite_score": 67.7,
+        "enterprise_agent_score": 62.6,
+        "value_efficiency_score": 38.13,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "anthropic-claude-opus-4-6-high",
       "display_name": "Claude Opus 4.6 (High)",
       "provider": "Anthropic",
@@ -5130,10 +5130,10 @@
           "eci_ci_high": 157.84,
           "coding_eci": 157.3,
           "math_eci": null,
-          "reasoning_eci": null,
+          "reasoning_eci": 157.25,
           "agentic_eci": 156.14,
           "knowledge_eci": 155.85,
-          "benchmarks_evaluated": 4
+          "benchmarks_evaluated": 6
         },
         "arena": {
           "text_elo": 1503,
@@ -5160,7 +5160,7 @@
       },
       "capabilities": {
         "coding": 69.1,
-        "reasoning": 57.0,
+        "reasoning": 58.4,
         "agentic": 60.4,
         "enterprise": 58.5,
         "chat": 73.9
@@ -5297,7 +5297,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 57.93,
+        "aa": 57.92,
         "ep": 58.78,
         "ar": 75.01,
         "va": 63.11
@@ -5842,6 +5842,72 @@
       }
     },
     {
+      "id": "deepseek-v4-1-flash-max",
+      "display_name": "DeepSeek-V4.1-Flash-20260910 (Max)",
+      "provider": "DeepSeek",
+      "release_date": "2026-09-10",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": null,
+        "output_per_1m_usd": null,
+        "blended_per_1m_usd": null
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": null
+      },
+      "benchmarks": {
+        "artificial_analysis": null,
+        "epoch": {
+          "eci": 156.66,
+          "eci_ci_low": 154.74,
+          "eci_ci_high": 158.67,
+          "coding_eci": 157.14,
+          "math_eci": 156.0,
+          "reasoning_eci": 157.81,
+          "agentic_eci": 158.24,
+          "knowledge_eci": 156.15,
+          "benchmarks_evaluated": 20
+        },
+        "arena": {
+          "text_elo": 1463,
+          "text_ci_lower": 1457,
+          "text_ci_upper": 1469,
+          "coding_elo": 1503,
+          "vision_elo": 1278,
+          "votes": 13471
+        },
+        "vals": null
+      },
+      "normalized_pillars": {
+        "aa": null,
+        "ep": 59.91,
+        "ar": 70.53,
+        "va": null
+      },
+      "capabilities": {
+        "coding": 64.6,
+        "reasoning": 60.2,
+        "agentic": 61.3,
+        "enterprise": null,
+        "chat": 62.5
+      },
+      "composite": {
+        "sources_present": 2,
+        "coverage_ratio": 0.5,
+        "provisional_ranking": false,
+        "unified_quality_score": 60.48,
+        "coding_composite_score": 64.6,
+        "enterprise_agent_score": 58.35,
+        "value_efficiency_score": 45.36,
+        "is_pareto_optimal": false
+      }
+    },
+    {
       "id": "anthropic-claude-sonnet-5-xhigh",
       "display_name": "Claude Sonnet 5 (xHigh)",
       "provider": "Anthropic",
@@ -5895,7 +5961,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 61.72,
+        "aa": 61.58,
         "ep": 54.99,
         "ar": 55.9,
         "va": 68.4
@@ -5911,76 +5977,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 60.5,
+        "unified_quality_score": 60.46,
         "coding_composite_score": 66.5,
         "enterprise_agent_score": 65.1,
-        "value_efficiency_score": 29.64,
-        "is_pareto_optimal": false
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-max",
-      "display_name": "DeepSeek-V4.1-Flash-20260910 (Max)",
-      "provider": "DeepSeek",
-      "release_date": "2026-09-10",
-      "license": "MIT",
-      "is_open_weights": true,
-      "context_window": 1048576,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": null,
-        "output_per_1m_usd": null,
-        "blended_per_1m_usd": null
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": null
-      },
-      "benchmarks": {
-        "artificial_analysis": null,
-        "epoch": {
-          "eci": 156.66,
-          "eci_ci_low": 154.74,
-          "eci_ci_high": 158.67,
-          "coding_eci": 157.14,
-          "math_eci": 156.0,
-          "reasoning_eci": 157.81,
-          "agentic_eci": 158.24,
-          "knowledge_eci": 156.15,
-          "benchmarks_evaluated": 20
-        },
-        "arena": {
-          "text_elo": 1463,
-          "text_ci_lower": 1457,
-          "text_ci_upper": 1469,
-          "coding_elo": 1503,
-          "vision_elo": 1278,
-          "votes": 13471
-        },
-        "vals": null
-      },
-      "normalized_pillars": {
-        "aa": null,
-        "ep": 59.91,
-        "ar": 70.53,
-        "va": null
-      },
-      "capabilities": {
-        "coding": 64.6,
-        "reasoning": 60.1,
-        "agentic": 61.3,
-        "enterprise": null,
-        "chat": 62.5
-      },
-      "composite": {
-        "sources_present": 2,
-        "coverage_ratio": 0.5,
-        "provisional_ranking": false,
-        "unified_quality_score": 60.48,
-        "coding_composite_score": 64.6,
-        "enterprise_agent_score": 58.35,
-        "value_efficiency_score": 45.36,
+        "value_efficiency_score": 29.62,
         "is_pareto_optimal": false
       }
     },
@@ -6174,7 +6174,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 51.39,
+        "aa": 51.38,
         "ep": 61.72,
         "ar": 69.85,
         "va": 60.58
@@ -6190,10 +6190,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.56,
+        "unified_quality_score": 59.55,
         "coding_composite_score": 66.9,
         "enterprise_agent_score": 62.4,
-        "value_efficiency_score": 33.37,
+        "value_efficiency_score": 33.36,
         "is_pareto_optimal": false
       }
     },
@@ -6328,7 +6328,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 53.65,
+        "aa": 53.58,
         "ep": 58.94,
         "ar": 62.52,
         "va": 65.1
@@ -6344,10 +6344,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 59.43,
+        "unified_quality_score": 59.41,
         "coding_composite_score": 65.2,
         "enterprise_agent_score": 61.0,
-        "value_efficiency_score": 31.72,
+        "value_efficiency_score": 31.71,
         "is_pareto_optimal": false
       }
     },
@@ -6643,7 +6643,7 @@
       },
       "capabilities": {
         "coding": 61.4,
-        "reasoning": 57.2,
+        "reasoning": 57.1,
         "agentic": 54.8,
         "enterprise": 56.7,
         "chat": 68.5
@@ -6856,7 +6856,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 52.46,
+        "aa": 52.32,
         "ep": 63.03,
         "ar": 64.24,
         "va": 53.83
@@ -6872,10 +6872,87 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 57.74,
+        "unified_quality_score": 57.7,
         "coding_composite_score": 60.8,
         "enterprise_agent_score": 44.9,
-        "value_efficiency_score": 27.91,
+        "value_efficiency_score": 27.89,
+        "is_pareto_optimal": false
+      }
+    },
+    {
+      "id": "mistral-5-nano-max",
+      "display_name": "Mistral 5 Nano (max)",
+      "provider": "Mistral AI",
+      "release_date": "2026-12-17",
+      "license": "Mistral 5 Ecosystem Open Weight",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "max",
+      "pricing": {
+        "input_per_1m_usd": 0.144,
+        "output_per_1m_usd": 0.72,
+        "blended_per_1m_usd": 0.288
+      },
+      "performance": {
+        "output_tokens_per_sec": null,
+        "ttft_seconds": 21.1
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "intelligence_index": 34.0,
+          "coding_index": 40.32,
+          "math_index": 44.64
+        },
+        "epoch": {
+          "eci": 157.43,
+          "eci_ci_low": 155.23,
+          "eci_ci_high": 159.89,
+          "coding_eci": null,
+          "math_eci": 158.11,
+          "reasoning_eci": 156.65,
+          "agentic_eci": null,
+          "knowledge_eci": 154.41,
+          "benchmarks_evaluated": 7
+        },
+        "arena": {
+          "text_elo": 1364,
+          "text_ci_lower": 1352,
+          "text_ci_upper": 1376,
+          "coding_elo": 1432,
+          "vision_elo": 1200,
+          "votes": 3479
+        },
+        "vals": {
+          "vals_index": 58.87,
+          "finance_agent": 56.52,
+          "legal_bench": 45.92,
+          "tax_agent": 34.14,
+          "vibe_code": 75.35,
+          "cost_per_test_usd": 0.5
+        }
+      },
+      "normalized_pillars": {
+        "aa": 53.58,
+        "ep": 62.21,
+        "ar": 32.81,
+        "va": 71.0
+      },
+      "capabilities": {
+        "coding": 53.5,
+        "reasoning": 58.5,
+        "agentic": 62.3,
+        "enterprise": 65.3,
+        "chat": 34.4
+      },
+      "composite": {
+        "sources_present": 4,
+        "coverage_ratio": 1.0,
+        "provisional_ranking": false,
+        "unified_quality_score": 57.41,
+        "coding_composite_score": 53.5,
+        "enterprise_agent_score": 65.3,
+        "value_efficiency_score": 52.24,
         "is_pareto_optimal": false
       }
     },
@@ -6951,83 +7028,6 @@
       }
     },
     {
-      "id": "mistral-5-nano-max",
-      "display_name": "Mistral 5 Nano (max)",
-      "provider": "Mistral AI",
-      "release_date": "2026-12-17",
-      "license": "Mistral 5 Ecosystem Open Weight",
-      "is_open_weights": true,
-      "context_window": 1048576,
-      "reasoning_mode": "reasoning",
-      "thinking_effort": "max",
-      "pricing": {
-        "input_per_1m_usd": 0.144,
-        "output_per_1m_usd": 0.72,
-        "blended_per_1m_usd": 0.288
-      },
-      "performance": {
-        "output_tokens_per_sec": null,
-        "ttft_seconds": 21.1
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "intelligence_index": 33.0,
-          "coding_index": 40.32,
-          "math_index": 44.64
-        },
-        "epoch": {
-          "eci": 157.43,
-          "eci_ci_low": 155.23,
-          "eci_ci_high": 159.89,
-          "coding_eci": null,
-          "math_eci": 158.11,
-          "reasoning_eci": 156.65,
-          "agentic_eci": null,
-          "knowledge_eci": 154.41,
-          "benchmarks_evaluated": 7
-        },
-        "arena": {
-          "text_elo": 1364,
-          "text_ci_lower": 1352,
-          "text_ci_upper": 1376,
-          "coding_elo": 1432,
-          "vision_elo": 1200,
-          "votes": 3479
-        },
-        "vals": {
-          "vals_index": 58.87,
-          "finance_agent": 56.52,
-          "legal_bench": 45.92,
-          "tax_agent": 34.14,
-          "vibe_code": 75.35,
-          "cost_per_test_usd": 0.5
-        }
-      },
-      "normalized_pillars": {
-        "aa": 52.09,
-        "ep": 62.21,
-        "ar": 32.81,
-        "va": 71.0
-      },
-      "capabilities": {
-        "coding": 53.5,
-        "reasoning": 58.2,
-        "agentic": 62.3,
-        "enterprise": 65.3,
-        "chat": 34.4
-      },
-      "composite": {
-        "sources_present": 4,
-        "coverage_ratio": 1.0,
-        "provisional_ranking": false,
-        "unified_quality_score": 56.96,
-        "coding_composite_score": 53.5,
-        "enterprise_agent_score": 65.3,
-        "value_efficiency_score": 51.83,
-        "is_pareto_optimal": false
-      }
-    },
-    {
       "id": "openai-gpt-6-1-terra-medium",
       "display_name": "GPT-6.1 Terra (Medium)",
       "provider": "OpenAI",
@@ -7071,7 +7071,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 60.87,
+        "aa": 60.8,
         "ep": null,
         "ar": 50.73,
         "va": 56.5
@@ -7087,10 +7087,10 @@
         "sources_present": 3,
         "coverage_ratio": 0.75,
         "provisional_ranking": false,
-        "unified_quality_score": 56.18,
+        "unified_quality_score": 56.15,
         "coding_composite_score": 63.0,
         "enterprise_agent_score": 36.6,
-        "value_efficiency_score": 32.75,
+        "value_efficiency_score": 32.74,
         "is_pareto_optimal": false
       }
     },
@@ -7712,7 +7712,7 @@
       },
       "capabilities": {
         "coding": 56.3,
-        "reasoning": 54.1,
+        "reasoning": 54.0,
         "agentic": null,
         "enterprise": null,
         "chat": 51.2
@@ -7859,7 +7859,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 43.34,
+        "aa": 43.33,
         "ep": 55.24,
         "ar": 77.8,
         "va": 51.65
@@ -7875,10 +7875,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 54.16,
+        "unified_quality_score": 54.15,
         "coding_composite_score": 59.4,
         "enterprise_agent_score": 51.9,
-        "value_efficiency_score": 33.17,
+        "value_efficiency_score": 33.16,
         "is_pareto_optimal": false
       }
     },
@@ -8132,14 +8132,14 @@
         }
       },
       "normalized_pillars": {
-        "aa": 38.67,
+        "aa": 38.66,
         "ep": 53.48,
         "ar": 76.92,
         "va": 51.65
       },
       "capabilities": {
         "coding": 56.3,
-        "reasoning": 50.6,
+        "reasoning": 50.5,
         "agentic": 59.0,
         "enterprise": 57.5,
         "chat": 65.0
@@ -8148,10 +8148,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 52.1,
+        "unified_quality_score": 52.09,
         "coding_composite_score": 56.3,
         "enterprise_agent_score": 57.5,
-        "value_efficiency_score": 29.66,
+        "value_efficiency_score": 29.65,
         "is_pareto_optimal": false
       }
     },
@@ -8216,7 +8216,7 @@
       },
       "capabilities": {
         "coding": 58.4,
-        "reasoning": 53.1,
+        "reasoning": 53.0,
         "agentic": 57.0,
         "enterprise": 56.0,
         "chat": 56.6
@@ -8425,7 +8425,7 @@
       },
       "capabilities": {
         "coding": 49.6,
-        "reasoning": 46.5,
+        "reasoning": 46.4,
         "agentic": 58.5,
         "enterprise": 57.2,
         "chat": 50.8
@@ -8790,7 +8790,7 @@
       },
       "capabilities": {
         "coding": 56.7,
-        "reasoning": 49.5,
+        "reasoning": 49.4,
         "agentic": 47.5,
         "enterprise": 45.0,
         "chat": 69.9
@@ -9235,7 +9235,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 32.92,
+        "aa": 32.91,
         "ep": 55.62,
         "ar": 74.8,
         "va": 44.79
@@ -9375,7 +9375,7 @@
       },
       "capabilities": {
         "coding": null,
-        "reasoning": 43.5,
+        "reasoning": 43.4,
         "agentic": null,
         "enterprise": null,
         "chat": 53.2
@@ -11107,7 +11107,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 30.78,
+        "aa": 30.77,
         "ep": 48.88,
         "ar": 37.15,
         "va": 39.92
@@ -11191,7 +11191,7 @@
       },
       "capabilities": {
         "coding": 47.6,
-        "reasoning": 37.3,
+        "reasoning": 37.2,
         "agentic": 44.2,
         "enterprise": 41.5,
         "chat": 47.0
@@ -11910,7 +11910,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 25.54,
+        "aa": 25.53,
         "ep": 43.51,
         "ar": 33.73,
         "va": 35.49
@@ -11926,10 +11926,10 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 34.65,
+        "unified_quality_score": 34.64,
         "coding_composite_score": 37.7,
         "enterprise_agent_score": 28.0,
-        "value_efficiency_score": 32.47,
+        "value_efficiency_score": 32.46,
         "is_pareto_optimal": false
       }
     },
@@ -12191,7 +12191,7 @@
         "vals": null
       },
       "normalized_pillars": {
-        "aa": 23.7,
+        "aa": 23.69,
         "ep": 35.28,
         "ar": 53.04,
         "va": null
@@ -12209,7 +12209,7 @@
         "provisional_ranking": false,
         "unified_quality_score": 34.2,
         "coding_composite_score": 30.9,
-        "enterprise_agent_score": 31.27,
+        "enterprise_agent_score": 31.26,
         "value_efficiency_score": 21.85,
         "is_pareto_optimal": false
       }
@@ -12555,14 +12555,14 @@
         }
       },
       "normalized_pillars": {
-        "aa": 30.78,
+        "aa": 30.77,
         "ep": null,
         "ar": 38.34,
         "va": 28.96
       },
       "capabilities": {
         "coding": 37.9,
-        "reasoning": 36.3,
+        "reasoning": 36.2,
         "agentic": 29.1,
         "enterprise": 29.1,
         "chat": 39.0
@@ -12996,7 +12996,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 23.7,
+        "aa": 23.69,
         "ep": 25.71,
         "ar": 49.96,
         "va": 33.38
@@ -13140,7 +13140,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 25.54,
+        "aa": 25.53,
         "ep": null,
         "ar": 36.41,
         "va": 28.69
@@ -13455,7 +13455,7 @@
       },
       "capabilities": {
         "coding": 31.5,
-        "reasoning": 37.1,
+        "reasoning": 37.0,
         "agentic": 7.5,
         "enterprise": 9.0,
         "chat": 39.4
@@ -13525,7 +13525,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 24.62,
+        "aa": 24.61,
         "ep": 17.67,
         "ar": 46.77,
         "va": 27.31
@@ -13585,7 +13585,7 @@
         "vals": null
       },
       "normalized_pillars": {
-        "aa": 19.24,
+        "aa": 19.23,
         "ep": null,
         "ar": 37.74,
         "va": null
@@ -13601,10 +13601,10 @@
         "sources_present": 2,
         "coverage_ratio": 0.5,
         "provisional_ranking": false,
-        "unified_quality_score": 25.41,
+        "unified_quality_score": 25.4,
         "coding_composite_score": 25.7,
-        "enterprise_agent_score": 22.32,
-        "value_efficiency_score": 19.34,
+        "enterprise_agent_score": 22.31,
+        "value_efficiency_score": 19.33,
         "is_pareto_optimal": false
       }
     },
@@ -14132,7 +14132,7 @@
         }
       },
       "normalized_pillars": {
-        "aa": 21.56,
+        "aa": 21.55,
         "ep": 11.65,
         "ar": 13.2,
         "va": 24.33
@@ -14148,7 +14148,7 @@
         "sources_present": 4,
         "coverage_ratio": 1.0,
         "provisional_ranking": false,
-        "unified_quality_score": 18.03,
+        "unified_quality_score": 18.02,
         "coding_composite_score": 22.0,
         "enterprise_agent_score": 23.3,
         "value_efficiency_score": 14.65,

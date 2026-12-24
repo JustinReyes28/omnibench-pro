@@ -2,7 +2,7 @@
   "source_key": "epoch",
   "source_name": "Epoch AI",
   "source_url": "https://epoch.ai/eci",
-  "fetched_at": "2026-12-23T18:20:54Z",
+  "fetched_at": "2026-12-24T03:55:08Z",
   "status": "live",
   "fetch_status": "live",
   "release": "2026-12-21",
@@ -2167,10 +2167,10 @@
       "eci_ci_high": 157.84,
       "coding_eci": 157.3,
       "math_eci": null,
-      "reasoning_eci": null,
+      "reasoning_eci": 157.25,
       "agentic_eci": 156.14,
       "knowledge_eci": 155.85,
-      "benchmarks_evaluated": 4,
+      "benchmarks_evaluated": 6,
       "first_seen": "2026-12-19"
     },
     {

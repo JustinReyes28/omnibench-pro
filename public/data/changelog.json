@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-23T18:21:06Z",
+  "updated_at": "2026-12-24T03:55:20Z",
   "entries": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "type": "methodology_upgrade",
       "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 203 corroborated models (124 full 4/4 coverage, 79 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
       "highlights": [

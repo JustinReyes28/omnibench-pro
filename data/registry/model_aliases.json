@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-24T18:00:04Z",
+  "updated_at": "2026-12-25T18:00:17Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -7226,7 +7226,7 @@
       "release_date": "2026-12-21",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "standard",
       "thinking_effort": "standard",
       "auto_promoted": true,
@@ -7247,7 +7247,7 @@
       "release_date": "2026-12-21",
       "license": "Proprietary",
       "is_open_weights": false,
-      "context_window": 1000000,
+      "context_window": 1048576,
       "reasoning_mode": "reasoning",
       "thinking_effort": "max",
       "auto_promoted": true,
@@ -7259,6 +7259,69 @@
         "epoch": [],
         "arena": [
           "Kimi K3.2 Flash (Max)"
+        ],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "inclusionai-ling-3-3-flash",
+      "display_name": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "release_date": "2026-12-24",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Ling 3.3 Flash"
+        ],
+        "epoch": [],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-opus-5-6-medium",
+      "display_name": "Claude Opus 5.6 (Medium)",
+      "provider": "Anthropic",
+      "release_date": "2026-12-21",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "medium",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [],
+        "arena": [
+          "Claude Opus 5.6 (Medium)"
+        ],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "anthropic-claude-sonnet-5-6-medium",
+      "display_name": "Claude Sonnet 5.6 (Medium)",
+      "provider": "Anthropic",
+      "release_date": "2026-12-21",
+      "license": "Proprietary",
+      "is_open_weights": false,
+      "context_window": 1000000,
+      "reasoning_mode": "reasoning",
+      "thinking_effort": "medium",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [],
+        "arena": [
+          "Claude Sonnet 5.6 (Medium)"
         ],
         "vals": []
       }

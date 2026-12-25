@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-24T17:59:50Z",
+  "fetched_at": "2026-12-25T18:00:01Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 215,
+  "model_count": 216,
   "models": [
     {
       "model_name": "Claude Opus 5.6 Max",
@@ -276,6 +276,25 @@
       "blended_price_per_1m": 3.15,
       "first_seen": "2026-11-10",
       "aa_slug": "kimi-k3-1-pro"
+    },
+    {
+      "model_name": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 41.0,
+      "coding_index": 45.92,
+      "math_index": 50.84,
+      "output_tokens_per_second": null,
+      "ttft_seconds": null,
+      "input_price_per_1m": null,
+      "output_price_per_1m": null,
+      "blended_price_per_1m": null,
+      "aa_slug": "ling-3-3-flash",
+      "first_seen": "2026-12-25",
+      "release_date": "2026-12-24",
+      "metadata_verified": true,
+      "license": "MIT"
     },
     {
       "model_name": "Muse Wonder 1.0 (Max)",

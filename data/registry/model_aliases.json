@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-29T05:07:03Z",
+  "updated_at": "2026-12-29T19:19:10Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -1401,7 +1401,9 @@
         "vals": [
           "GPT-6.1 Terra (High)"
         ],
-        "epoch": []
+        "epoch": [
+          "GPT-6.1 Terra (High)"
+        ]
       }
     },
     {
@@ -1426,7 +1428,9 @@
         "vals": [
           "GPT-6.1 Terra (Medium)"
         ],
-        "epoch": []
+        "epoch": [
+          "GPT-6.1 Terra (Medium)"
+        ]
       }
     },
     {
@@ -1451,7 +1455,9 @@
         "vals": [
           "GPT-6.1 Terra (Non-Reasoning)"
         ],
-        "epoch": []
+        "epoch": [
+          "GPT-6.1 Terra (Non-Reasoning)"
+        ]
       }
     },
     {
@@ -1476,7 +1482,9 @@
         "vals": [
           "GPT-6.1 Terra (Low)"
         ],
-        "epoch": []
+        "epoch": [
+          "GPT-6.1 Terra (Low)"
+        ]
       }
     },
     {
@@ -3291,7 +3299,9 @@
         "vals": [
           "GLM-5.3 (Low)"
         ],
-        "epoch": []
+        "epoch": [
+          "GLM-5.3 (Low)"
+        ]
       }
     },
     {
@@ -3346,7 +3356,9 @@
           "MiMo-V2.6-Pro",
           "MiMo V2.6 Pro"
         ],
-        "epoch": []
+        "epoch": [
+          "MiMo-V2.6 Pro"
+        ]
       }
     },
     {
@@ -3896,7 +3908,9 @@
         ],
         "arena": [],
         "vals": [],
-        "epoch": []
+        "epoch": [
+          "Muse Wonder (High)"
+        ]
       }
     },
     {
@@ -3915,7 +3929,9 @@
         ],
         "arena": [],
         "vals": [],
-        "epoch": []
+        "epoch": [
+          "Muse Ember (xHigh)"
+        ]
       }
     },
     {
@@ -3995,7 +4011,9 @@
         ],
         "arena": [],
         "vals": [],
-        "epoch": []
+        "epoch": [
+          "Mistral Large 4 (Medium)"
+        ]
       }
     },
     {
@@ -6103,7 +6121,9 @@
           "DeepSeek V4.1 Flash 1214",
           "DeepSeek V4.1 Flash 1214 (Max)"
         ],
-        "epoch": []
+        "epoch": [
+          "DeepSeek V4.1 Flash 1214 (Max)"
+        ]
       }
     },
     {
@@ -7329,6 +7349,27 @@
         "arena": [
           "Claude Sonnet 5.6 (Medium)"
         ],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "deepseek-v4-1-flash-1214-non-reasoning",
+      "display_name": "DeepSeek V4.1 Flash 1214 (Non-Reasoning)",
+      "provider": "DeepSeek",
+      "release_date": "2026-12-14",
+      "license": "MIT",
+      "is_open_weights": true,
+      "context_window": 1048576,
+      "reasoning_mode": "non_reasoning",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [],
+        "epoch": [
+          "DeepSeek V4.1 Flash 1214 (Non-Reasoning)"
+        ],
+        "arena": [],
         "vals": []
       }
     }

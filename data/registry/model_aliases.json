@@ -1,6 +1,6 @@
 {
   "registry_version": "1.1.0",
-  "updated_at": "2026-12-29T19:19:10Z",
+  "updated_at": "2026-12-30T18:48:58Z",
   "models": [
     {
       "canonical_id": "anthropic-claude-fable-5-2-max",
@@ -7369,6 +7369,27 @@
         "epoch": [
           "DeepSeek V4.1 Flash 1214 (Non-Reasoning)"
         ],
+        "arena": [],
+        "vals": []
+      }
+    },
+    {
+      "canonical_id": "china-telecom-ai-xing4-1-flash",
+      "display_name": "Xing4.1-flash",
+      "provider": "China Telecom AI",
+      "release_date": "2026-12-30",
+      "license": "Apache-2.0",
+      "is_open_weights": true,
+      "context_window": 1000000,
+      "reasoning_mode": "standard",
+      "thinking_effort": "standard",
+      "auto_promoted": true,
+      "metadata_verified": true,
+      "aliases": {
+        "artificial_analysis": [
+          "Xing4.1-flash"
+        ],
+        "epoch": [],
         "arena": [],
         "vals": []
       }

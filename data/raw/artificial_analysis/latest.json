@@ -2,11 +2,11 @@
   "source_key": "artificial_analysis",
   "source_name": "Artificial Analysis",
   "source_url": "https://artificialanalysis.ai/",
-  "fetched_at": "2026-12-29T19:18:56Z",
+  "fetched_at": "2026-12-30T18:48:44Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Intelligence Index v5.0",
-  "model_count": 216,
+  "model_count": 217,
   "models": [
     {
       "model_name": "Claude Opus 5.6 Max",
@@ -518,6 +518,25 @@
       "release_date": "2026-12-17",
       "metadata_verified": true,
       "license": "Mistral 5 Ecosystem Open Weight"
+    },
+    {
+      "model_name": "Xing4.1-flash",
+      "provider": "China Telecom AI",
+      "context_window": 1000000,
+      "open_weights": true,
+      "intelligence_index": 33.0,
+      "coding_index": 36.96,
+      "math_index": 40.92,
+      "output_tokens_per_second": null,
+      "ttft_seconds": null,
+      "input_price_per_1m": null,
+      "output_price_per_1m": null,
+      "blended_price_per_1m": null,
+      "aa_slug": "xing4-1-flash",
+      "first_seen": "2026-12-30",
+      "release_date": "2026-12-30",
+      "metadata_verified": true,
+      "license": "Apache-2.0"
     },
     {
       "model_name": "Tencent Hy4",

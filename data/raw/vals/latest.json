@@ -2,11 +2,11 @@
   "source_key": "vals",
   "source_name": "Vals.ai",
   "source_url": "https://www.vals.ai/benchmarks",
-  "fetched_at": "2026-12-30T18:48:46Z",
+  "fetched_at": "2026-12-31T19:11:02Z",
   "status": "live",
   "fetch_status": "live",
   "methodology_version": "Vals Index v2.2",
-  "model_count": 159,
+  "model_count": 160,
   "models": [
     {
       "vals_model_name": "GPT-6.3 Astra",
@@ -109,6 +109,20 @@
       "context_window": 1000000
     },
     {
+      "vals_model_name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "vals_index": 67.3,
+      "finance_agent": 68.5,
+      "legal_bench": 63.5,
+      "tax_agent": 60.9,
+      "vibe_code": 86.5,
+      "cost_per_test_usd": 1.01,
+      "first_seen": "2026-12-31",
+      "release_date": "2026-12-25",
+      "metadata_verified": true,
+      "context_window": 1048576
+    },
+    {
       "vals_model_name": "Gemini 4 Hydrogen",
       "provider": "Google",
       "vals_index": 67.3,
@@ -187,10 +201,10 @@
       "vals_model_name": "Qwen 4 Max",
       "provider": "Alibaba",
       "vals_index": 62.5,
-      "finance_agent": 66.7,
-      "legal_bench": 59.6,
-      "tax_agent": 40.4,
-      "vibe_code": 74.0,
+      "finance_agent": 60.0,
+      "legal_bench": 48.75,
+      "tax_agent": 36.25,
+      "vibe_code": 80.0,
       "cost_per_test_usd": 9.17,
       "first_seen": "2026-11-16"
     },

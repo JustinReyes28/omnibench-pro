@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-30T18:48:58Z",
+  "updated_at": "2026-12-31T19:11:17Z",
   "entries": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "type": "methodology_upgrade",
-      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 209 corroborated models (132 full 4/4 coverage, 77 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
+      "summary": "Migrated benchmark pillar to Epoch AI Capabilities Index (ECI) across 210 corroborated models (132 full 4/4 coverage, 78 partial >=2/4 coverage) with IRT-calibrated 5-domain capability profiles.",
       "highlights": [
         "Replaced the previous fourth pillar with Epoch AI's IRT-calibrated Capabilities Index (ECI) and Benchmarking Hub domain scores (Coding, Math, Reasoning, Agentic, Knowledge).",
         "Default composite weighting: 30% Artificial Analysis v5.0 / 30% Epoch AI ECI / 25% Vals Enterprise Index / 15% Arena.ai Elo.",
-        "Newly indexed verified releases include: Claude Opus 5.6 (Max), Claude Sonnet 5.6 (Max), Claude Opus 5.6 (Medium), Claude Sonnet 5.6 (Medium), Kimi K3.2 Flash (Max), Gemini Helium (xHigh)."
+        "Newly indexed verified releases include: Claude Opus 5.6 (Max), Claude Sonnet 5.6 (Max), Claude Opus 5.6 (Medium), Kimi K3.2 Flash, Claude Sonnet 5.6 (Medium), Kimi K3.2 Flash (Max)."
       ]
     },
     {
